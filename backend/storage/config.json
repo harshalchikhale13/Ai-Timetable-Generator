@@ -1,0 +1,18 @@
+{
+    "sectionTitles": {
+        "teachersAndSubjects": "Teachers & Subjects",
+        "resourceManagement": "Resource Management"
+    },
+    "appSettings": {
+        "defaultDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+        ],
+        "defaultSlotsPerDay": 6,
+        "defaultSlotDuration": 60,
+        "defaultLunchSlot": 4
+    }
+}

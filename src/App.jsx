@@ -1,247 +1,272 @@
 import { useState, useEffect } from 'react';
 import LandingPage from './pages/LandingPage';
 import Dashboard from './pages/Dashboard';
-import ContentTypeSelector from './pages/ContentTypeSelector';
-import TopicInput from './pages/TopicInput';
-import Editor from './pages/Editor';
+import TimetableGenerator from './pages/TimetableGenerator';
+import TimetableView from './pages/TimetableView';
 import AuthPage from './pages/AuthPage';
+import AIPromptEnhancer from './components/AIPromptEnhancer';
+import InstitutionSettings from './pages/InstitutionSettings';
 import './index.css';
 
 function App() {
   const [currentPage, setCurrentPage] = useState('landing');
   const [user, setUser] = useState(null);
-  const [selectedContentType, setSelectedContentType] = useState(null);
-  const [topic, setTopic] = useState('');
-  const [currentDesign, setCurrentDesign] = useState(null);
-  const [savedDesigns, setSavedDesigns] = useState([]);
+  const [timetables, setTimetables] = useState([]);
+  const [currentTimetable, setCurrentTimetable] = useState(null);
+  const [aiPromptConfig, setAiPromptConfig] = useState(null);
+  const [institutionData, setInstitutionData] = useState({
+    name: '',
+    departments: ['Computer Science', 'Electronics', 'Mechanical', 'Civil', 'Electrical', 'Information Technology'],
+    teachers: [],
+    rooms: [],
+    subjects: []
+  });
 
-  // Load user and designs from localStorage on mount
+  // Load data from localStorage on mount
   useEffect(() => {
-    const storedUser = localStorage.getItem('user');
-    const storedDesigns = localStorage.getItem('designs');
-    
+    const storedUser = localStorage.getItem('timetable_user');
+    const storedTimetables = localStorage.getItem('timetables');
+    const storedInstitution = localStorage.getItem('institution_data');
+
     if (storedUser) {
       setUser(JSON.parse(storedUser));
     }
-    
-    if (storedDesigns) {
-      setSavedDesigns(JSON.parse(storedDesigns));
+
+    if (storedTimetables) {
+      setTimetables(JSON.parse(storedTimetables));
+    }
+
+    if (storedInstitution) {
+      setInstitutionData(JSON.parse(storedInstitution));
     }
   }, []);
 
-  // Save designs to localStorage whenever they change
+  // Save timetables to localStorage
   useEffect(() => {
-    if (savedDesigns.length > 0) {
-      localStorage.setItem('designs', JSON.stringify(savedDesigns));
+    if (timetables.length > 0) {
+      localStorage.setItem('timetables', JSON.stringify(timetables));
     }
-  }, [savedDesigns]);
+  }, [timetables]);
 
-  const handleLogin = (email) => {
-    const userData = { email, name: email.split('@')[0] };
+  // Save institution data to localStorage
+  useEffect(() => {
+    if (institutionData.name) {
+      localStorage.setItem('institution_data', JSON.stringify(institutionData));
+    }
+  }, [institutionData]);
+
+  const handleLogin = (email, role = 'admin') => {
+    const userData = {
+      email,
+      name: email.split('@')[0],
+      role // admin, teacher, student
+    };
     setUser(userData);
-    localStorage.setItem('user', JSON.stringify(userData));
+    localStorage.setItem('timetable_user', JSON.stringify(userData));
     setCurrentPage('dashboard');
   };
 
   const handleLogout = () => {
     setUser(null);
-    localStorage.removeItem('user');
+    localStorage.removeItem('timetable_user');
     setCurrentPage('landing');
-    setCurrentDesign(null);
-    setSelectedContentType(null);
-    setTopic('');
+    setCurrentTimetable(null);
   };
 
-  const startNewDesign = () => {
-    setCurrentDesign(null);
-    setSelectedContentType(null);
-    setTopic('');
-    setCurrentPage('contentType');
+  const startNewTimetable = () => {
+    setCurrentTimetable(null);
+    setAiPromptConfig(null);
+    setCurrentPage('aiprompt'); // Start with AI prompt
   };
 
-  const handleContentTypeSelect = (type) => {
-    setSelectedContentType(type);
-    setCurrentPage('topic');
+  const handleGenerateTimetable = (config) => {
+    // Generate timetable using AI algorithm
+    const newTimetable = generateTimetable(config);
+    setCurrentTimetable(newTimetable);
+    setCurrentPage('view');
   };
 
-  const handleTopicSubmit = (topicText) => {
-    setTopic(topicText);
-    generateDesign(topicText);
-  };
+  const generateTimetable = (config) => {
+    const {
+      semester,
+      department,
+      sections,
+      startTime,
+      endTime,
+      lunchBreak,
+      workingDays
+    } = config;
 
-  const generateDesign = (topicText) => {
-    // Generate a new design with auto-generated sections
-    const newDesign = {
+    // AI-based timetable generation algorithm
+    const days = workingDays || ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'];
+    const timeSlots = generateTimeSlots(startTime, endTime, lunchBreak);
+
+    const timetable = {
       id: Date.now().toString(),
-      name: `${selectedContentType.name} - ${topicText}`,
-      contentType: selectedContentType,
-      topic: topicText,
+      name: `${department} - ${semester} Semester`,
+      semester,
+      department,
+      sections,
       createdAt: new Date().toISOString(),
-      theme: {
-        primaryColor: '#0ea5e9',
-        secondaryColor: '#a855f7',
-        backgroundColor: '#ffffff',
-        textColor: '#171717',
-        fontFamily: 'Inter'
-      },
-      layout: 'vertical',
-      sections: generateSections(selectedContentType, topicText)
+      schedule: {}
     };
 
-    setCurrentDesign(newDesign);
-    setCurrentPage('editor');
-  };
+    // Generate schedule for each section
+    sections.forEach(section => {
+      timetable.schedule[section] = {};
 
-  const generateSections = (contentType, topicText) => {
-    // Auto-generate sections based on content type
-    const baseSections = [
-      {
-        id: '1',
-        type: 'title',
-        content: topicText,
-        style: {
-          fontSize: '48px',
-          fontWeight: '800',
-          textAlign: 'center',
-          color: '#171717',
-          marginBottom: '20px'
-        }
-      },
-      {
-        id: '2',
-        type: 'text',
-        content: 'Introduction and overview of the topic',
-        style: {
-          fontSize: '18px',
-          textAlign: 'center',
-          color: '#525252',
-          marginBottom: '40px'
-        }
-      }
-    ];
+      days.forEach(day => {
+        timetable.schedule[section][day] = [];
 
-    // Add content-type specific sections
-    if (contentType.id === 'infographic') {
-      baseSections.push(
-        {
-          id: '3',
-          type: 'chart',
-          chartType: 'bar',
-          data: [65, 45, 80, 55],
-          labels: ['Q1', 'Q2', 'Q3', 'Q4'],
-          style: { marginBottom: '30px' }
-        },
-        {
-          id: '4',
-          type: 'text',
-          content: 'Key insights and statistics',
-          style: { fontSize: '16px', marginBottom: '20px' }
-        },
-        {
-          id: '5',
-          type: 'highlights',
-          items: ['Point 1', 'Point 2', 'Point 3'],
-          style: { marginBottom: '30px' }
-        }
-      );
-    } else if (contentType.id === 'presentation') {
-      baseSections.push(
-        {
-          id: '3',
-          type: 'text',
-          content: 'Main content section with detailed information',
-          style: { fontSize: '20px', marginBottom: '30px' }
-        },
-        {
-          id: '4',
-          type: 'highlights',
-          items: ['Key Point 1', 'Key Point 2', 'Key Point 3'],
-          style: { marginBottom: '30px' }
-        }
-      );
-    } else if (contentType.id === 'social') {
-      baseSections.push(
-        {
-          id: '3',
-          type: 'image',
-          src: 'https://via.placeholder.com/800x600',
-          style: { marginBottom: '20px', borderRadius: '12px' }
-        },
-        {
-          id: '4',
-          type: 'text',
-          content: 'Engaging caption for social media',
-          style: { fontSize: '16px', marginBottom: '20px' }
-        }
-      );
-    } else {
-      baseSections.push(
-        {
-          id: '3',
-          type: 'text',
-          content: 'Main content section',
-          style: { fontSize: '18px', marginBottom: '30px' }
-        },
-        {
-          id: '4',
-          type: 'highlights',
-          items: ['Feature 1', 'Feature 2', 'Feature 3'],
-          style: { marginBottom: '30px' }
-        }
-      );
-    }
-
-    baseSections.push({
-      id: String(baseSections.length + 1),
-      type: 'text',
-      content: 'Summary and conclusion',
-      style: {
-        fontSize: '16px',
-        textAlign: 'center',
-        color: '#525252'
-      }
+        timeSlots.forEach(slot => {
+          if (slot.isBreak) {
+            timetable.schedule[section][day].push({
+              time: slot.time,
+              type: 'break',
+              subject: 'Lunch Break',
+              duration: slot.duration
+            });
+          } else {
+            // Assign subjects intelligently
+            const subject = assignSubject(department, semester, day, slot);
+            timetable.schedule[section][day].push({
+              time: slot.time,
+              type: 'lecture',
+              subject: subject.name,
+              teacher: subject.teacher,
+              room: subject.room,
+              duration: slot.duration
+            });
+          }
+        });
+      });
     });
 
-    return baseSections;
+    return timetable;
   };
 
-  const handleSaveDesign = (design) => {
-    const existingIndex = savedDesigns.findIndex(d => d.id === design.id);
-    
-    if (existingIndex >= 0) {
-      // Update existing design
-      const updated = [...savedDesigns];
-      updated[existingIndex] = { ...design, updatedAt: new Date().toISOString() };
-      setSavedDesigns(updated);
+  const generateTimeSlots = (start, end, lunchBreak) => {
+    const slots = [];
+    const slotDuration = 60; // 60 minutes per slot
+
+    let currentTime = start;
+
+    while (currentTime < end) {
+      // Check if it's lunch break time
+      if (lunchBreak && currentTime === lunchBreak.start) {
+        slots.push({
+          time: formatTime(currentTime),
+          isBreak: true,
+          duration: lunchBreak.duration
+        });
+        currentTime += lunchBreak.duration;
+      } else {
+        slots.push({
+          time: formatTime(currentTime),
+          isBreak: false,
+          duration: slotDuration
+        });
+        currentTime += slotDuration;
+      }
+    }
+
+    return slots;
+  };
+
+  const formatTime = (minutes) => {
+    const hours = Math.floor(minutes / 60);
+    const mins = minutes % 60;
+    const period = hours >= 12 ? 'PM' : 'AM';
+    const displayHours = hours > 12 ? hours - 12 : hours === 0 ? 12 : hours;
+    return `${displayHours}:${mins.toString().padStart(2, '0')} ${period}`;
+  };
+
+  const assignSubject = (department, semester, day, slot) => {
+    // Use ONLY stored data from institutionData
+    // Filter subjects by department
+    const departmentSubjects = institutionData.subjects.filter(
+      s => s.department === department
+    );
+
+    // Filter teachers by department
+    const departmentTeachers = institutionData.teachers.filter(
+      t => t.department === department
+    );
+
+    // Get all rooms
+    const availableRooms = institutionData.rooms;
+
+    // If no data exists, return a placeholder
+    if (departmentSubjects.length === 0 || departmentTeachers.length === 0) {
+      return {
+        name: 'No Subject',
+        teacher: 'No Teacher',
+        room: 'No Room'
+      };
+    }
+
+    // Randomly select a subject
+    const randomSubjectIndex = Math.floor(Math.random() * departmentSubjects.length);
+    const selectedSubject = departmentSubjects[randomSubjectIndex];
+
+    // Randomly select a teacher
+    const randomTeacherIndex = Math.floor(Math.random() * departmentTeachers.length);
+    const selectedTeacher = departmentTeachers[randomTeacherIndex];
+
+    // Select appropriate room based on subject type
+    let selectedRoom;
+    if (selectedSubject.type === 'Lab' || selectedSubject.type === 'Practical') {
+      // Prefer Lab/Workshop rooms for lab subjects
+      const labRooms = availableRooms.filter(r => r.type === 'Lab' || r.type === 'Workshop');
+      if (labRooms.length > 0) {
+        selectedRoom = labRooms[Math.floor(Math.random() * labRooms.length)];
+      } else {
+        selectedRoom = availableRooms.length > 0
+          ? availableRooms[Math.floor(Math.random() * availableRooms.length)]
+          : { name: 'No Room' };
+      }
     } else {
-      // Add new design
-      setSavedDesigns([...savedDesigns, design]);
+      // Prefer Classroom/Seminar Hall for theory subjects
+      const classrooms = availableRooms.filter(r => r.type === 'Classroom' || r.type === 'Seminar Hall');
+      if (classrooms.length > 0) {
+        selectedRoom = classrooms[Math.floor(Math.random() * classrooms.length)];
+      } else {
+        selectedRoom = availableRooms.length > 0
+          ? availableRooms[Math.floor(Math.random() * availableRooms.length)]
+          : { name: 'No Room' };
+      }
+    }
+
+    return {
+      name: selectedSubject.name,
+      teacher: selectedTeacher.name,
+      room: selectedRoom.name || 'No Room'
+    };
+  };
+
+  const handleSaveTimetable = (timetable) => {
+    const existingIndex = timetables.findIndex(t => t.id === timetable.id);
+
+    if (existingIndex >= 0) {
+      const updated = [...timetables];
+      updated[existingIndex] = { ...timetable, updatedAt: new Date().toISOString() };
+      setTimetables(updated);
+    } else {
+      setTimetables([...timetables, timetable]);
     }
   };
 
-  const handleDeleteDesign = (designId) => {
-    setSavedDesigns(savedDesigns.filter(d => d.id !== designId));
-    if (currentDesign?.id === designId) {
-      setCurrentDesign(null);
+  const handleDeleteTimetable = (timetableId) => {
+    setTimetables(timetables.filter(t => t.id !== timetableId));
+    if (currentTimetable?.id === timetableId) {
+      setCurrentTimetable(null);
       setCurrentPage('dashboard');
     }
   };
 
-  const handleDuplicateDesign = (design) => {
-    const duplicated = {
-      ...design,
-      id: Date.now().toString(),
-      name: `${design.name} (Copy)`,
-      createdAt: new Date().toISOString()
-    };
-    setSavedDesigns([...savedDesigns, duplicated]);
-  };
-
-  const handleEditDesign = (design) => {
-    setCurrentDesign(design);
-    setSelectedContentType(design.contentType);
-    setTopic(design.topic);
-    setCurrentPage('editor');
+  const handleViewTimetable = (timetable) => {
+    setCurrentTimetable(timetable);
+    setCurrentPage('view');
   };
 
   const renderPage = () => {
@@ -249,13 +274,13 @@ function App() {
       case 'landing':
         return (
           <LandingPage
-            onGetStarted={() => user ? startNewDesign() : setCurrentPage('auth')}
+            onGetStarted={() => user ? startNewTimetable() : setCurrentPage('auth')}
             onLogin={() => setCurrentPage('auth')}
             onDashboard={() => user && setCurrentPage('dashboard')}
             user={user}
           />
         );
-      
+
       case 'auth':
         return (
           <AuthPage
@@ -263,49 +288,72 @@ function App() {
             onBack={() => setCurrentPage('landing')}
           />
         );
-      
+
       case 'dashboard':
         return (
           <Dashboard
             user={user}
-            designs={savedDesigns}
-            onNewDesign={startNewDesign}
-            onEditDesign={handleEditDesign}
-            onDeleteDesign={handleDeleteDesign}
-            onDuplicateDesign={handleDuplicateDesign}
+            timetables={timetables}
+            onNewTimetable={startNewTimetable}
+            onViewTimetable={handleViewTimetable}
+            onDeleteTimetable={handleDeleteTimetable}
             onLogout={handleLogout}
+            onSettings={() => setCurrentPage('settings')}
           />
         );
-      
-      case 'contentType':
+
+      case 'aiprompt':
         return (
-          <ContentTypeSelector
-            onSelect={handleContentTypeSelect}
+          <AIPromptEnhancer
+            config={aiPromptConfig || {
+              department: 'Computer Science',
+              semester: '1',
+              sections: ['A', 'B']
+            }}
+            onEnhance={(enhanced) => {
+              setAiPromptConfig(enhanced);
+              setCurrentPage('generator');
+            }}
+            onSkip={() => {
+              setCurrentPage('generator');
+            }}
+          />
+        );
+
+      case 'generator':
+        return (
+          <TimetableGenerator
+            onGenerate={handleGenerateTimetable}
             onBack={() => user ? setCurrentPage('dashboard') : setCurrentPage('landing')}
+            institutionData={institutionData}
+            onUpdateInstitution={setInstitutionData}
           />
         );
-      
-      case 'topic':
+
+      case 'view':
         return (
-          <TopicInput
-            contentType={selectedContentType}
-            onSubmit={handleTopicSubmit}
-            onBack={() => setCurrentPage('contentType')}
-          />
-        );
-      
-      case 'editor':
-        return (
-          <Editor
-            design={currentDesign}
-            onSave={handleSaveDesign}
+          <TimetableView
+            timetable={currentTimetable}
+            onSave={handleSaveTimetable}
             onBack={() => user ? setCurrentPage('dashboard') : setCurrentPage('landing')}
-            onUpdateDesign={setCurrentDesign}
+            onEdit={() => setCurrentPage('generator')}
           />
         );
-      
+
+      case 'settings':
+        return (
+          <InstitutionSettings
+            institutionData={institutionData}
+            onSave={(data) => {
+              setInstitutionData(data);
+              setCurrentPage('dashboard');
+            }}
+            onBack={() => setCurrentPage('dashboard')}
+          />
+        );
+
       default:
-        return <LandingPage onGetStarted={startNewDesign} />;
+        return <LandingPage onGetStarted={startNewTimetable} />;
     }
   };
 

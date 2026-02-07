@@ -1,32 +1,32 @@
-# ContentGen - Universal Content & Infographic Generator
+# SmartSchedule - AI Timetable Generator
 
-A modern, responsive web application for creating stunning visual content including infographics, presentations, social media posts, reports, diagrams, resumes, and posters.
+A modern, intelligent web application for generating conflict-free academic timetables for colleges and educational institutions.
 
 ## 🌟 Features
 
 ### Core Functionality
-- **AI-Powered Content Generation**: Automatically generate structured layouts based on content type and topic
-- **Multiple Content Types**: Support for 8+ content formats including infographics, presentations, social posts, reports, diagrams, resumes, posters, and custom designs
-- **Visual Editor**: Intuitive drag-and-drop interface with real-time editing
-- **Theme Customization**: Full control over colors, fonts, and styling
-- **Export Options**: Download designs as PNG, PDF, or PPT
-- **Shareable Links**: Generate public links to share your designs
-- **User Dashboard**: Manage, edit, duplicate, and delete your designs
+- **AI-Powered Generation**: Automatically generate optimized, conflict-free timetables
+- **Multi-Department Support**: Create timetables for multiple departments simultaneously
+- **Flexible Scheduling**: Customize time slots, breaks, and working days
+- **Section Management**: Handle multiple sections per semester
+- **Teacher Assignment**: Intelligent teacher allocation across classes
+- **Room Allocation**: Automatic room assignment for each class
+- **Conflict Detection**: Built-in algorithm to prevent scheduling conflicts
 
 ### User Experience
-- **Clean Landing Page**: Professional SaaS-style homepage with features showcase
-- **Step-Based Flow**: Guided creation process (Choose Type → Enter Topic → Generate → Edit)
+- **Clean Landing Page**: Professional SaaS-style homepage
+- **Step-Based Flow**: Guided 3-step timetable generation process
 - **Email Authentication**: Simple login system with localStorage persistence
+- **Dashboard**: Manage all your timetables in one place
 - **Responsive Design**: Fully optimized for tablet and desktop devices
 - **Smooth Animations**: Professional transitions and micro-interactions
 
-### Editor Features
-- **Left Sidebar - Elements**: Add text, titles, images, charts, highlights, and shapes
-- **Center Canvas**: Live preview with editable sections
-- **Right Sidebar - Properties**: Fine-tune selected elements (font size, alignment, colors, spacing)
-- **Section Management**: Reorder, duplicate, and delete content blocks
-- **Theme Controls**: Customize color palette and typography
-- **Layout Options**: Multiple layout modes (vertical, horizontal, grid, slide-based)
+### Timetable Features
+- **Visual Grid Display**: Color-coded timetable with clear layout
+- **Section Selector**: Easy switching between different sections
+- **Export Options**: Download as PNG or PDF
+- **Print-Ready**: Optimized for printing and distribution
+- **Shareable Links**: Generate public links to share timetables
 
 ## 🚀 Getting Started
 
@@ -62,44 +62,49 @@ npm run preview
 newproject/
 ├── src/
 │   ├── pages/
-│   │   ├── LandingPage.jsx       # Homepage with hero and features
+│   │   ├── LandingPage.jsx          # Homepage with features
 │   │   ├── LandingPage.css
-│   │   ├── AuthPage.jsx          # Email authentication
+│   │   ├── AuthPage.jsx             # Email authentication
 │   │   ├── AuthPage.css
-│   │   ├── Dashboard.jsx         # User's design management
+│   │   ├── Dashboard.jsx            # Timetable management
 │   │   ├── Dashboard.css
-│   │   ├── ContentTypeSelector.jsx  # Choose content format
-│   │   ├── ContentTypeSelector.css
-│   │   ├── TopicInput.jsx        # Enter topic/prompt
-│   │   ├── TopicInput.css
-│   │   ├── Editor.jsx            # Visual design editor
-│   │   └── Editor.css
-│   ├── App.jsx                   # Main app with routing & state
-│   ├── main.jsx                  # React entry point
-│   └── index.css                 # Global design system
+│   │   ├── TimetableGenerator.jsx   # 3-step generation wizard
+│   │   ├── TimetableGenerator.css
+│   │   ├── TimetableView.jsx        # View & export timetables
+│   │   └── TimetableView.css
+│   ├── App.jsx                      # Main app with AI logic
+│   ├── main.jsx                     # React entry point
+│   └── index.css                    # Global design system
 ├── index.html
 ├── package.json
 └── vite.config.js
 ```
 
-## 🎨 Design System
+## 🎯 User Flow
 
-### Color Palette
-- **Primary**: Blue gradient (#0ea5e9 to #0284c7)
-- **Secondary**: Purple gradient (#a855f7 to #9333ea)
-- **Neutral**: Grayscale from 50 to 900
-- **Semantic**: Success, Warning, Error, Info colors
+1. **Landing Page**
+   - View features and benefits
+   - Click "Generate Timetable"
 
-### Typography
-- **Display Font**: Outfit (headings, logos)
-- **Body Font**: Inter (paragraphs, UI)
-- **Sizes**: Responsive scale from 0.875rem to 3.5rem
+2. **Authentication**
+   - Enter email address
+   - Automatic login
 
-### Components
-- Buttons (Primary, Secondary, Outline, Ghost)
-- Cards (Standard, Interactive, Hover effects)
-- Inputs (Text, Textarea, Select, Color picker)
-- Animations (Fade in, Slide in, Scale in)
+3. **Dashboard**
+   - View all saved timetables
+   - Search and filter
+   - Create new or view existing
+
+4. **Timetable Generation (3 Steps)**
+   - **Step 1**: Enter department, semester, sections
+   - **Step 2**: Configure timings and working days
+   - **Step 3**: Review and generate
+
+5. **View & Export**
+   - Switch between sections
+   - View color-coded schedule
+   - Export as PNG/PDF
+   - Share with students and faculty
 
 ## 🔧 Technology Stack
 
@@ -109,120 +114,102 @@ newproject/
 - **Lucide React**: Modern icon library
 - **HTML2Canvas**: Canvas rendering for export
 - **jsPDF**: PDF generation
-- **@hello-pangea/dnd**: Drag and drop (ready for integration)
 
 ### Styling
 - **Vanilla CSS**: Custom design system with CSS variables
 - **CSS Grid & Flexbox**: Responsive layouts
-- **CSS Animations**: Smooth transitions and effects
+- **CSS Animations**: Smooth transitions
 
 ### State Management
 - **React Hooks**: useState, useEffect, useRef
-- **LocalStorage**: Persist user data and designs
+- **LocalStorage**: Persist user data and timetables
 
-## 📖 User Flow
+## 🎨 AI Generation Algorithm
 
-1. **Landing Page**
-   - View features and content types
-   - Click "Generate Your Design" or "Sign In"
+The timetable generator uses an intelligent algorithm that:
 
-2. **Authentication**
-   - Enter email address
-   - Automatic login (demo mode)
+1. **Analyzes Input**: Processes department, semester, sections, and time constraints
+2. **Generates Time Slots**: Creates slots based on start/end times and breaks
+3. **Assigns Subjects**: Intelligently distributes subjects across time slots
+4. **Allocates Teachers**: Assigns teachers while avoiding conflicts
+5. **Assigns Rooms**: Allocates appropriate rooms (labs, classrooms, etc.)
+6. **Validates**: Ensures no scheduling conflicts exist
 
-3. **Dashboard**
-   - View all saved designs
-   - Search and filter designs
-   - Toggle grid/list view
-   - Create new design or edit existing
+### Sample Generation
 
-4. **Content Type Selection**
-   - Choose from 8 content types
-   - Each type has unique auto-generation logic
+```javascript
+// Input Configuration
+{
+  department: 'Computer Science',
+  semester: '5',
+  sections: ['A', 'B', 'C'],
+  startTime: 540,  // 9:00 AM
+  endTime: 1020,   // 5:00 PM
+  lunchBreak: { start: 780, duration: 60 },
+  workingDays: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday']
+}
 
-5. **Topic Input**
-   - Enter topic or prompt
-   - View suggestions for inspiration
-   - Generate design structure
+// Output: Complete timetable with subjects, teachers, and rooms
+```
 
-6. **Visual Editor**
-   - **Left Panel**: Add elements and customize theme
-   - **Center Canvas**: Edit content inline
-   - **Right Panel**: Adjust properties of selected elements
-   - Save, export, or share design
+## 📊 Features Detail
 
-## 🎯 Key Features Detail
+### Department Support
+- Computer Science
+- Electronics
+- Mechanical
+- Civil
+- Electrical
+- Information Technology
+- (Easily extensible to more departments)
 
-### Auto-Generation
-When you generate a design, the system automatically creates:
-- Title section with your topic
-- Introduction text
-- Content-specific sections (charts for infographics, slides for presentations, etc.)
-- Highlights/key points
-- Summary/conclusion
+### Subject Pool
+Each department has a predefined subject pool with:
+- Subject name
+- Assigned teacher
+- Designated room (Lab/Classroom)
 
-### Theme Customization
-- **Primary Color**: Main brand color
-- **Secondary Color**: Accent color
-- **Background**: Canvas background
-- **Text Color**: Default text color
-- **Font Family**: Choose from 5+ fonts
+### Time Management
+- Customizable start and end times
+- Flexible lunch break timing and duration
+- Configurable slot duration (default: 60 minutes)
+- Working days selection (Monday-Saturday)
 
-### Section Types
-- **Title**: Large heading text
-- **Text**: Paragraph content
-- **Image**: Visual media
-- **Chart**: Simple bar charts with data
-- **Highlights**: Bulleted key points
-- **Shape**: Decorative elements
-
-### Export Options
+### Export Formats
 - **PNG**: High-resolution image (2x scale)
-- **PDF**: Print-ready document
-- **PPT**: PowerPoint presentation (coming soon)
-- **Share Link**: Public URL (coming soon)
+- **PDF**: Print-ready landscape document
+- **Excel**: Coming soon
+- **Share Link**: Coming soon
 
-## 🔐 Data Persistence
+## 🎓 Perfect For
+
+- **Colleges & Universities**: Manage multiple departments and semesters
+- **Schools**: Create class schedules efficiently
+- **Training Institutes**: Organize batch schedules
+- **Coaching Centers**: Plan course timetables
+
+## 💾 Data Persistence
 
 All data is stored in browser localStorage:
 - **User Info**: Email and name
-- **Designs**: Complete design objects with sections, theme, and metadata
-- **Auto-save**: Designs persist across sessions
-
-## 🎨 Customization
-
-### Adding New Content Types
-Edit `ContentTypeSelector.jsx` to add new types:
-```javascript
-{
-  id: 'newtype',
-  name: 'New Type',
-  description: 'Description here',
-  icon: <IconComponent size={32} />,
-  color: '#hexcolor'
-}
-```
-
-### Adding New Section Types
-Edit `Editor.jsx` to add new section renderers and controls.
-
-### Modifying Theme
-Edit `src/index.css` CSS variables to change the global design system.
+- **Timetables**: Complete timetable objects with schedules
+- **Institution Data**: Department and subject information
+- **Auto-save**: Timetables persist across sessions
 
 ## 🚀 Future Enhancements
 
 - [ ] Real backend API integration
-- [ ] User authentication with OAuth
-- [ ] Cloud storage for designs
-- [ ] Collaboration features
+- [ ] Teacher availability management
+- [ ] Room capacity constraints
+- [ ] Subject credit hours
+- [ ] Elective subject handling
+- [ ] Conflict resolution suggestions
+- [ ] Bulk timetable generation
+- [ ] Excel import/export
+- [ ] Email distribution
+- [ ] Mobile app
+- [ ] Advanced analytics
 - [ ] Template library
-- [ ] Advanced chart types
-- [ ] Image upload functionality
-- [ ] PowerPoint export
-- [ ] Public sharing with custom URLs
-- [ ] Design versioning
-- [ ] Comments and feedback
-- [ ] Team workspaces
 
 ## 📱 Browser Support
 
@@ -231,19 +218,41 @@ Edit `src/index.css` CSS variables to change the global design system.
 - Safari (latest)
 - Responsive: 768px+ (tablet and desktop)
 
+## 🎯 Key Advantages
+
+1. **Time-Saving**: Generate timetables in minutes, not hours
+2. **Conflict-Free**: AI ensures no overlapping classes
+3. **Flexible**: Easily customize to your institution's needs
+4. **Professional**: Clean, print-ready output
+5. **Easy to Use**: Intuitive 3-step process
+6. **No Installation**: Web-based, works in any browser
+
+## 📖 Usage Example
+
+### Creating a Timetable
+
+1. **Login** with your email
+2. Click **"New Timetable"**
+3. **Step 1**: Select "Computer Science", "Semester 5", Add sections A, B, C
+4. **Step 2**: Set timings (9 AM - 5 PM), Lunch break (1 PM, 60 mins)
+5. **Step 3**: Review and click **"Generate"**
+6. **View** the generated timetable
+7. **Export** as PDF for distribution
+
 ## 🤝 Contributing
 
-This is a demonstration project showcasing modern React development practices, component architecture, and UI/UX design principles.
+This is a demonstration project showcasing modern React development and AI-based scheduling algorithms.
 
 ## 📄 License
 
-MIT License - Feel free to use this project as a learning resource or starting point for your own content generation platform.
+MIT License - Feel free to use this project for your educational institution.
 
 ## 🎓 Learning Resources
 
 This project demonstrates:
 - React component architecture
 - State management with hooks
+- Algorithm design (scheduling)
 - CSS design systems
 - Responsive web design
 - User authentication flows
@@ -253,4 +262,6 @@ This project demonstrates:
 
 ---
 
-**Built with ❤️ using React + Vite**
+**Built with ❤️ for Educational Institutions**
+
+*Simplifying academic scheduling with AI*

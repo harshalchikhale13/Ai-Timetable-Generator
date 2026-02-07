@@ -1,9 +1,9 @@
-# ⚡ Quick Start - ContentGen
+# ⚡ Quick Start - SmartSchedule AI Timetable Generator
 
 ## 🚀 Get Started in 3 Steps
 
 ### Step 1: Open the Application
-The development server is already running!
+The development server should be running!
 
 **Open your browser and go to:**
 ```
@@ -11,126 +11,243 @@ http://localhost:5173
 ```
 
 ### Step 2: Sign In
-1. Click **"Generate Your Design"** button
-2. Enter any email (e.g., `demo@contentgen.com`)
+1. Click **"Generate Timetable"** button
+2. Enter any email (e.g., `admin@college.edu`)
 3. Click **"Sign In with Email"**
 
-### Step 3: Create Your First Design
-1. Click **"New Design"**
-2. Choose **"Infographic"**
-3. Type: `Climate Change Statistics 2026`
-4. Click **"Generate Design"**
-5. Edit and customize in the visual editor
-6. Click **"Export"** → **"Download as PNG"**
+### Step 3: Generate Your First Timetable
+1. Click **"New Timetable"**
+2. **Step 1 - Basic Info:**
+   - Department: `Computer Science`
+   - Semester: `5`
+   - Sections: `A, B` (add more if needed)
+   - Click "Next"
 
-**That's it! You've created your first design! 🎉**
+3. **Step 2 - Time Configuration:**
+   - Start Time: `09:00`
+   - End Time: `17:00`
+   - Lunch Break: `13:00` (60 minutes)
+   - Working Days: Select Mon-Fri
+   - Click "Next"
 
----
+4. **Step 3 - Review & Generate:**
+   - Review your configuration
+   - Click **"Generate Timetable"**
 
-## 🎨 Try These Examples
+5. **View & Export:**
+   - Switch between sections (A, B)
+   - View the color-coded schedule
+   - Click **"Export"** → **"Download as PDF"**
 
-### Example 1: Social Media Post
-- Content Type: **Social Media Post**
-- Topic: `Product Launch Announcement`
-- Customize: Change colors to match your brand
-- Export: PNG for Instagram/Facebook
-
-### Example 2: Business Presentation
-- Content Type: **Presentation**
-- Topic: `Q1 Sales Report 2026`
-- Customize: Add your company colors
-- Export: PDF for sharing
-
-### Example 3: Data Infographic
-- Content Type: **Infographic**
-- Topic: `Remote Work Statistics`
-- Customize: Edit chart data
-- Export: PNG for blog posts
+**That's it! You've created your first AI-generated timetable! 🎉**
 
 ---
 
-## 🎯 Key Features to Explore
+## � Example Scenarios
 
-### In the Editor:
-1. **Left Sidebar**
-   - Click **"Elements"** to add sections
-   - Click **"Theme"** to change colors
+### Scenario 1: Engineering College
+- **Department**: Computer Science
+- **Semester**: 5
+- **Sections**: A, B, C
+- **Timings**: 9:00 AM - 5:00 PM
+- **Lunch**: 1:00 PM (60 mins)
+- **Days**: Monday - Friday
 
-2. **Canvas (Center)**
-   - Click any text to edit it
-   - Click sections to select them
+### Scenario 2: Multi-Department
+Create separate timetables for:
+- Computer Science - Sem 3
+- Electronics - Sem 5
+- Mechanical - Sem 7
 
-3. **Right Sidebar**
-   - Adjust font size with slider
-   - Change text alignment
-   - Pick custom colors
-   - Adjust spacing
+### Scenario 3: Custom Schedule
+- **Start**: 8:30 AM
+- **End**: 4:30 PM
+- **Lunch**: 12:30 PM (90 mins)
+- **Days**: Monday - Saturday
 
-### Dashboard Features:
-- **Search**: Find designs by name
-- **Grid/List**: Toggle view modes
-- **Actions (⋮)**: Edit, duplicate, or delete designs
+---
+
+## 📊 Understanding the Timetable
+
+### Color Coding
+- **Blue Cells**: Regular lectures with subject, teacher, and room
+- **Yellow Cells**: Lunch/Break periods
+
+### Information Displayed
+Each lecture cell shows:
+- 📚 **Subject Name** (e.g., "Data Structures")
+- 👨‍🏫 **Teacher** (e.g., "Dr. Smith")
+- 📍 **Room** (e.g., "Lab 1" or "Room 201")
+
+### Time Slots
+- Default: 60-minute slots
+- Automatically calculated based on start/end times
+- Lunch break is clearly marked
+
+---
+
+## � Key Features to Explore
+
+### 1. Dashboard
+- **Search**: Find timetables by name
+- **View All**: See all your generated timetables
+- **Quick Actions**: View or delete timetables
+
+### 2. Section Switching
+- Click section tabs (A, B, C) to view different schedules
+- Each section has its own unique timetable
+- All sections follow the same time structure
+
+### 3. Export Options
+- **PNG**: High-quality image for digital sharing
+- **PDF**: Print-ready document (landscape format)
+- **Excel**: Coming soon
+- **Share Link**: Coming soon
+
+### 4. Timetable Management
+- **Save**: Automatically saved to browser
+- **View**: Access anytime from dashboard
+- **Delete**: Remove unwanted timetables
+- **Export**: Download in multiple formats
 
 ---
 
 ## 💡 Pro Tips
 
-1. **Save Often**: Click "Save" button after major changes
-2. **Experiment**: Try different themes and colors
-3. **Use Suggestions**: Click suggestion chips for ideas
-4. **Duplicate Designs**: Create variations quickly
-5. **Export Multiple Formats**: Try both PNG and PDF
+1. **Plan Ahead**: Gather all information (departments, semesters, sections) before starting
+2. **Standard Timings**: Use consistent timings across departments for easier management
+3. **Section Names**: Use letters (A, B, C) or numbers (1, 2, 3) for sections
+4. **Export Early**: Download timetables as soon as generated
+5. **Multiple Timetables**: Create separate timetables for each semester/department
+
+---
+
+## 🔧 Common Configurations
+
+### Standard College Schedule
+```
+Start Time: 09:00 AM
+End Time: 05:00 PM
+Lunch Break: 01:00 PM (60 minutes)
+Working Days: Monday - Friday
+Slot Duration: 60 minutes
+Result: 7 lecture slots per day
+```
+
+### Extended Schedule
+```
+Start Time: 08:30 AM
+End Time: 05:30 PM
+Lunch Break: 12:30 PM (90 minutes)
+Working Days: Monday - Saturday
+Slot Duration: 60 minutes
+Result: 8 lecture slots per day
+```
+
+### Compact Schedule
+```
+Start Time: 09:00 AM
+End Time: 03:00 PM
+Lunch Break: 12:00 PM (45 minutes)
+Working Days: Monday - Friday
+Slot Duration: 60 minutes
+Result: 5 lecture slots per day
+```
 
 ---
 
 ## 📱 What You'll See
 
 ### Landing Page
-- Beautiful hero section
-- Feature showcase
-- Content type examples
-- Professional footer
+- Professional hero section
+- Feature highlights
+- How it works (3 steps)
+- Call-to-action buttons
+
+### Generator (3-Step Wizard)
+- **Step 1**: Department, semester, sections
+- **Step 2**: Timings and working days
+- **Step 3**: Review and generate
+
+### Timetable View
+- Section selector tabs
+- Color-coded grid layout
+- Subject, teacher, and room info
+- Export and save options
 
 ### Dashboard
-- All your saved designs
-- Search and filter
-- Quick actions
-- Clean, organized layout
-
-### Visual Editor
-- Three-panel interface
-- Live preview
-- Real-time editing
-- Professional tools
+- All your timetables
+- Search functionality
+- Quick view/delete actions
+- Create new timetable button
 
 ---
 
-## 🔧 Need Help?
+## 🎓 Sample Subjects by Department
 
-### Quick Links
-- **Full Guide**: See `USAGE_GUIDE.md`
-- **Technical Details**: See `ARCHITECTURE.md`
-- **Features List**: See `README.md`
-- **Project Status**: See `PROJECT_SUMMARY.md`
+### Computer Science
+- Data Structures
+- Algorithms
+- Database Systems
+- Operating Systems
+- Computer Networks
+- Software Engineering
 
-### Common Questions
+### Electronics
+- Digital Electronics
+- Microprocessors
+- Signal Processing
+- Communication Systems
+- VLSI Design
 
-**Q: Where are my designs saved?**
+### Mechanical
+- Thermodynamics
+- Fluid Mechanics
+- Machine Design
+- Manufacturing
+- CAD/CAM
+
+---
+
+## ❓ Quick FAQ
+
+**Q: Where are timetables saved?**
 A: In your browser's localStorage. They persist across sessions.
 
-**Q: Can I edit designs later?**
-A: Yes! Go to Dashboard → Click design → Edit in the editor.
+**Q: Can I edit a generated timetable?**
+A: Currently, you can regenerate with different parameters. Manual editing coming soon!
 
-**Q: How do I change colors?**
-A: In the editor, click "Theme" tab in left sidebar.
+**Q: How many sections can I add?**
+A: Unlimited! Add as many sections as needed (A, B, C, D, E...).
 
-**Q: What export formats are available?**
-A: PNG (high-res image) and PDF (document). PPT coming soon!
+**Q: Can I customize subjects?**
+A: The current version uses predefined subjects. Custom subjects coming in future updates!
+
+**Q: What if I need different timings for different days?**
+A: Currently, all working days use the same timing. Day-specific timings coming soon!
+
+**Q: Can I share timetables with students?**
+A: Yes! Export as PDF and share via email or print copies.
+
+---
+
+## 🚀 Next Steps
+
+1. **Generate Multiple Timetables**: Create for all your departments/semesters
+2. **Export All**: Download PDFs for distribution
+3. **Share with Faculty**: Send to teachers for review
+4. **Print Copies**: Display in classrooms and notice boards
+5. **Update as Needed**: Regenerate if changes are required
 
 ---
 
 ## 🎉 You're Ready!
 
-Open **http://localhost:5173** and start creating amazing content!
+Open **http://localhost:5173** and start creating perfect timetables for your institution!
 
-**Happy Designing! 🎨✨**
+**Happy Scheduling! 📅✨**
+
+---
+
+*For detailed documentation, see README.md*
+*For technical details, see ARCHITECTURE.md*

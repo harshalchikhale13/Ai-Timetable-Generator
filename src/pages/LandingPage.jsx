@@ -1,47 +1,45 @@
-import { Sparkles, Zap, Layout, Share2, Download, Palette } from 'lucide-react';
+import { Calendar, Clock, Users, Brain, Download, Share2, CheckCircle, Sparkles } from 'lucide-react';
 import './LandingPage.css';
 
 function LandingPage({ onGetStarted, onLogin, onDashboard, user }) {
     const features = [
         {
-            icon: <Sparkles size={32} />,
+            icon: <Brain size={32} />,
             title: 'AI-Powered Generation',
-            description: 'Create stunning designs in seconds with intelligent content generation'
+            description: 'Intelligent algorithms create conflict-free timetables automatically'
         },
         {
-            icon: <Layout size={32} />,
-            title: 'Multiple Formats',
-            description: 'Infographics, presentations, social posts, reports, and more'
+            icon: <Calendar size={32} />,
+            title: 'Multi-Semester Support',
+            description: 'Generate timetables for multiple semesters and departments simultaneously'
         },
         {
-            icon: <Palette size={32} />,
-            title: 'Customizable Themes',
-            description: 'Choose from beautiful color palettes and fonts to match your brand'
+            icon: <Users size={32} />,
+            title: 'Teacher Management',
+            description: 'Assign teachers efficiently while avoiding scheduling conflicts'
         },
         {
-            icon: <Zap size={32} />,
-            title: 'Drag & Drop Editor',
-            description: 'Intuitive visual editor with real-time preview and editing'
+            icon: <Clock size={32} />,
+            title: 'Flexible Scheduling',
+            description: 'Customize time slots, breaks, and working days to fit your institution'
+        },
+        {
+            icon: <CheckCircle size={32} />,
+            title: 'Conflict Detection',
+            description: 'Automatic detection and resolution of scheduling conflicts'
         },
         {
             icon: <Download size={32} />,
-            title: 'Export Anywhere',
-            description: 'Download as PNG, PDF, or PPT - ready to share anywhere'
-        },
-        {
-            icon: <Share2 size={32} />,
-            title: 'Easy Sharing',
-            description: 'Generate shareable links and collaborate with your team'
+            title: 'Export & Print',
+            description: 'Download timetables as PDF or Excel for easy distribution'
         }
     ];
 
-    const contentTypes = [
-        { name: 'Infographics', count: '1000+' },
-        { name: 'Presentations', count: '800+' },
-        { name: 'Social Posts', count: '1200+' },
-        { name: 'Reports', count: '600+' },
-        { name: 'Diagrams', count: '400+' },
-        { name: 'Resumes', count: '300+' }
+    const benefits = [
+        { title: 'Save Time', description: 'Generate timetables in minutes, not hours' },
+        { title: 'Reduce Conflicts', description: 'AI ensures no overlapping classes' },
+        { title: 'Optimize Resources', description: 'Efficient use of rooms and teachers' },
+        { title: 'Easy Updates', description: 'Modify and regenerate anytime' }
     ];
 
     return (
@@ -51,8 +49,8 @@ function LandingPage({ onGetStarted, onLogin, onDashboard, user }) {
                 <div className="container">
                     <div className="nav-content">
                         <div className="logo">
-                            <Sparkles size={28} className="logo-icon" />
-                            <span className="logo-text">ContentGen</span>
+                            <Calendar size={28} className="logo-icon" />
+                            <span className="logo-text">SmartSchedule</span>
                         </div>
                         <div className="nav-actions">
                             {user ? (
@@ -77,23 +75,24 @@ function LandingPage({ onGetStarted, onLogin, onDashboard, user }) {
                 <div className="container">
                     <div className="hero-content animate-fade-in">
                         <div className="hero-badge">
-                            <Zap size={16} />
-                            <span>AI-Powered Design Platform</span>
+                            <Sparkles size={16} />
+                            <span>AI-Powered Timetable Generator</span>
                         </div>
                         <h1 className="hero-title">
-                            Create Stunning
-                            <span className="gradient-text"> Visual Content</span>
+                            Generate Perfect
+                            <span className="gradient-text"> College Timetables</span>
                             <br />
-                            in Seconds
+                            in Minutes
                         </h1>
                         <p className="hero-subtitle">
-                            Transform your ideas into professional infographics, presentations, and social media content
-                            with our intelligent design generator. No design skills required.
+                            Automate your academic scheduling with our intelligent timetable generator.
+                            Create conflict-free schedules for multiple departments, semesters, and sections
+                            with just a few clicks.
                         </p>
                         <div className="hero-cta">
                             <button onClick={onGetStarted} className="btn btn-primary btn-lg">
-                                <Sparkles size={20} />
-                                Generate Your Design
+                                <Calendar size={20} />
+                                Generate Timetable
                             </button>
                             <button className="btn btn-outline btn-lg">
                                 Watch Demo
@@ -101,38 +100,43 @@ function LandingPage({ onGetStarted, onLogin, onDashboard, user }) {
                         </div>
                         <div className="hero-stats">
                             <div className="stat">
+                                <div className="stat-value">1000+</div>
+                                <div className="stat-label">Institutions</div>
+                            </div>
+                            <div className="stat">
                                 <div className="stat-value">50K+</div>
-                                <div className="stat-label">Designs Created</div>
+                                <div className="stat-label">Timetables Generated</div>
                             </div>
                             <div className="stat">
-                                <div className="stat-value">10K+</div>
-                                <div className="stat-label">Happy Users</div>
-                            </div>
-                            <div className="stat">
-                                <div className="stat-value">4.9/5</div>
-                                <div className="stat-label">User Rating</div>
+                                <div className="stat-value">99%</div>
+                                <div className="stat-label">Conflict-Free</div>
                             </div>
                         </div>
                     </div>
                 </div>
             </section>
 
-            {/* Content Types Section */}
+            {/* Benefits Section */}
             <section className="content-types-section">
                 <div className="container">
-                    <h2 className="section-title">Create Any Type of Content</h2>
+                    <h2 className="section-title">Why Choose SmartSchedule?</h2>
                     <p className="section-subtitle">
-                        From infographics to presentations, we've got you covered
+                        The most efficient way to manage academic scheduling
                     </p>
                     <div className="content-types-grid">
-                        {contentTypes.map((type, index) => (
+                        {benefits.map((benefit, index) => (
                             <div
-                                key={type.name}
+                                key={benefit.title}
                                 className="content-type-card animate-scale-in"
                                 style={{ animationDelay: `${index * 100}ms` }}
                             >
-                                <div className="content-type-count">{type.count}</div>
-                                <div className="content-type-name">{type.name}</div>
+                                <div className="content-type-count">
+                                    <CheckCircle size={32} />
+                                </div>
+                                <div className="content-type-name">{benefit.title}</div>
+                                <p style={{ fontSize: '0.875rem', color: 'var(--neutral-600)', margin: 0 }}>
+                                    {benefit.description}
+                                </p>
                             </div>
                         ))}
                     </div>
@@ -142,9 +146,9 @@ function LandingPage({ onGetStarted, onLogin, onDashboard, user }) {
             {/* Features Section */}
             <section className="features-section">
                 <div className="container">
-                    <h2 className="section-title">Everything You Need to Create</h2>
+                    <h2 className="section-title">Powerful Features</h2>
                     <p className="section-subtitle">
-                        Powerful features to bring your ideas to life
+                        Everything you need for perfect academic scheduling
                     </p>
                     <div className="features-grid">
                         {features.map((feature, index) => (
@@ -162,17 +166,56 @@ function LandingPage({ onGetStarted, onLogin, onDashboard, user }) {
                 </div>
             </section>
 
+            {/* How It Works */}
+            <section className="content-types-section" style={{ background: 'white' }}>
+                <div className="container">
+                    <h2 className="section-title">How It Works</h2>
+                    <p className="section-subtitle">
+                        Generate your timetable in 3 simple steps
+                    </p>
+                    <div className="features-grid" style={{ maxWidth: '900px', margin: '0 auto' }}>
+                        <div className="feature-card">
+                            <div className="feature-icon" style={{ background: 'linear-gradient(135deg, #0ea5e9, #06b6d4)' }}>
+                                <span style={{ fontSize: '2rem', fontWeight: '800', color: 'white' }}>1</span>
+                            </div>
+                            <h3 className="feature-title">Enter Details</h3>
+                            <p className="feature-description">
+                                Provide department, semester, sections, and time preferences
+                            </p>
+                        </div>
+                        <div className="feature-card">
+                            <div className="feature-icon" style={{ background: 'linear-gradient(135deg, #8b5cf6, #a855f7)' }}>
+                                <span style={{ fontSize: '2rem', fontWeight: '800', color: 'white' }}>2</span>
+                            </div>
+                            <h3 className="feature-title">AI Generates</h3>
+                            <p className="feature-description">
+                                Our algorithm creates an optimized, conflict-free schedule
+                            </p>
+                        </div>
+                        <div className="feature-card">
+                            <div className="feature-icon" style={{ background: 'linear-gradient(135deg, #10b981, #059669)' }}>
+                                <span style={{ fontSize: '2rem', fontWeight: '800', color: 'white' }}>3</span>
+                            </div>
+                            <h3 className="feature-title">Export & Share</h3>
+                            <p className="feature-description">
+                                Download as PDF/Excel and share with students and faculty
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
             {/* CTA Section */}
             <section className="cta-section">
                 <div className="container">
                     <div className="cta-content">
-                        <h2 className="cta-title">Ready to Create Something Amazing?</h2>
+                        <h2 className="cta-title">Ready to Simplify Your Scheduling?</h2>
                         <p className="cta-subtitle">
-                            Join thousands of creators who trust ContentGen for their visual content needs
+                            Join hundreds of educational institutions using SmartSchedule
                         </p>
                         <button onClick={onGetStarted} className="btn btn-primary btn-lg">
-                            <Sparkles size={20} />
-                            Start Creating Now
+                            <Calendar size={20} />
+                            Start Generating Now
                         </button>
                     </div>
                 </div>
@@ -184,11 +227,11 @@ function LandingPage({ onGetStarted, onLogin, onDashboard, user }) {
                     <div className="footer-content">
                         <div className="footer-brand">
                             <div className="logo">
-                                <Sparkles size={24} className="logo-icon" />
-                                <span className="logo-text">ContentGen</span>
+                                <Calendar size={24} className="logo-icon" />
+                                <span className="logo-text">SmartSchedule</span>
                             </div>
                             <p className="footer-tagline">
-                                Create stunning visual content in seconds
+                                AI-powered timetable generation for educational institutions
                             </p>
                         </div>
                         <div className="footer-links">
@@ -196,24 +239,24 @@ function LandingPage({ onGetStarted, onLogin, onDashboard, user }) {
                                 <h4>Product</h4>
                                 <a href="#">Features</a>
                                 <a href="#">Pricing</a>
-                                <a href="#">Templates</a>
+                                <a href="#">Demo</a>
+                            </div>
+                            <div className="footer-column">
+                                <h4>Resources</h4>
+                                <a href="#">Documentation</a>
+                                <a href="#">Tutorials</a>
+                                <a href="#">Support</a>
                             </div>
                             <div className="footer-column">
                                 <h4>Company</h4>
                                 <a href="#">About</a>
-                                <a href="#">Blog</a>
-                                <a href="#">Careers</a>
-                            </div>
-                            <div className="footer-column">
-                                <h4>Support</h4>
-                                <a href="#">Help Center</a>
                                 <a href="#">Contact</a>
                                 <a href="#">Privacy</a>
                             </div>
                         </div>
                     </div>
                     <div className="footer-bottom">
-                        <p>&copy; 2026 ContentGen. All rights reserved.</p>
+                        <p>&copy; 2026 SmartSchedule. All rights reserved.</p>
                     </div>
                 </div>
             </footer>

@@ -1,14 +1,14 @@
-import { Plus, LogOut, Search, Grid, List, MoreVertical, Edit2, Copy, Trash2, Sparkles } from 'lucide-react';
+import { Plus, LogOut, Search, Grid, List, MoreVertical, Eye, Trash2, Calendar, Sparkles, Settings } from 'lucide-react';
 import { useState } from 'react';
 import './Dashboard.css';
 
-function Dashboard({ user, designs, onNewDesign, onEditDesign, onDeleteDesign, onDuplicateDesign, onLogout }) {
+function Dashboard({ user, timetables, onNewTimetable, onViewTimetable, onDeleteTimetable, onLogout, onSettings }) {
     const [viewMode, setViewMode] = useState('grid');
     const [searchQuery, setSearchQuery] = useState('');
     const [activeMenu, setActiveMenu] = useState(null);
 
-    const filteredDesigns = designs.filter(design =>
-        design.name.toLowerCase().includes(searchQuery.toLowerCase())
+    const filteredTimetables = timetables.filter(timetable =>
+        timetable.name.toLowerCase().includes(searchQuery.toLowerCase())
     );
 
     const formatDate = (dateString) => {
@@ -16,8 +16,8 @@ function Dashboard({ user, designs, onNewDesign, onEditDesign, onDeleteDesign, o
         return date.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
     };
 
-    const handleMenuToggle = (designId) => {
-        setActiveMenu(activeMenu === designId ? null : designId);
+    const handleMenuToggle = (timetableId) => {
+        setActiveMenu(activeMenu === timetableId ? null : timetableId);
     };
 
     return (
@@ -27,8 +27,8 @@ function Dashboard({ user, designs, onNewDesign, onEditDesign, onDeleteDesign, o
                 <div className="container-fluid">
                     <div className="header-content">
                         <div className="logo">
-                            <Sparkles size={28} className="logo-icon" />
-                            <span className="logo-text">ContentGen</span>
+                            <Calendar size={28} className="logo-icon" />
+                            <span className="logo-text">SmartSchedule</span>
                         </div>
                         <div className="header-actions">
                             <div className="user-info">
@@ -52,15 +52,21 @@ function Dashboard({ user, designs, onNewDesign, onEditDesign, onDeleteDesign, o
                     {/* Page Header */}
                     <div className="page-header">
                         <div>
-                            <h1>My Designs</h1>
+                            <h1>My Timetables</h1>
                             <p className="page-subtitle">
-                                {designs.length} {designs.length === 1 ? 'design' : 'designs'} created
+                                {timetables.length} {timetables.length === 1 ? 'timetable' : 'timetables'} created
                             </p>
                         </div>
-                        <button onClick={onNewDesign} className="btn btn-primary">
-                            <Plus size={20} />
-                            New Design
-                        </button>
+                        <div className="header-buttons">
+                            <button onClick={onSettings} className="btn btn-outline">
+                                <Settings size={20} />
+                                Manage Teachers & Subjects
+                            </button>
+                            <button onClick={onNewTimetable} className="btn btn-primary">
+                                <Plus size={20} />
+                                New Timetable
+                            </button>
+                        </div>
                     </div>
 
                     {/* Toolbar */}
@@ -69,7 +75,7 @@ function Dashboard({ user, designs, onNewDesign, onEditDesign, onDeleteDesign, o
                             <Search size={20} className="search-icon" />
                             <input
                                 type="text"
-                                placeholder="Search designs..."
+                                placeholder="Search timetables..."
                                 className="search-input"
                                 value={searchQuery}
                                 onChange={(e) => setSearchQuery(e.target.value)}
@@ -91,64 +97,63 @@ function Dashboard({ user, designs, onNewDesign, onEditDesign, onDeleteDesign, o
                         </div>
                     </div>
 
-                    {/* Designs Grid/List */}
-                    {filteredDesigns.length === 0 ? (
+                    {/* Timetables Grid/List */}
+                    {filteredTimetables.length === 0 ? (
                         <div className="empty-state">
                             <div className="empty-icon">
-                                <Sparkles size={64} />
+                                <Calendar size={64} />
                             </div>
-                            <h2>No designs yet</h2>
-                            <p>Create your first design to get started</p>
-                            <button onClick={onNewDesign} className="btn btn-primary">
+                            <h2>No timetables yet</h2>
+                            <p>Create your first timetable to get started</p>
+                            <button onClick={onNewTimetable} className="btn btn-primary">
                                 <Plus size={20} />
-                                Create Design
+                                Create Timetable
                             </button>
                         </div>
                     ) : (
                         <div className={`designs-${viewMode}`}>
-                            {filteredDesigns.map((design) => (
-                                <div key={design.id} className="design-card">
-                                    <div className="design-preview" onClick={() => onEditDesign(design)}>
-                                        <div className="preview-content" style={{ background: design.theme.backgroundColor }}>
-                                            <div className="preview-title" style={{ color: design.theme.textColor }}>
-                                                {design.topic}
+                            {filteredTimetables.map((timetable) => (
+                                <div key={timetable.id} className="design-card">
+                                    <div className="design-preview" onClick={() => onViewTimetable(timetable)}>
+                                        <div className="preview-content" style={{ background: 'linear-gradient(135deg, #f0f9ff, #e0f2fe)' }}>
+                                            <div className="preview-title" style={{ color: '#0c4a6e' }}>
+                                                {timetable.department}
                                             </div>
-                                            <div className="preview-type">{design.contentType.name}</div>
+                                            <div className="preview-type">Semester {timetable.semester}</div>
+                                            <div className="timetable-stats">
+                                                <span className="stat-badge">
+                                                    <Calendar size={14} />
+                                                    {timetable.sections.length} Sections
+                                                </span>
+                                            </div>
                                         </div>
                                     </div>
                                     <div className="design-info">
                                         <div className="design-details">
-                                            <h3 className="design-name">{design.name}</h3>
-                                            <p className="design-date">{formatDate(design.createdAt)}</p>
+                                            <h3 className="design-name">{timetable.name}</h3>
+                                            <p className="design-date">{formatDate(timetable.createdAt)}</p>
                                         </div>
                                         <div className="design-actions">
                                             <button
                                                 className="action-menu-btn"
-                                                onClick={() => handleMenuToggle(design.id)}
+                                                onClick={() => handleMenuToggle(timetable.id)}
                                             >
                                                 <MoreVertical size={20} />
                                             </button>
-                                            {activeMenu === design.id && (
+                                            {activeMenu === timetable.id && (
                                                 <div className="action-menu">
                                                     <button onClick={() => {
-                                                        onEditDesign(design);
+                                                        onViewTimetable(timetable);
                                                         setActiveMenu(null);
                                                     }}>
-                                                        <Edit2 size={16} />
-                                                        Edit
-                                                    </button>
-                                                    <button onClick={() => {
-                                                        onDuplicateDesign(design);
-                                                        setActiveMenu(null);
-                                                    }}>
-                                                        <Copy size={16} />
-                                                        Duplicate
+                                                        <Eye size={16} />
+                                                        View
                                                     </button>
                                                     <button
                                                         className="danger"
                                                         onClick={() => {
-                                                            if (confirm('Are you sure you want to delete this design?')) {
-                                                                onDeleteDesign(design.id);
+                                                            if (confirm('Are you sure you want to delete this timetable?')) {
+                                                                onDeleteTimetable(timetable.id);
                                                             }
                                                             setActiveMenu(null);
                                                         }}

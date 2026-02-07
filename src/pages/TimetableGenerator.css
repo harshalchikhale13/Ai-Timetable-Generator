@@ -1,0 +1,247 @@
+.timetable-generator {
+    min-height: 100vh;
+    background: linear-gradient(180deg, var(--neutral-50) 0%, var(--primary-50) 100%);
+    padding: 2rem 0 4rem;
+    position: relative;
+}
+
+.generator-header {
+    text-align: center;
+    margin: 4rem 0 3rem;
+}
+
+.generator-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+.step-indicator {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.step-dot {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: white;
+    border: 2px solid var(--neutral-300);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    color: var(--neutral-500);
+    transition: all var(--transition-base);
+}
+
+.step-dot.active {
+    background: linear-gradient(135deg, var(--primary-600), var(--secondary-600));
+    border-color: var(--primary-600);
+    color: white;
+}
+
+.step-line {
+    flex: 1;
+    height: 2px;
+    background: var(--neutral-300);
+    transition: all var(--transition-base);
+}
+
+.step-line.active {
+    background: linear-gradient(90deg, var(--primary-600), var(--secondary-600));
+}
+
+.generator-content {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.generator-step {
+    background: white;
+    border-radius: var(--radius-2xl);
+    padding: 3rem;
+    box-shadow: var(--shadow-xl);
+    border: 1px solid var(--neutral-200);
+}
+
+.generator-step h2 {
+    font-size: 1.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.step-description {
+    color: var(--neutral-600);
+    margin-bottom: 2rem;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group .label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.sections-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.section-chip {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    background: var(--primary-50);
+    border: 2px solid var(--primary-200);
+    border-radius: var(--radius-full);
+    font-weight: 600;
+    color: var(--primary-700);
+}
+
+.remove-btn {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--primary-600);
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 1.25rem;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all var(--transition-base);
+}
+
+.remove-btn:hover {
+    background: var(--primary-700);
+}
+
+.days-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+    gap: 0.75rem;
+}
+
+.day-chip {
+    padding: 0.75rem;
+    background: var(--neutral-100);
+    border: 2px solid var(--neutral-300);
+    border-radius: var(--radius-lg);
+    font-weight: 600;
+    color: var(--neutral-700);
+    cursor: pointer;
+    transition: all var(--transition-base);
+}
+
+.day-chip:hover {
+    background: var(--neutral-200);
+}
+
+.day-chip.active {
+    background: linear-gradient(135deg, var(--primary-50), var(--secondary-50));
+    border-color: var(--primary-500);
+    color: var(--primary-700);
+}
+
+.button-group {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.button-group .btn {
+    flex: 1;
+}
+
+.review-card {
+    background: var(--neutral-50);
+    border-radius: var(--radius-xl);
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+.review-section {
+    margin-bottom: 2rem;
+}
+
+.review-section:last-child {
+    margin-bottom: 0;
+}
+
+.review-section h3 {
+    font-size: 1.125rem;
+    margin-bottom: 1rem;
+    color: var(--neutral-800);
+}
+
+.review-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--neutral-200);
+}
+
+.review-item:last-child {
+    border-bottom: none;
+}
+
+.review-label {
+    font-weight: 600;
+    color: var(--neutral-700);
+}
+
+.review-value {
+    color: var(--neutral-900);
+    font-weight: 500;
+}
+
+.spinning {
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 768px) {
+    .generator-step {
+        padding: 2rem;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .step-indicator {
+        max-width: 300px;
+    }
+
+    .step-dot {
+        width: 32px;
+        height: 32px;
+        font-size: 0.875rem;
+    }
+}
