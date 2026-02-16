@@ -3,7 +3,7 @@ import { Sparkles, Wand2, Lightbulb, ArrowRight, Loader } from 'lucide-react';
 import { enhancePrompt } from '../services/aiService';
 import './AIPromptEnhancer.css';
 
-function AIPromptEnhancer({ config, onEnhance, onSkip }) {
+function AIPromptEnhancer({ config, institutionData, onEnhance, onSkip }) {
     const [description, setDescription] = useState('');
     const [isEnhancing, setIsEnhancing] = useState(false);
     const [enhancedData, setEnhancedData] = useState(null);
@@ -26,7 +26,8 @@ function AIPromptEnhancer({ config, onEnhance, onSkip }) {
         };
 
         try {
-            const enhanced = await enhancePrompt(input);
+            // Pass institutionData to AI service
+            const enhanced = await enhancePrompt(input, institutionData);
             setEnhancedData(enhanced);
             setShowSuggestions(false);
         } catch (error) {

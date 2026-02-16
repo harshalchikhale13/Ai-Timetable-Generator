@@ -79,11 +79,52 @@ function App() {
     setCurrentPage('aiprompt'); // Start with AI prompt
   };
 
-  const handleGenerateTimetable = (config) => {
-    // Generate timetable using AI algorithm
+  const handleGenerateTimetable = async (config) => {
+    try {
+      // 1. Try Backend CSP Generator
+      const response = await fetch('http://localhost:5000/api/timetable/generate', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          ...config,
+          institutionData // Pass stored teachers/subjects/rooms to backend
+        }),
+      });
+
+      if (response.ok) {
+        const result = await response.json();
+        if (result.success && result.data) {
+          console.log("Generated via Backend CSP!");
+          setCurrentTimetable(result.data);
+          // Save to local storage for persistence
+          const newTimetables = [...timetables, result.data];
+          setTimetables(newTimetables);
+          localStorage.setItem('timetables', JSON.stringify(newTimetables));
+          setCurrentPage('view');
+          return;
+        }
+      } else {
+        console.warn("Backend generation failed, falling back to local...");
+      }
+    } catch (error) {
+      console.error("Backend API error:", error);
+      console.log("Falling back to local generator...");
+    }
+
+    // 2. Fallback to Local Generator (if backend fails)
     const newTimetable = generateTimetable(config);
     setCurrentTimetable(newTimetable);
     setCurrentPage('view');
+
+    // Save locally
+    const existingIndex = timetables.findIndex(t => t.id === newTimetable.id);
+    if (existingIndex === -1) {
+      const newTimetables = [...timetables, newTimetable];
+      setTimetables(newTimetables);
+      localStorage.setItem('timetables', JSON.stringify(newTimetables));
+    }
   };
 
   const generateTimetable = (config) => {
@@ -310,6 +351,7 @@ function App() {
               semester: '1',
               sections: ['A', 'B']
             }}
+            institutionData={institutionData}
             onEnhance={(enhanced) => {
               setAiPromptConfig(enhanced);
               setCurrentPage('generator');

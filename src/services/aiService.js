@@ -1,36 +1,80 @@
 // AI Service for Smart Timetable Generation
 // This service handles AI-powered features like prompt enhancement and intelligent scheduling
+// NOW USES ONLY STORED INSTITUTION DATA - NO HARDCODED VALUES
 
 /**
  * Enhance user's timetable requirements using AI
  * Takes basic input and generates detailed, optimized requirements
+ * NOW USES ONLY STORED INSTITUTION DATA
  */
-export const enhancePrompt = async (userInput) => {
-    // Simulate AI processing (in production, this would call an AI API like OpenAI, Gemini, etc.)
-    return new Promise((resolve) => {
-        setTimeout(() => {
-            const enhanced = analyzeAndEnhance(userInput);
-            resolve(enhanced);
-        }, 1500);
-    });
+/**
+ * Enhance user's timetable requirements using AI
+ * Takes basic input and generates detailed, optimized requirements
+ * INTEGRATES BACKEND NLP PARSER + STORED DATA
+ */
+export const enhancePrompt = async (userInput, institutionData) => {
+    // 1. Local Logic: Get Suggestions from Stored Data
+    const localAnalysis = analyzeAndEnhance(userInput, institutionData);
+
+    // 2. Backend Logic: Parse Natural Language Prompt (if description exists)
+    let backendInsights = [];
+    if (userInput.description) {
+        try {
+            const response = await fetch('http://localhost:5000/api/ai/parse-prompt', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    prompt: userInput.description,
+                    institutionData // Pass context to backend
+                })
+            });
+
+            if (response.ok) {
+                const result = await response.json();
+                if (result.success && result.data.summary) {
+                    backendInsights.push({
+                        type: 'insight',
+                        title: 'Prompt Analysis',
+                        message: result.data.summary,
+                        priority: 'high'
+                    });
+                }
+            }
+        } catch (error) {
+            console.warn("Backend AI Parse failed, skipping...", error);
+        }
+    }
+
+    // 3. Merge Results
+    return {
+        ...localAnalysis,
+        enhanced: {
+            ...localAnalysis.enhanced,
+            aiRecommendations: [
+                ...backendInsights,
+                ...localAnalysis.enhanced.aiRecommendations
+            ]
+        }
+    };
 };
 
 /**
  * Analyze user input and provide intelligent enhancements
+ * USES ONLY STORED DATA - NO HARDCODED VALUES
  */
-const analyzeAndEnhance = (input) => {
+const analyzeAndEnhance = (input, institutionData) => {
     const { department, semester, sections, description } = input;
-
-    // AI-powered analysis
+    // ... rest of function ... as before
+    // AI-powered analysis using ONLY stored data
     const analysis = {
         original: input,
         enhanced: {
             ...input,
-            suggestedSubjects: getSuggestedSubjects(department, semester),
-            suggestedTeachers: getSuggestedTeachers(department),
-            suggestedRooms: getSuggestedRooms(department),
+            suggestedSubjects: getSuggestedSubjects(department, semester, institutionData),
+            suggestedTeachers: getSuggestedTeachers(department, institutionData),
+            suggestedRooms: getSuggestedRooms(department, institutionData),
             optimizedSchedule: getOptimizedSchedule(semester),
-            aiRecommendations: getAIRecommendations(input)
+            aiRecommendations: getAIRecommendations(input, institutionData)
         }
     };
 
@@ -39,101 +83,66 @@ const analyzeAndEnhance = (input) => {
 
 /**
  * Get AI-suggested subjects based on department and semester
+ * USES ONLY STORED DATA FROM institutionData
  */
-const getSuggestedSubjects = (department, semester) => {
-    const subjectDatabase = {
-        'Computer Science': {
-            '1': ['Programming Fundamentals', 'Digital Logic', 'Mathematics I', 'Physics', 'English'],
-            '2': ['Data Structures', 'Computer Organization', 'Mathematics II', 'Chemistry', 'Technical Writing'],
-            '3': ['Object Oriented Programming', 'Database Systems', 'Discrete Mathematics', 'Operating Systems'],
-            '4': ['Algorithms', 'Computer Networks', 'Software Engineering', 'Web Technologies'],
-            '5': ['Machine Learning', 'Compiler Design', 'Computer Graphics', 'Cloud Computing', 'Cyber Security'],
-            '6': ['Artificial Intelligence', 'Mobile Computing', 'Big Data Analytics', 'IoT', 'Blockchain'],
-            '7': ['Deep Learning', 'Natural Language Processing', 'Advanced Algorithms', 'Distributed Systems'],
-            '8': ['Project Work', 'Seminar', 'Elective I', 'Elective II']
-        },
-        'Electronics': {
-            '1': ['Basic Electronics', 'Circuit Theory', 'Mathematics I', 'Physics', 'Engineering Drawing'],
-            '2': ['Electronic Devices', 'Network Analysis', 'Mathematics II', 'Chemistry', 'Programming'],
-            '3': ['Digital Electronics', 'Signals and Systems', 'Electromagnetic Theory', 'Microprocessors'],
-            '4': ['Analog Circuits', 'Communication Systems', 'Control Systems', 'VLSI Design'],
-            '5': ['Embedded Systems', 'Digital Signal Processing', 'Wireless Communication', 'Power Electronics'],
-            '6': ['Microcontrollers', 'Optical Communication', 'Antenna Theory', 'RF Engineering'],
-            '7': ['Advanced Communication', 'Robotics', 'FPGA Design', 'Sensor Networks'],
-            '8': ['Project Work', 'Seminar', 'Elective I', 'Elective II']
-        },
-        'Mechanical': {
-            '1': ['Engineering Mechanics', 'Engineering Drawing', 'Mathematics I', 'Physics', 'Workshop'],
-            '2': ['Strength of Materials', 'Thermodynamics', 'Mathematics II', 'Chemistry', 'Manufacturing'],
-            '3': ['Fluid Mechanics', 'Machine Design', 'Material Science', 'Kinematics'],
-            '4': ['Heat Transfer', 'Dynamics of Machinery', 'Production Technology', 'CAD/CAM'],
-            '5': ['Automobile Engineering', 'Refrigeration', 'Industrial Engineering', 'Finite Element Analysis'],
-            '6': ['Mechatronics', 'Robotics', 'Advanced Manufacturing', 'CFD'],
-            '7': ['Advanced Machine Design', 'Renewable Energy', 'Additive Manufacturing', 'Vibration Analysis'],
-            '8': ['Project Work', 'Seminar', 'Elective I', 'Elective II']
-        }
-    };
+const getSuggestedSubjects = (department, semester, institutionData) => {
+    // Filter subjects by department from stored data
+    const departmentSubjects = institutionData.subjects.filter(
+        s => s.department === department
+    );
 
-    return subjectDatabase[department]?.[semester] || [];
+    // If no subjects found, return empty array with a message
+    if (departmentSubjects.length === 0) {
+        return [];
+    }
+
+    // Return subject names
+    return departmentSubjects.map(s => s.name);
 };
 
 /**
  * Get AI-suggested teachers based on department
+ * USES ONLY STORED DATA FROM institutionData
  */
-const getSuggestedTeachers = (department) => {
-    const teacherDatabase = {
-        'Computer Science': [
-            { name: 'Dr. Sarah Johnson', specialization: 'AI/ML', experience: '15 years' },
-            { name: 'Prof. Michael Chen', specialization: 'Algorithms', experience: '12 years' },
-            { name: 'Dr. Emily Rodriguez', specialization: 'Database Systems', experience: '10 years' },
-            { name: 'Prof. David Kumar', specialization: 'Networks', experience: '8 years' },
-            { name: 'Dr. Lisa Wang', specialization: 'Software Engineering', experience: '14 years' },
-            { name: 'Prof. James Anderson', specialization: 'Web Technologies', experience: '9 years' }
-        ],
-        'Electronics': [
-            { name: 'Dr. Robert Wilson', specialization: 'VLSI', experience: '16 years' },
-            { name: 'Prof. Maria Garcia', specialization: 'Communication', experience: '11 years' },
-            { name: 'Dr. Thomas Lee', specialization: 'Embedded Systems', experience: '13 years' },
-            { name: 'Prof. Jennifer Taylor', specialization: 'Signal Processing', experience: '10 years' }
-        ],
-        'Mechanical': [
-            { name: 'Dr. William Brown', specialization: 'Thermodynamics', experience: '18 years' },
-            { name: 'Prof. Patricia Davis', specialization: 'Machine Design', experience: '12 years' },
-            { name: 'Dr. Christopher Miller', specialization: 'Manufacturing', experience: '14 years' },
-            { name: 'Prof. Amanda Martinez', specialization: 'CAD/CAM', experience: '9 years' }
-        ]
-    };
+const getSuggestedTeachers = (department, institutionData) => {
+    // Filter teachers by department from stored data
+    const departmentTeachers = institutionData.teachers.filter(
+        t => t.department === department
+    );
 
-    return teacherDatabase[department] || [];
+    // If no teachers found, return empty array
+    if (departmentTeachers.length === 0) {
+        return [];
+    }
+
+    // Return teacher info
+    return departmentTeachers.map(t => ({
+        name: t.name,
+        specialization: t.specialization || 'General',
+        experience: t.experience || 'N/A'
+    }));
 };
 
 /**
  * Get AI-suggested rooms based on department
+ * USES ONLY STORED DATA FROM institutionData
  */
-const getSuggestedRooms = (department) => {
-    const roomDatabase = {
-        'Computer Science': [
-            { name: 'CS Lab 1', type: 'Lab', capacity: 60, facilities: ['Computers', 'Projector', 'AC'] },
-            { name: 'CS Lab 2', type: 'Lab', capacity: 60, facilities: ['Computers', 'Projector', 'AC'] },
-            { name: 'Room 201', type: 'Classroom', capacity: 80, facilities: ['Projector', 'AC', 'Whiteboard'] },
-            { name: 'Room 202', type: 'Classroom', capacity: 80, facilities: ['Projector', 'AC', 'Whiteboard'] },
-            { name: 'Seminar Hall A', type: 'Seminar', capacity: 120, facilities: ['Audio System', 'Projector', 'AC'] }
-        ],
-        'Electronics': [
-            { name: 'EC Lab 1', type: 'Lab', capacity: 50, facilities: ['Equipment', 'Projector', 'AC'] },
-            { name: 'EC Lab 2', type: 'Lab', capacity: 50, facilities: ['Equipment', 'Projector', 'AC'] },
-            { name: 'Room 301', type: 'Classroom', capacity: 70, facilities: ['Projector', 'AC', 'Whiteboard'] },
-            { name: 'Room 302', type: 'Classroom', capacity: 70, facilities: ['Projector', 'AC', 'Whiteboard'] }
-        ],
-        'Mechanical': [
-            { name: 'Workshop 1', type: 'Workshop', capacity: 40, facilities: ['Machines', 'Tools'] },
-            { name: 'ME Lab', type: 'Lab', capacity: 50, facilities: ['Equipment', 'Projector'] },
-            { name: 'Room 401', type: 'Classroom', capacity: 75, facilities: ['Projector', 'AC', 'Whiteboard'] },
-            { name: 'Room 402', type: 'Classroom', capacity: 75, facilities: ['Projector', 'AC', 'Whiteboard'] }
-        ]
-    };
+const getSuggestedRooms = (department, institutionData) => {
+    // Return all rooms from stored data
+    const rooms = institutionData.rooms || [];
 
-    return roomDatabase[department] || [];
+    // If no rooms found, return empty array
+    if (rooms.length === 0) {
+        return [];
+    }
+
+    // Return room info
+    return rooms.map(r => ({
+        name: r.name,
+        type: r.type || 'Classroom',
+        capacity: r.capacity || 'N/A',
+        facilities: r.facilities ? r.facilities.split(',').map(f => f.trim()) : []
+    }));
 };
 
 /**
@@ -154,13 +163,49 @@ const getOptimizedSchedule = (semester) => {
 /**
  * Get AI recommendations for timetable optimization
  */
-const getAIRecommendations = (input) => {
+const getAIRecommendations = (input, institutionData) => {
     const recommendations = [];
+
+    // Check if data exists
+    const departmentSubjects = institutionData.subjects.filter(
+        s => s.department === input.department
+    );
+    const departmentTeachers = institutionData.teachers.filter(
+        t => t.department === input.department
+    );
+
+    // Warn if no data
+    if (departmentSubjects.length === 0) {
+        recommendations.push({
+            type: 'warning',
+            title: 'No Subjects Found',
+            message: `Please add subjects for ${input.department} in Institution Settings before generating timetable.`,
+            priority: 'high'
+        });
+    }
+
+    if (departmentTeachers.length === 0) {
+        recommendations.push({
+            type: 'warning',
+            title: 'No Teachers Found',
+            message: `Please add teachers for ${input.department} in Institution Settings before generating timetable.`,
+            priority: 'high'
+        });
+    }
+
+    if (institutionData.rooms.length === 0) {
+        recommendations.push({
+            type: 'warning',
+            title: 'No Rooms Found',
+            message: 'Please add rooms in Institution Settings before generating timetable.',
+            priority: 'high'
+        });
+    }
 
     // Analyze and provide smart recommendations
     if (input.sections && input.sections.length > 3) {
         recommendations.push({
-            type: 'warning',
+            type: 'suggestion',
             title: 'Multiple Sections Detected',
             message: 'Consider staggering lab sessions across sections to optimize resource usage.',
             priority: 'medium'
@@ -173,6 +218,17 @@ const getAIRecommendations = (input) => {
             title: 'Senior Semester',
             message: 'Include project work slots and industry interaction sessions.',
             priority: 'high'
+        });
+    }
+
+    // Check lab subjects
+    const labSubjects = departmentSubjects.filter(s => s.type === 'Lab' || s.type === 'Practical');
+    if (labSubjects.length > 0) {
+        recommendations.push({
+            type: 'tip',
+            title: 'Lab Sessions Detected',
+            message: `Found ${labSubjects.length} lab/practical subjects. Ensure adequate lab rooms are available.`,
+            priority: 'medium'
         });
     }
 
