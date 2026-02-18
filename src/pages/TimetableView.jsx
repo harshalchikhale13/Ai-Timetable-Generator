@@ -1,5 +1,5 @@
 import { useState, useRef } from 'react';
-import { Save, Download, Share2, Edit2, Calendar, Clock, User, MapPin, X, Check } from 'lucide-react';
+import { Save, Download, Share2, Edit2, Calendar, Clock, MapPin, X, Check } from 'lucide-react';
 import html2canvas from 'html2canvas';
 import jsPDF from 'jspdf';
 import './TimetableView.css';
@@ -56,7 +56,7 @@ function TimetableView({ timetable, onSave, onBack, onEdit }) {
     const startEdit = (day, slotIndex, slot) => {
         if (slot.type === 'break') return;
         setEditingCell({ day, slotIndex });
-        setEditValues({ subject: slot.subject || '', teacher: slot.teacher || '', room: slot.room || '' });
+        setEditValues({ subject: slot.subject || '', room: slot.room || '' });
     };
 
     const cancelEdit = () => {
@@ -70,7 +70,6 @@ function TimetableView({ timetable, onSave, onBack, onEdit }) {
         updated.schedule[selectedSection][day][slotIndex] = {
             ...cell,
             subject: editValues.subject,
-            teacher: editValues.teacher,
             room: editValues.room
         };
         setLocalTimetable(updated);
@@ -201,12 +200,6 @@ function TimetableView({ timetable, onSave, onBack, onEdit }) {
                                                                 />
                                                                 <input
                                                                     className="edit-input edit-input--small"
-                                                                    placeholder="Teacher"
-                                                                    value={editValues.teacher}
-                                                                    onChange={e => setEditValues(v => ({ ...v, teacher: e.target.value }))}
-                                                                />
-                                                                <input
-                                                                    className="edit-input edit-input--small"
                                                                     placeholder="Room"
                                                                     value={editValues.room}
                                                                     onChange={e => setEditValues(v => ({ ...v, room: e.target.value }))}
@@ -227,10 +220,6 @@ function TimetableView({ timetable, onSave, onBack, onEdit }) {
                                                                 </div>
                                                                 <div className="subject-name">{daySlot.subject}</div>
                                                                 <div className="lecture-details">
-                                                                    <span className="teacher">
-                                                                        <User size={12} />
-                                                                        {daySlot.teacher}
-                                                                    </span>
                                                                     <span className="room">
                                                                         <MapPin size={12} />
                                                                         {daySlot.room}

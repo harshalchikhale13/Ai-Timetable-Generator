@@ -142,7 +142,7 @@ function App() {
     }
 
     // 2. Fallback to Local Generator (if backend fails)
-    const newTimetable = generateTimetable(config);
+    const newTimetable = await generateTimetable(config);
     setCurrentTimetable(newTimetable);
     setCurrentPage('view');
 
@@ -155,57 +155,114 @@ function App() {
     }
   };
 
-  const generateTimetable = (config) => {
+  const generateTimetable = async (config) => {
+    // Try to fetch master data from backend for subjects/rooms
+    let masterSubjects = [];
+    let masterRooms = [];
+    try {
+      const mdRes = await fetch('http://localhost:5000/api/master-data');
+      if (mdRes.ok) {
+        const md = await mdRes.json();
+        const deptKey = {
+          'Computer Science': 'computer_science',
+          'Electronics': 'electronics',
+          'Mechanical': 'mechanical',
+          'Civil': 'civil',
+          'Electrical': 'electrical',
+          'Information Technology': 'information_technology'
+        }[config.department] || 'computer_science';
+        const common = md.data?.subjects?.common || [];
+        const deptSpecific = md.data?.subjects?.[deptKey] || [];
+        masterSubjects = [...common, ...deptSpecific].filter(s => s.type === 'lecture');
+        masterRooms = [...(md.data?.rooms || []), ...(md.data?.labs || [])];
+      }
+    } catch (e) { /* use fallback subjects */ }
+
     const {
-      semester,
-      department,
-      sections,
-      startTime,
-      endTime,
-      lunchBreak,
-      workingDays
+      semester, department, sections,
+      startTime = 540, endTime = 1020, slotDuration = 60,
+      workingDays = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+      allBreaks, lunchBreak
     } = config;
 
-    // AI-based timetable generation algorithm
-    const days = workingDays || ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'];
-    const timeSlots = generateTimeSlots(startTime, endTime, lunchBreak);
+    // Support both allBreaks (new) and lunchBreak (legacy)
+    const breaks = allBreaks && allBreaks.length > 0
+      ? allBreaks
+      : lunchBreak
+        ? [{ name: 'Lunch Break', startTime: formatTime(lunchBreak.start), duration: lunchBreak.duration }]
+        : [{ name: 'Lunch Break', startTime: '13:00', duration: 60 }];
+
+    const days = workingDays;
+    const timeSlots = generateTimeSlots(startTime, endTime, slotDuration, breaks);
 
     const timetable = {
       id: Date.now().toString(),
-      name: `${department} - ${semester} Semester`,
-      semester,
-      department,
-      sections,
+      name: `${department} — Semester ${semester}`,
+      semester, department, sections,
       createdAt: new Date().toISOString(),
       schedule: {}
     };
 
-    // Generate schedule for each section
+    // Subjects to use — master data preferred, fallback to hardcoded
+    const subjectPool = masterSubjects.length > 0 ? masterSubjects : [
+      { name: 'Mathematics', type: 'lecture' },
+      { name: 'Data Structures', type: 'lecture' },
+      { name: 'Operating Systems', type: 'lecture' },
+      { name: 'Computer Networks', type: 'lecture' },
+      { name: 'Software Engineering', type: 'lecture' },
+      { name: 'Database Management', type: 'lecture' },
+    ];
+
+    const classroomPool = masterRooms.filter(r => r.type === 'classroom');
+    const labPool = masterRooms.filter(r => r.type === 'lab' || r.type === 'practical');
+    const allRooms = masterRooms.length > 0 ? masterRooms : [
+      { name: 'Room 101', type: 'classroom' },
+      { name: 'Room 102', type: 'classroom' },
+      { name: 'Room 103', type: 'classroom' },
+    ];
+
     sections.forEach(section => {
       timetable.schedule[section] = {};
+      let subIdx = 0;
 
       days.forEach(day => {
         timetable.schedule[section][day] = [];
+        const usedSubjectsToday = new Set();
 
         timeSlots.forEach(slot => {
           if (slot.isBreak) {
             timetable.schedule[section][day].push({
               time: slot.time,
               type: 'break',
-              subject: 'Lunch Break',
+              subject: slot.breakName || 'Break',
+              room: '—',
               duration: slot.duration
             });
           } else {
-            // Assign subjects intelligently
-            const subject = assignSubject(department, semester, day, slot);
+            // Pick subject (avoid repeating same subject in same day)
+            let sub = subjectPool[subIdx % subjectPool.length];
+            let attempts = 0;
+            while (usedSubjectsToday.has(sub.name) && attempts < subjectPool.length) {
+              subIdx++;
+              sub = subjectPool[subIdx % subjectPool.length];
+              attempts++;
+            }
+            usedSubjectsToday.add(sub.name);
+
+            // Pick room by type
+            const isLab = sub.type === 'lab' || sub.type === 'practical';
+            const roomList = isLab && labPool.length > 0 ? labPool
+              : classroomPool.length > 0 ? classroomPool : allRooms;
+            const room = roomList[subIdx % roomList.length];
+
             timetable.schedule[section][day].push({
               time: slot.time,
-              type: 'lecture',
-              subject: subject.name,
-              teacher: subject.teacher,
-              room: subject.room,
+              type: sub.type || 'lecture',
+              subject: sub.name,
+              room: room?.name || 'Room 101',
               duration: slot.duration
             });
+            subIdx++;
           }
         });
       });
@@ -214,32 +271,73 @@ function App() {
     return timetable;
   };
 
-  const generateTimeSlots = (start, end, lunchBreak) => {
+  const generateTimeSlots = (startMinutes, endMinutes, slotDuration, breaks) => {
     const slots = [];
-    const slotDuration = 60; // 60 minutes per slot
 
-    let currentTime = start;
+    // Build sorted break windows: [{ startMin, endMin, name, duration }]
+    const breakWindows = (breaks || []).map(b => {
+      const [h, m] = (b.startTime || '13:00').split(':');
+      const startMin = parseInt(h) * 60 + parseInt(m);
+      const dur = parseInt(b.duration) || 60;
+      return { startMin, endMin: startMin + dur, name: b.name || 'Break', duration: dur };
+    }).sort((a, b) => a.startMin - b.startMin);
 
-    while (currentTime < end) {
-      // Check if it's lunch break time
-      if (lunchBreak && currentTime === lunchBreak.start) {
-        slots.push({
-          time: formatTime(currentTime),
-          isBreak: true,
-          duration: lunchBreak.duration
-        });
-        currentTime += lunchBreak.duration;
-      } else {
-        slots.push({
-          time: formatTime(currentTime),
-          isBreak: false,
-          duration: slotDuration
-        });
-        currentTime += slotDuration;
+    const getBreakAt = (min) => breakWindows.find(b => min >= b.startMin && min < b.endMin);
+    const getBreakBetween = (prev, next) => breakWindows.find(b => b.startMin > prev && b.startMin < next);
+
+    const emittedBreaks = new Set();
+    let current = startMinutes || 540;
+    const end = endMinutes || 1020;
+    const duration = slotDuration || 60;
+
+    while (current < end) {
+      // 1. Inside a break window?
+      const activeBreak = getBreakAt(current);
+      if (activeBreak && !emittedBreaks.has(activeBreak.startMin)) {
+        slots.push({ time: minutesToTimeStr(activeBreak.startMin), isBreak: true, breakName: activeBreak.name, duration: activeBreak.duration });
+        emittedBreaks.add(activeBreak.startMin);
+        current = activeBreak.endMin;
+        continue;
+      }
+      if (activeBreak) { current = activeBreak.endMin; continue; }
+
+      // 2. Would next slot skip over a break?
+      const skippedBreak = getBreakBetween(current, current + duration);
+      if (skippedBreak && !emittedBreaks.has(skippedBreak.startMin)) {
+        slots.push({ time: minutesToTimeStr(current), isBreak: false, duration: skippedBreak.startMin - current });
+        slots.push({ time: minutesToTimeStr(skippedBreak.startMin), isBreak: true, breakName: skippedBreak.name, duration: skippedBreak.duration });
+        emittedBreaks.add(skippedBreak.startMin);
+        current = skippedBreak.endMin;
+        continue;
+      }
+
+      // 3. Normal teaching slot
+      slots.push({ time: minutesToTimeStr(current), isBreak: false, duration });
+      current += duration;
+    }
+
+    // Catch any breaks not yet emitted (within range)
+    for (const brk of breakWindows) {
+      if (!emittedBreaks.has(brk.startMin) && brk.startMin < end) {
+        slots.push({ time: minutesToTimeStr(brk.startMin), isBreak: true, breakName: brk.name, duration: brk.duration });
       }
     }
 
+    // Sort by time
+    slots.sort((a, b) => {
+      const [ah, am] = a.time.split(':').map(Number);
+      const [bh, bm] = b.time.split(':').map(Number);
+      return (ah * 60 + am) - (bh * 60 + bm);
+    });
+
     return slots;
+  };
+
+
+  const minutesToTimeStr = (minutes) => {
+    const h = Math.floor(minutes / 60).toString().padStart(2, '0');
+    const m = (minutes % 60).toString().padStart(2, '0');
+    return `${h}:${m}`;
   };
 
   const formatTime = (minutes) => {
@@ -250,68 +348,7 @@ function App() {
     return `${displayHours}:${mins.toString().padStart(2, '0')} ${period}`;
   };
 
-  const assignSubject = (department, semester, day, slot) => {
-    // Use ONLY stored data from institutionData
-    // Filter subjects by department
-    const departmentSubjects = institutionData.subjects.filter(
-      s => s.department === department
-    );
 
-    // Filter teachers by department
-    const departmentTeachers = institutionData.teachers.filter(
-      t => t.department === department
-    );
-
-    // Get all rooms
-    const availableRooms = institutionData.rooms;
-
-    // If no data exists, return a placeholder
-    if (departmentSubjects.length === 0 || departmentTeachers.length === 0) {
-      return {
-        name: 'No Subject',
-        teacher: 'No Teacher',
-        room: 'No Room'
-      };
-    }
-
-    // Randomly select a subject
-    const randomSubjectIndex = Math.floor(Math.random() * departmentSubjects.length);
-    const selectedSubject = departmentSubjects[randomSubjectIndex];
-
-    // Randomly select a teacher
-    const randomTeacherIndex = Math.floor(Math.random() * departmentTeachers.length);
-    const selectedTeacher = departmentTeachers[randomTeacherIndex];
-
-    // Select appropriate room based on subject type
-    let selectedRoom;
-    if (selectedSubject.type === 'Lab' || selectedSubject.type === 'Practical') {
-      // Prefer Lab/Workshop rooms for lab subjects
-      const labRooms = availableRooms.filter(r => r.type === 'Lab' || r.type === 'Workshop');
-      if (labRooms.length > 0) {
-        selectedRoom = labRooms[Math.floor(Math.random() * labRooms.length)];
-      } else {
-        selectedRoom = availableRooms.length > 0
-          ? availableRooms[Math.floor(Math.random() * availableRooms.length)]
-          : { name: 'No Room' };
-      }
-    } else {
-      // Prefer Classroom/Seminar Hall for theory subjects
-      const classrooms = availableRooms.filter(r => r.type === 'Classroom' || r.type === 'Seminar Hall');
-      if (classrooms.length > 0) {
-        selectedRoom = classrooms[Math.floor(Math.random() * classrooms.length)];
-      } else {
-        selectedRoom = availableRooms.length > 0
-          ? availableRooms[Math.floor(Math.random() * availableRooms.length)]
-          : { name: 'No Room' };
-      }
-    }
-
-    return {
-      name: selectedSubject.name,
-      teacher: selectedTeacher.name,
-      room: selectedRoom.name || 'No Room'
-    };
-  };
 
   const handleSaveTimetable = (timetable) => {
     const existingIndex = timetables.findIndex(t => t.id === timetable.id);

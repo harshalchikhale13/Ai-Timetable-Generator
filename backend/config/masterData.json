@@ -1,0 +1,474 @@
+{
+    "departments": [
+        "Computer Science",
+        "Electronics",
+        "Mechanical",
+        "Civil",
+        "Electrical",
+        "Information Technology"
+    ],
+    "subjects": {
+        "common": [
+            {
+                "code": "CM101",
+                "name": "Mathematics I",
+                "hoursPerWeek": 4,
+                "type": "lecture"
+            },
+            {
+                "code": "CM102",
+                "name": "Mathematics II",
+                "hoursPerWeek": 4,
+                "type": "lecture"
+            },
+            {
+                "code": "CM103",
+                "name": "Engineering Physics",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "CM104",
+                "name": "Engineering Chemistry",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "CM105",
+                "name": "Engineering Mechanics",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "CM106",
+                "name": "Basic Electrical Engineering",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "CM107",
+                "name": "Basic Electronics Engineering",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "CM108",
+                "name": "Engineering Graphics",
+                "hoursPerWeek": 2,
+                "type": "lecture"
+            },
+            {
+                "code": "CM109",
+                "name": "Environmental Studies",
+                "hoursPerWeek": 2,
+                "type": "lecture"
+            },
+            {
+                "code": "CM110",
+                "name": "Communication Skills",
+                "hoursPerWeek": 2,
+                "type": "lecture"
+            }
+        ],
+        "computer_science": [
+            {
+                "code": "CS101",
+                "name": "Programming in C",
+                "hoursPerWeek": 4,
+                "type": "lecture"
+            },
+            {
+                "code": "CS102",
+                "name": "Data Structures",
+                "hoursPerWeek": 4,
+                "type": "lecture"
+            },
+            {
+                "code": "CS103",
+                "name": "Object Oriented Programming",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "CS104",
+                "name": "Database Management Systems",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "CS105",
+                "name": "Operating Systems",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "CS106",
+                "name": "Computer Networks",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "CS107",
+                "name": "Software Engineering",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "CS108",
+                "name": "Theory of Computation",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "CS109",
+                "name": "Compiler Design",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "CS110",
+                "name": "Artificial Intelligence",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "CS111",
+                "name": "Machine Learning",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "CS112",
+                "name": "Cloud Computing",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "CS113",
+                "name": "Cyber Security",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "CS114",
+                "name": "Distributed Systems",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "CS-L1",
+                "name": "Programming Lab",
+                "hoursPerWeek": 2,
+                "type": "lab"
+            },
+            {
+                "code": "CS-L2",
+                "name": "DBMS Lab",
+                "hoursPerWeek": 2,
+                "type": "lab"
+            },
+            {
+                "code": "CS-L3",
+                "name": "OS Lab",
+                "hoursPerWeek": 2,
+                "type": "lab"
+            },
+            {
+                "code": "CS-P1",
+                "name": "Networks Practical",
+                "hoursPerWeek": 2,
+                "type": "practical"
+            }
+        ],
+        "electronics": [
+            {
+                "code": "EC101",
+                "name": "Digital Electronics",
+                "hoursPerWeek": 4,
+                "type": "lecture"
+            },
+            {
+                "code": "EC102",
+                "name": "Analog Electronics",
+                "hoursPerWeek": 4,
+                "type": "lecture"
+            },
+            {
+                "code": "EC103",
+                "name": "Microprocessors",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "EC104",
+                "name": "Microcontrollers",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "EC105",
+                "name": "Signal Processing",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "EC106",
+                "name": "Embedded Systems",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "EC107",
+                "name": "VLSI Design",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "EC108",
+                "name": "Communication Engineering",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "EC-L1",
+                "name": "Electronics Lab",
+                "hoursPerWeek": 2,
+                "type": "lab"
+            },
+            {
+                "code": "EC-P1",
+                "name": "Embedded Practical",
+                "hoursPerWeek": 2,
+                "type": "practical"
+            }
+        ],
+        "mechanical": [
+            {
+                "code": "ME101",
+                "name": "Thermodynamics",
+                "hoursPerWeek": 4,
+                "type": "lecture"
+            },
+            {
+                "code": "ME102",
+                "name": "Fluid Mechanics",
+                "hoursPerWeek": 4,
+                "type": "lecture"
+            },
+            {
+                "code": "ME103",
+                "name": "Machine Design",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "ME104",
+                "name": "Manufacturing Process",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "ME105",
+                "name": "Heat Transfer",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "ME106",
+                "name": "Automobile Engineering",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "ME-P1",
+                "name": "Workshop Practical",
+                "hoursPerWeek": 2,
+                "type": "practical"
+            }
+        ],
+        "civil": [
+            {
+                "code": "CV101",
+                "name": "Structural Engineering",
+                "hoursPerWeek": 4,
+                "type": "lecture"
+            },
+            {
+                "code": "CV102",
+                "name": "Geotechnical Engineering",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "CV103",
+                "name": "Transportation Engineering",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "CV104",
+                "name": "Environmental Engineering",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "CV105",
+                "name": "Surveying",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "CV-P1",
+                "name": "Surveying Practical",
+                "hoursPerWeek": 2,
+                "type": "practical"
+            }
+        ],
+        "electrical": [
+            {
+                "code": "EE101",
+                "name": "Electrical Machines",
+                "hoursPerWeek": 4,
+                "type": "lecture"
+            },
+            {
+                "code": "EE102",
+                "name": "Power Systems",
+                "hoursPerWeek": 4,
+                "type": "lecture"
+            },
+            {
+                "code": "EE103",
+                "name": "Control Systems",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "EE104",
+                "name": "Power Electronics",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "EE-L1",
+                "name": "Electrical Machines Lab",
+                "hoursPerWeek": 2,
+                "type": "lab"
+            },
+            {
+                "code": "EE-P1",
+                "name": "Power Systems Practical",
+                "hoursPerWeek": 2,
+                "type": "practical"
+            }
+        ],
+        "information_technology": [
+            {
+                "code": "IT101",
+                "name": "Web Technologies",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "IT102",
+                "name": "Mobile Application Development",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "IT103",
+                "name": "Data Mining",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "IT104",
+                "name": "Information Security",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "IT105",
+                "name": "Big Data Analytics",
+                "hoursPerWeek": 3,
+                "type": "lecture"
+            },
+            {
+                "code": "IT-L1",
+                "name": "Web Dev Lab",
+                "hoursPerWeek": 2,
+                "type": "lab"
+            },
+            {
+                "code": "IT-P1",
+                "name": "Mobile App Practical",
+                "hoursPerWeek": 2,
+                "type": "practical"
+            }
+        ]
+    },
+    "rooms": [
+        {
+            "id": "R101",
+            "name": "Room 101",
+            "type": "classroom",
+            "capacity": 60
+        },
+        {
+            "id": "R102",
+            "name": "Room 102",
+            "type": "classroom",
+            "capacity": 60
+        },
+        {
+            "id": "R103",
+            "name": "Room 103",
+            "type": "classroom",
+            "capacity": 60
+        },
+        {
+            "id": "R104",
+            "name": "Room 104",
+            "type": "classroom",
+            "capacity": 60
+        },
+        {
+            "id": "R105",
+            "name": "Room 105",
+            "type": "classroom",
+            "capacity": 60
+        }
+    ],
+    "labs": [
+        {
+            "id": "LAB1",
+            "name": "Computer Lab 1",
+            "type": "lab",
+            "capacity": 40
+        },
+        {
+            "id": "LAB2",
+            "name": "Computer Lab 2",
+            "type": "lab",
+            "capacity": 40
+        },
+        {
+            "id": "LAB3",
+            "name": "Electronics Lab",
+            "type": "lab",
+            "capacity": 40
+        },
+        {
+            "id": "PLAB1",
+            "name": "Hardware Practical Lab",
+            "type": "practical",
+            "capacity": 30
+        },
+        {
+            "id": "PLAB2",
+            "name": "Electronics Practical Lab",
+            "type": "practical",
+            "capacity": 30
+        }
+    ]
+}

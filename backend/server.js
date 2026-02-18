@@ -34,6 +34,21 @@ app.use('/api/ai', aiRouter);
 app.use('/api/charts', chartsRouter);
 app.use('/api/config', configRouter);
 
+// Master Data endpoint — permanent subjects, rooms, labs (no teachers)
+const masterDataService = require('./services/masterDataService');
+app.get('/api/master-data', (req, res) => {
+    res.json({
+        success: true,
+        data: {
+            departments: masterDataService.getDepartments(),
+            subjects: masterDataService.getAllSubjects(),
+            rooms: masterDataService.getRooms(),
+            labs: masterDataService.getLabs()
+        }
+    });
+});
+
+
 // Health check endpoint
 app.get('/api/health', (req, res) => {
     res.json({

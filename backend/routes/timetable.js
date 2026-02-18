@@ -1,26 +1,21 @@
 const express = require('express');
 const router = express.Router();
 const JsonStore = require('../modules/storage/jsonStore');
+const masterDataService = require('../services/masterDataService');
+const generateTimetable = require('../services/timetableGenerator');
 
 const timetablesStore = new JsonStore('timetables.json');
 
 /**
  * GET /api/timetable
- * Get all timetables
+ * Get all saved timetables
  */
 router.get('/', async (req, res) => {
     try {
         const timetables = await timetablesStore.readAll();
-        res.json({
-            success: true,
-            count: timetables.length,
-            data: timetables
-        });
+        res.json({ success: true, count: timetables.length, data: timetables });
     } catch (error) {
-        res.status(500).json({
-            success: false,
-            error: error.message
-        });
+        res.status(500).json({ success: false, error: error.message });
     }
 });
 
@@ -31,156 +26,89 @@ router.get('/', async (req, res) => {
 router.get('/:id', async (req, res) => {
     try {
         const timetable = await timetablesStore.findById(req.params.id);
-
         if (!timetable) {
-            return res.status(404).json({
-                success: false,
-                error: 'Timetable not found'
-            });
+            return res.status(404).json({ success: false, error: 'Timetable not found' });
         }
-
-        res.json({
-            success: true,
-            data: timetable
-        });
+        res.json({ success: true, data: timetable });
     } catch (error) {
-        res.status(500).json({
-            success: false,
-            error: error.message
-        });
+        res.status(500).json({ success: false, error: error.message });
     }
 });
 
 /**
  * POST /api/timetable/generate
- * Generate new timetable using CSP algorithm
- */
-const CSPSolver = require('../modules/scheduler/cspSolver');
-const teachersStore = new JsonStore('teachers.json');
-const subjectsStore = new JsonStore('subjects.json');
-const configStore = new JsonStore('config.json');
-
-/**
- * POST /api/timetable/generate
- * Generate new timetable using CSP algorithm
+ * Generate new timetable using master data (no teachers)
  */
 router.post('/generate', async (req, res) => {
     try {
-        const { department, semester, sections, institutionData } = req.body;
+        const {
+            department,
+            semester,
+            sections,
+            startTime,
+            endTime,
+            slotDuration,
+            breaks,
+            workingDays,
+            institutionData
+        } = req.body;
 
         if (!department || !semester || !sections || sections.length === 0) {
-            return res.status(400).json({ error: 'Missing required fields: department, semester, sections' });
+            return res.status(400).json({
+                success: false,
+                error: 'Missing required fields: department, semester, sections'
+            });
         }
 
-        console.log(`Generating timetable for ${department} - Sem ${semester} (${sections.join(', ')})`);
+        console.log(`\n🗓  Generating timetable: ${department} | Sem ${semester} | Sections: ${sections.join(', ')}`);
 
-        // 1. Gather Data (Teachers, Subjects, Rooms)
-        let teachers = [];
-        let subjects = [];
-        let rooms = [];
+        // Extract user-defined subjects and rooms from institutionData (if provided)
+        const userSubjects = (institutionData?.subjects || []).filter(s => s.name);
+        const userRooms = (institutionData?.rooms || []).filter(r => r.name);
 
-        if (institutionData) {
-            // Use provided data (Frontend mode)
-            teachers = institutionData.teachers || [];
-            subjects = institutionData.subjects || [];
-            rooms = institutionData.rooms || [];
+        if (userSubjects.length > 0) {
+            console.log(`  ✅ User has ${userSubjects.length} custom subject(s) — will use those`);
         } else {
-            // Use backend storage (Full-stack mode)
-            teachers = await teachersStore.readAll();
-            subjects = await subjectsStore.readAll();
-            // Rooms might be in config or a new store. For now, try config or empty.
-            const config = await configStore.readAll();
-            rooms = (config[0] && config[0].rooms) || [];
+            console.log(`  ℹ️  No user subjects — falling back to master data`);
+        }
+        if (userRooms.length > 0) {
+            console.log(`  ✅ User has ${userRooms.length} custom room(s) — will use those`);
+        } else {
+            console.log(`  ℹ️  No user rooms — falling back to master data`);
         }
 
-        // Filter by Department and Semester
-        const deptSubjects = subjects.filter(s =>
-            s.department === department &&
-            (s.semester?.toString() === semester.toString() || !s.semester) // Handle if semester not strict
-        );
-        const deptTeachers = teachers.filter(t => t.department === department);
-        const deptRooms = rooms; // Can be filtered by type preference later in DomainBuilder
-
-        if (deptSubjects.length === 0) {
-            return res.status(400).json({
-                success: false,
-                error: `No subjects found for ${department} Semester ${semester}`
-            });
-        }
-        if (deptTeachers.length === 0) {
-            return res.status(400).json({
-                success: false,
-                error: `No teachers found for ${department}`
-            });
-        }
-
-        // 2. operational Config
-        // Default: 9 AM to 4 PM (7 hours), 1 hour slots, 5 days
-        const schedulerConfig = {
-            days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
-            slotsPerDay: 7,
-            lunchBreakSlot: 4
+        // Build config for generator
+        const config = {
+            department,
+            semester,
+            sections,
+            startTime: startTime || 540,
+            endTime: endTime || 1020,
+            slotDuration: slotDuration || 60,
+            breaks: breaks || [{ startTime: '13:00', duration: 60, name: 'Lunch Break' }],
+            workingDays: workingDays || ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+            userSubjects,
+            userRooms
         };
 
-        // 3. Prepare Lectures (Variables)
-        // Convert subjects into individual lecture instances for each section
-        let lectures = [];
-        let lectureIdCounter = 1;
+        // Run generator
+        const schedule = generateTimetable(config);
 
-        sections.forEach(section => {
-            deptSubjects.forEach(subject => {
-                // Determine number of slots based on credits (default 3 if missing)
-                const credits = parseInt(subject.credits) || 3;
-
-                // Determine teacher:
-                // If subject has preferred teacher (future), use it.
-                // For now, random or round-robin from deptTeachers.
-                // Simple heuristic: Hash subject name to pick a teacher index
-                const teacherIndex = Math.abs(subject.name.split('').reduce((a, b) => a + b.charCodeAt(0), 0)) % deptTeachers.length;
-                const assignedTeacher = deptTeachers[teacherIndex];
-
-                for (let i = 0; i < credits; i++) {
-                    lectures.push({
-                        id: `L${lectureIdCounter++}`,
-                        name: subject.name,
-                        subjectId: subject.id,
-                        teacherId: assignedTeacher.id,
-                        section: section,
-                        semester: semester,
-                        department: department,
-                        type: subject.type || 'Theory',
-                        duration: 1
-                    });
-                }
-            });
-        });
-
-        console.log(`Prepared ${lectures.length} lecture variables.`);
-
-        // 4. Run CSP Solver
-        const solver = new CSPSolver(lectures, deptTeachers, deptRooms, schedulerConfig);
-        const schedule = solver.solve();
-
-        if (!schedule) {
-            return res.status(409).json({
-                success: false,
-                error: 'Could not generate a valid timetable. Conflict resolution failed. Try adding more rooms or teachers.'
-            });
-        }
-
-        // 5. Construct Response Object
+        // Build timetable document
         const timetable = {
             id: Date.now().toString(),
-            name: `${department} - Semester ${semester}`,
+            name: `${department} — Semester ${semester}`,
             department,
             semester,
             sections,
             createdAt: new Date().toISOString(),
-            schedule: schedule
+            schedule
         };
 
-        // 6. Save to Store
+        // Persist
         await timetablesStore.create(timetable);
+
+        console.log(`✅ Timetable generated and saved (id: ${timetable.id})`);
 
         res.json({
             success: true,
@@ -189,33 +117,26 @@ router.post('/generate', async (req, res) => {
         });
 
     } catch (error) {
-        console.error("Timetable generation error:", error);
-        res.status(500).json({
-            success: false,
-            error: error.message
-        });
+        console.error('Timetable generation error:', error);
+        res.status(500).json({ success: false, error: error.message });
     }
 });
 
 /**
- * POST /api/timetable/regenerate-slot
- * Regenerate a single slot
+ * PUT /api/timetable/:id
+ * Save edited timetable (after user edits cells)
  */
-router.post('/regenerate-slot', async (req, res) => {
+router.put('/:id', async (req, res) => {
     try {
-        const { timetableId, day, slot } = req.body;
-
-        // TODO: Implement slot regeneration
-        res.json({
-            success: true,
-            message: 'Slot regeneration - Coming soon',
-            data: { timetableId, day, slot }
+        const { schedule, name } = req.body;
+        const updated = await timetablesStore.update(req.params.id, {
+            schedule,
+            name,
+            updatedAt: new Date().toISOString()
         });
+        res.json({ success: true, data: updated });
     } catch (error) {
-        res.status(500).json({
-            success: false,
-            error: error.message
-        });
+        res.status(500).json({ success: false, error: error.message });
     }
 });
 
@@ -226,16 +147,9 @@ router.post('/regenerate-slot', async (req, res) => {
 router.delete('/:id', async (req, res) => {
     try {
         await timetablesStore.delete(req.params.id);
-
-        res.json({
-            success: true,
-            message: 'Timetable deleted successfully'
-        });
+        res.json({ success: true, message: 'Timetable deleted successfully' });
     } catch (error) {
-        res.status(500).json({
-            success: false,
-            error: error.message
-        });
+        res.status(500).json({ success: false, error: error.message });
     }
 });
 
