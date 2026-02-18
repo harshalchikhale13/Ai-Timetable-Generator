@@ -95,23 +95,23 @@
 
 /* Main Content */
 .timetable-main {
-    padding: 2rem 0 4rem;
+    padding: 2.5rem 0 5rem;
 }
 
 .tv-main-inner {
     width: 100%;
-    padding: 0 2rem;
+    padding: 0 5vw;
 }
 
 /* Section Selector */
 .section-selector {
-    margin-bottom: 1.5rem;
+    margin-bottom: 2rem;
 }
 
 .section-selector h3 {
-    font-size: 1rem;
+    font-size: 1.125rem;
     font-weight: 700;
-    margin-bottom: 0.75rem;
+    margin-bottom: 1rem;
     color: var(--neutral-700);
 }
 

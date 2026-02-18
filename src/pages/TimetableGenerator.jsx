@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Calendar, Users, Clock, Building, Sparkles, Plus, Trash2, Coffee } from 'lucide-react';
+import { ArrowLeft, Calendar, Users, Clock, Building, Sparkles, Plus, Trash2, Coffee } from 'lucide-react';
 import './TimetableGenerator.css';
 
 function TimetableGenerator({ onGenerate, onBack, institutionData, onUpdateInstitution }) {
