@@ -3,47 +3,55 @@
     background: var(--neutral-50);
 }
 
-/* Header */
-.timetable-header {
+/* ── Action Bar (sits below the global TopBar) ── */
+.tv-action-bar {
     background: white;
     border-bottom: 1px solid var(--neutral-200);
-    padding: 1rem 0;
-    position: sticky;
-    top: 0;
-    z-index: 100;
-}
-
-.header-content {
+    padding: 0.875rem 2rem;
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 1rem;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.05);
 }
 
-.header-left {
+.tv-action-left {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    min-width: 0;
+}
+
+.tv-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--neutral-900);
+    margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.tv-action-right {
     display: flex;
     align-items: center;
-    gap: 1.5rem;
-}
-
-.timetable-info h1 {
-    font-size: 1.5rem;
-    margin-bottom: 0.25rem;
+    gap: 0.75rem;
+    flex-shrink: 0;
 }
 
 .timetable-meta {
     display: flex;
     align-items: center;
     gap: 0.5rem;
-    font-size: 0.875rem;
-    color: var(--neutral-600);
+    font-size: 0.8125rem;
+    color: var(--neutral-500);
     margin: 0;
 }
 
-.header-actions {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
+.meta-sep {
+    color: var(--neutral-300);
 }
+
 
 .export-dropdown {
     position: relative;
@@ -55,11 +63,12 @@
     right: 0;
     background: white;
     border: 1px solid var(--neutral-200);
-    border-radius: var(--radius-lg);
-    box-shadow: var(--shadow-xl);
+    border-radius: var(--radius-xl);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
     min-width: 220px;
-    z-index: 100;
-    animation: scaleIn var(--transition-base) ease-out;
+    z-index: 200;
+    animation: scaleIn 0.15s ease-out;
+    overflow: hidden;
 }
 
 .dropdown-menu button {
@@ -72,11 +81,11 @@
     border: none;
     text-align: left;
     font-family: var(--font-sans);
-    font-size: 0.875rem;
+    font-size: 0.9rem;
     font-weight: 500;
     color: var(--neutral-700);
     cursor: pointer;
-    transition: all var(--transition-base);
+    transition: all 0.15s ease;
 }
 
 .dropdown-menu button:hover {
@@ -89,52 +98,61 @@
     padding: 2rem 0 4rem;
 }
 
+.tv-main-inner {
+    width: 100%;
+    padding: 0 2rem;
+}
+
+/* Section Selector */
 .section-selector {
-    margin-bottom: 2rem;
+    margin-bottom: 1.5rem;
 }
 
 .section-selector h3 {
-    font-size: 1.125rem;
-    margin-bottom: 1rem;
-    color: var(--neutral-800);
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+    color: var(--neutral-700);
 }
 
 .section-tabs {
     display: flex;
-    gap: 0.75rem;
+    gap: 0.625rem;
     flex-wrap: wrap;
 }
 
 .section-tab {
-    padding: 0.75rem 1.5rem;
+    padding: 0.625rem 1.25rem;
     background: white;
     border: 2px solid var(--neutral-200);
     border-radius: var(--radius-lg);
     font-family: var(--font-sans);
-    font-size: 1rem;
+    font-size: 0.9375rem;
     font-weight: 600;
     color: var(--neutral-700);
     cursor: pointer;
-    transition: all var(--transition-base);
+    transition: all 0.2s ease;
 }
 
 .section-tab:hover {
     background: var(--neutral-50);
     border-color: var(--primary-300);
+    color: var(--primary-600);
 }
 
 .section-tab.active {
     background: linear-gradient(135deg, var(--primary-600), var(--secondary-600));
     border-color: var(--primary-600);
     color: white;
+    box-shadow: 0 4px 12px rgba(2, 132, 199, 0.25);
 }
 
-/* Timetable */
+/* Timetable Container */
 .timetable-container {
     background: white;
     border-radius: var(--radius-xl);
     padding: 2rem;
-    box-shadow: var(--shadow-md);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.07);
     border: 1px solid var(--neutral-200);
     overflow-x: auto;
 }
@@ -142,45 +160,50 @@
 .timetable-title {
     text-align: center;
     margin-bottom: 2rem;
-    padding-bottom: 1rem;
-    border-bottom: 2px solid var(--neutral-200);
+    padding-bottom: 1.25rem;
+    border-bottom: 2px solid var(--neutral-100);
 }
 
 .timetable-title h2 {
-    font-size: 1.75rem;
-    margin-bottom: 0.5rem;
+    font-size: 1.625rem;
+    font-weight: 800;
+    margin-bottom: 0.375rem;
     color: var(--neutral-900);
 }
 
 .timetable-title h3 {
-    font-size: 1.25rem;
+    font-size: 1.125rem;
     color: var(--primary-600);
     margin: 0;
+    font-weight: 600;
 }
 
 .timetable-grid {
     overflow-x: auto;
 }
 
+/* Table */
 .timetable-table {
     width: 100%;
     border-collapse: collapse;
-    min-width: 800px;
+    min-width: 900px;
 }
 
 .timetable-table th {
-    background: linear-gradient(135deg, var(--primary-600), var(--secondary-600));
+    background: linear-gradient(135deg, var(--primary-700), var(--secondary-700));
     color: white;
-    padding: 1rem;
+    padding: 1.125rem 1rem;
     text-align: center;
     font-weight: 700;
-    font-size: 1rem;
-    border: 1px solid var(--primary-700);
+    font-size: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    letter-spacing: 0.01em;
 }
 
 .time-column {
-    width: 120px;
-    background: linear-gradient(135deg, var(--neutral-700), var(--neutral-800)) !important;
+    width: 130px;
+    background: linear-gradient(135deg, var(--neutral-800), var(--neutral-900)) !important;
+    font-size: 16px !important;
 }
 
 .day-column {
@@ -194,51 +217,88 @@
 }
 
 .time-cell {
-    background: var(--neutral-50);
+    background: var(--neutral-800);
+    color: white;
     padding: 1rem;
     text-align: center;
-    font-weight: 600;
-    color: var(--neutral-700);
+    font-weight: 700;
+    font-size: 14px;
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 0.5rem;
+    gap: 0.375rem;
+    min-height: 80px;
 }
 
+/* Schedule Cells */
 .schedule-cell {
-    padding: 1rem;
-    min-height: 100px;
+    padding: 0;
+    min-height: 80px;
+    position: relative;
+    transition: all 0.2s ease;
+}
+
+.schedule-cell:not(.break-cell) {
+    cursor: pointer;
+}
+
+.schedule-cell:not(.break-cell):hover {
+    box-shadow: inset 0 0 0 2px var(--primary-400);
+}
+
+.schedule-cell.editing {
+    box-shadow: inset 0 0 0 2px var(--primary-500);
+    background: #f0f9ff !important;
 }
 
 .lecture-cell {
     background: linear-gradient(135deg, #f0f9ff, #e0f2fe);
-    border-left: 4px solid var(--primary-500);
+    border-left: 4px solid var(--primary-400) !important;
 }
 
 .break-cell {
     background: linear-gradient(135deg, #fef3c7, #fde68a);
-    border-left: 4px solid var(--warning);
+    border-left: 4px solid var(--warning) !important;
 }
 
-.lecture-content,
-.break-content {
+/* Cell Content */
+.lecture-content {
     height: 100%;
+    min-height: 80px;
     display: flex;
     flex-direction: column;
-    gap: 0.5rem;
+    gap: 0.375rem;
+    padding: 0.875rem;
+    position: relative;
+}
+
+.cell-edit-hint {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    color: var(--neutral-400);
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.schedule-cell:hover .cell-edit-hint {
+    opacity: 1;
+    color: var(--primary-500);
 }
 
 .subject-name {
-    font-weight: 700;
-    font-size: 0.9375rem;
+    font-weight: 600;
+    font-size: 16px;
     color: var(--neutral-900);
-    margin-bottom: 0.5rem;
+    line-height: 1.3;
 }
 
 .lecture-details {
     display: flex;
     flex-direction: column;
     gap: 0.25rem;
+    margin-top: 0.25rem;
 }
 
 .teacher,
@@ -246,23 +306,117 @@
     display: flex;
     align-items: center;
     gap: 0.375rem;
-    font-size: 0.8125rem;
+    font-size: 14px;
     color: var(--neutral-600);
+    font-weight: 500;
+}
+
+.break-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 80px;
+    padding: 0.875rem;
+}
+
+.break-label {
+    font-weight: 700;
+    font-size: 15px;
+    color: #92400e;
+    text-align: center;
+}
+
+/* Edit Cell */
+.edit-cell {
+    padding: 0.625rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.375rem;
+    min-height: 80px;
+}
+
+.edit-input {
+    width: 100%;
+    padding: 0.375rem 0.5rem;
+    font-family: var(--font-sans);
+    font-size: 14px;
+    border: 1.5px solid var(--primary-300);
+    border-radius: var(--radius-sm);
+    background: white;
+    outline: none;
+    transition: border-color 0.15s;
+    font-weight: 600;
+    color: var(--neutral-900);
+}
+
+.edit-input:focus {
+    border-color: var(--primary-500);
+    box-shadow: 0 0 0 2px var(--primary-100);
+}
+
+.edit-input--small {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--neutral-700);
+}
+
+.edit-actions {
+    display: flex;
+    gap: 0.375rem;
+    margin-top: 0.25rem;
+}
+
+.edit-save-btn,
+.edit-cancel-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border: none;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all 0.15s ease;
+    font-size: 0;
+}
+
+.edit-save-btn {
+    background: #d1fae5;
+    color: #059669;
+}
+
+.edit-save-btn:hover {
+    background: #059669;
+    color: white;
+}
+
+.edit-cancel-btn {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.edit-cancel-btn:hover {
+    background: #dc2626;
+    color: white;
 }
 
 /* Legend */
 .timetable-legend {
-    margin-top: 2rem;
-    padding: 1.5rem;
+    margin-top: 1.5rem;
+    padding: 1.25rem 1.5rem;
     background: white;
     border-radius: var(--radius-lg);
     border: 1px solid var(--neutral-200);
+    display: flex;
+    align-items: center;
+    gap: 2rem;
 }
 
 .timetable-legend h4 {
-    font-size: 1rem;
-    margin-bottom: 1rem;
-    color: var(--neutral-800);
+    font-size: 0.9375rem;
+    font-weight: 700;
+    color: var(--neutral-700);
+    margin: 0;
 }
 
 .legend-items {
@@ -274,19 +428,22 @@
 .legend-item {
     display: flex;
     align-items: center;
-    gap: 0.75rem;
+    gap: 0.625rem;
+    font-size: 0.875rem;
+    color: var(--neutral-600);
+    font-weight: 500;
 }
 
 .legend-color {
-    width: 40px;
-    height: 24px;
+    width: 36px;
+    height: 20px;
     border-radius: var(--radius-sm);
     border: 1px solid var(--neutral-300);
 }
 
 .legend-color.lecture {
     background: linear-gradient(135deg, #f0f9ff, #e0f2fe);
-    border-left: 4px solid var(--primary-500);
+    border-left: 4px solid var(--primary-400);
 }
 
 .legend-color.break {
@@ -300,20 +457,22 @@
         padding: 1.5rem;
     }
 
-    .timetable-table {
-        font-size: 0.875rem;
-    }
-
     .day-column {
         min-width: 150px;
     }
 }
 
 @media (max-width: 768px) {
-    .header-content {
+
+    .tv-header-inner,
+    .tv-main-inner {
+        padding: 0 1rem;
+    }
+
+    .header-left {
         flex-direction: column;
         align-items: flex-start;
-        gap: 1rem;
+        gap: 0.75rem;
     }
 
     .header-actions {
@@ -329,12 +488,14 @@
         font-size: 1.25rem;
     }
 
-    .timetable-title h3 {
-        font-size: 1rem;
-    }
-
     .section-tabs {
         overflow-x: auto;
         flex-wrap: nowrap;
+    }
+
+    .timetable-legend {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
     }
 }

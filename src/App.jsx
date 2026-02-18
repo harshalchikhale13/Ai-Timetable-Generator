@@ -6,10 +6,14 @@ import TimetableView from './pages/TimetableView';
 import AuthPage from './pages/AuthPage';
 import AIPromptEnhancer from './components/AIPromptEnhancer';
 import InstitutionSettings from './pages/InstitutionSettings';
+import TopBar from './components/TopBar';
+import './App.css';
 import './index.css';
 
 function App() {
   const [currentPage, setCurrentPage] = useState('landing');
+  // Navigation history stack — tracks visited pages for back button
+  const [navHistory, setNavHistory] = useState(['landing']);
   const [user, setUser] = useState(null);
   const [timetables, setTimetables] = useState([]);
   const [currentTimetable, setCurrentTimetable] = useState(null);
@@ -55,6 +59,30 @@ function App() {
     }
   }, [institutionData]);
 
+  // ===== NAVIGATION HELPERS =====
+  const navigate = (page) => {
+    setCurrentPage(page);
+    setNavHistory(prev => {
+      // Don't duplicate consecutive same page
+      if (prev[prev.length - 1] === page) return prev;
+      return [...prev, page];
+    });
+  };
+
+  const goBack = () => {
+    setNavHistory(prev => {
+      if (prev.length <= 1) return prev;
+      const newHistory = prev.slice(0, -1);
+      setCurrentPage(newHistory[newHistory.length - 1]);
+      return newHistory;
+    });
+  };
+
+  const goHome = () => {
+    setCurrentPage('landing');
+    setNavHistory(['landing']);
+  };
+
   const handleLogin = (email, role = 'admin') => {
     const userData = {
       email,
@@ -63,20 +91,20 @@ function App() {
     };
     setUser(userData);
     localStorage.setItem('timetable_user', JSON.stringify(userData));
-    setCurrentPage('dashboard');
+    navigate('dashboard');
   };
 
   const handleLogout = () => {
     setUser(null);
     localStorage.removeItem('timetable_user');
-    setCurrentPage('landing');
+    goHome();
     setCurrentTimetable(null);
   };
 
   const startNewTimetable = () => {
     setCurrentTimetable(null);
     setAiPromptConfig(null);
-    setCurrentPage('aiprompt'); // Start with AI prompt
+    navigate('aiprompt');
   };
 
   const handleGenerateTimetable = async (config) => {
@@ -301,23 +329,24 @@ function App() {
     setTimetables(timetables.filter(t => t.id !== timetableId));
     if (currentTimetable?.id === timetableId) {
       setCurrentTimetable(null);
-      setCurrentPage('dashboard');
+      navigate('dashboard');
     }
   };
 
   const handleViewTimetable = (timetable) => {
     setCurrentTimetable(timetable);
-    setCurrentPage('view');
+    navigate('view');
   };
 
   const renderPage = () => {
     switch (currentPage) {
       case 'landing':
+        // Landing page has its own nav — no TopBar
         return (
           <LandingPage
-            onGetStarted={() => user ? startNewTimetable() : setCurrentPage('auth')}
-            onLogin={() => setCurrentPage('auth')}
-            onDashboard={() => user && setCurrentPage('dashboard')}
+            onGetStarted={() => user ? startNewTimetable() : navigate('auth')}
+            onLogin={() => navigate('auth')}
+            onDashboard={() => user && navigate('dashboard')}
             user={user}
           />
         );
@@ -326,7 +355,7 @@ function App() {
         return (
           <AuthPage
             onLogin={handleLogin}
-            onBack={() => setCurrentPage('landing')}
+            onBack={goBack}
           />
         );
 
@@ -339,7 +368,7 @@ function App() {
             onViewTimetable={handleViewTimetable}
             onDeleteTimetable={handleDeleteTimetable}
             onLogout={handleLogout}
-            onSettings={() => setCurrentPage('settings')}
+            onSettings={() => navigate('settings')}
           />
         );
 
@@ -354,11 +383,9 @@ function App() {
             institutionData={institutionData}
             onEnhance={(enhanced) => {
               setAiPromptConfig(enhanced);
-              setCurrentPage('generator');
+              navigate('generator');
             }}
-            onSkip={() => {
-              setCurrentPage('generator');
-            }}
+            onSkip={() => navigate('generator')}
           />
         );
 
@@ -366,7 +393,7 @@ function App() {
         return (
           <TimetableGenerator
             onGenerate={handleGenerateTimetable}
-            onBack={() => user ? setCurrentPage('dashboard') : setCurrentPage('landing')}
+            onBack={goBack}
             institutionData={institutionData}
             onUpdateInstitution={setInstitutionData}
           />
@@ -377,8 +404,8 @@ function App() {
           <TimetableView
             timetable={currentTimetable}
             onSave={handleSaveTimetable}
-            onBack={() => user ? setCurrentPage('dashboard') : setCurrentPage('landing')}
-            onEdit={() => setCurrentPage('generator')}
+            onBack={goBack}
+            onEdit={() => navigate('generator')}
           />
         );
 
@@ -388,9 +415,9 @@ function App() {
             institutionData={institutionData}
             onSave={(data) => {
               setInstitutionData(data);
-              setCurrentPage('dashboard');
+              navigate('dashboard');
             }}
-            onBack={() => setCurrentPage('dashboard')}
+            onBack={goBack}
           />
         );
 
@@ -399,8 +426,22 @@ function App() {
     }
   };
 
+  // Pages that get the global TopBar (everything except landing)
+  const showTopBar = currentPage !== 'landing';
+
   return (
     <div className="app">
+      {showTopBar && (
+        <TopBar
+          currentPage={currentPage}
+          history={navHistory}
+          onBack={goBack}
+          onHome={goHome}
+          onDashboard={(page) => navigate(page || 'dashboard')}
+          user={user}
+          onLogout={handleLogout}
+        />
+      )}
       {renderPage()}
     </div>
   );

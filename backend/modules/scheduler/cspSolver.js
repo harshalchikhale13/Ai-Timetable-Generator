@@ -17,14 +17,15 @@ const ConstraintBuilder = require('./constraintBuilder');
 const ConflictGraph = require('./conflictGraph');
 
 class CSPSolver {
-    constructor(lectures, teachers, rooms, config) {
+    constructor(lectures, teachers, rooms, config, customConstraints) {
         this.lectures = lectures;
         this.teachers = teachers;
         this.rooms = rooms;
         this.config = config;
+        this.customConstraints = customConstraints || { hard: [], soft: [] };
 
         this.domainBuilder = new DomainBuilder(config, teachers, rooms);
-        this.constraintBuilder = new ConstraintBuilder(config);
+        this.constraintBuilder = new ConstraintBuilder(config, this.customConstraints);
 
         // Map<lectureId, Array<Slot>>
         this.domains = new Map();
@@ -94,7 +95,8 @@ class CSPSolver {
                 teacherId: lecture.teacherId,
                 section: lecture.section,
                 semester: lecture.semester,
-                department: lecture.department
+                department: lecture.department,
+                subjectName: lecture.name // Added for constraint checking
             };
 
             // 3. Check Consistency

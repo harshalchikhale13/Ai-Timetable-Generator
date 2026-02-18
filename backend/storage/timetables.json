@@ -1,1 +1,354 @@
-[]
+[
+  {
+    "id": "1771300117110",
+    "name": "Information Technology - Semester 4",
+    "department": "Information Technology",
+    "semester": "4",
+    "sections": [
+      "A"
+    ],
+    "createdAt": "2026-02-17T03:48:37.110Z",
+    "schedule": {
+      "A": {
+        "Monday": [
+          {
+            "subject": "Database",
+            "teacher": "Mr. Nakul",
+            "room": "C5 room",
+            "time": "9:00 AM",
+            "type": "Theory",
+            "period": 1
+          },
+          {
+            "subject": "History",
+            "teacher": "Mr. Sumedh",
+            "room": "C5 room",
+            "time": "1:00 PM",
+            "type": "Theory",
+            "period": 5
+          },
+          {
+            "subject": "OIR",
+            "teacher": "Dr.Ranjit Keole",
+            "room": "C5 room",
+            "time": "2:00 PM",
+            "type": "Theory",
+            "period": 6
+          }
+        ],
+        "Thursday": [
+          {
+            "subject": "Database",
+            "teacher": "Mr. Nakul",
+            "room": "C5 room",
+            "time": "9:00 AM",
+            "type": "Theory",
+            "period": 1
+          },
+          {
+            "subject": "Database",
+            "teacher": "Mr. Nakul",
+            "room": "C5 room",
+            "time": "10:00 AM",
+            "type": "Theory",
+            "period": 2
+          },
+          {
+            "subject": "OOAD",
+            "teacher": "Mr. Nakul",
+            "room": "C5 room",
+            "time": "11:00 AM",
+            "type": "Theory",
+            "period": 3
+          },
+          {
+            "subject": "Cloud Computing",
+            "teacher": "Mr. Nakul",
+            "room": "C5 room",
+            "time": "1:00 PM",
+            "type": "Theory",
+            "period": 5
+          },
+          {
+            "subject": "History",
+            "teacher": "Mr. Sumedh",
+            "room": "C5 room",
+            "time": "2:00 PM",
+            "type": "Theory",
+            "period": 6
+          },
+          {
+            "subject": "Cloud Computing",
+            "teacher": "Mr. Nakul",
+            "room": "C5 room",
+            "time": "3:00 PM",
+            "type": "Theory",
+            "period": 7
+          }
+        ],
+        "Friday": [
+          {
+            "subject": "OOAD",
+            "teacher": "Mr. Nakul",
+            "room": "C5 room",
+            "time": "9:00 AM",
+            "type": "Theory",
+            "period": 1
+          },
+          {
+            "subject": "Cloud Computing",
+            "teacher": "Mr. Nakul",
+            "room": "C5 room",
+            "time": "10:00 AM",
+            "type": "Theory",
+            "period": 2
+          },
+          {
+            "subject": "OIR",
+            "teacher": "Dr.Ranjit Keole",
+            "room": "C5 room",
+            "time": "1:00 PM",
+            "type": "Theory",
+            "period": 5
+          },
+          {
+            "subject": "Geograohy",
+            "teacher": "Mr. Nakul",
+            "room": "C5 room",
+            "time": "3:00 PM",
+            "type": "Theory",
+            "period": 7
+          }
+        ],
+        "Tuesday": [
+          {
+            "subject": "Geograohy",
+            "teacher": "Mr. Nakul",
+            "room": "C5 room",
+            "time": "10:00 AM",
+            "type": "Theory",
+            "period": 2
+          },
+          {
+            "subject": "OOAD",
+            "teacher": "Mr. Nakul",
+            "room": "C5 room",
+            "time": "1:00 PM",
+            "type": "Theory",
+            "period": 5
+          },
+          {
+            "subject": "OOAD",
+            "teacher": "Mr. Nakul",
+            "room": "C5 room",
+            "time": "2:00 PM",
+            "type": "Theory",
+            "period": 6
+          }
+        ],
+        "Wednesday": [
+          {
+            "subject": "History",
+            "teacher": "Mr. Sumedh",
+            "room": "C5 room",
+            "time": "10:00 AM",
+            "type": "Theory",
+            "period": 2
+          },
+          {
+            "subject": "Geograohy",
+            "teacher": "Mr. Nakul",
+            "room": "C5 room",
+            "time": "11:00 AM",
+            "type": "Theory",
+            "period": 3
+          },
+          {
+            "subject": "OIR",
+            "teacher": "Dr.Ranjit Keole",
+            "room": "C5 room",
+            "time": "1:00 PM",
+            "type": "Theory",
+            "period": 5
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "1771300211020",
+    "name": "Information Technology - Semester 2",
+    "department": "Information Technology",
+    "semester": "2",
+    "sections": [
+      "A"
+    ],
+    "createdAt": "2026-02-17T03:50:11.020Z",
+    "schedule": {
+      "A": {
+        "Monday": [
+          {
+            "subject": "Cloud Computing",
+            "teacher": "Mr. Nakul",
+            "room": "C5 room",
+            "time": "9:00 AM",
+            "type": "Theory",
+            "period": 1
+          },
+          {
+            "subject": "Geograohy",
+            "teacher": "Mr. Nakul",
+            "room": "C5 room",
+            "time": "11:00 AM",
+            "type": "Theory",
+            "period": 3
+          },
+          {
+            "subject": "Database",
+            "teacher": "Mr. Nakul",
+            "room": "C5 room",
+            "time": "1:00 PM",
+            "type": "Theory",
+            "period": 5
+          },
+          {
+            "subject": "OOAD",
+            "teacher": "Mr. Nakul",
+            "room": "C5 room",
+            "time": "3:00 PM",
+            "type": "Theory",
+            "period": 7
+          }
+        ],
+        "Friday": [
+          {
+            "subject": "OOAD",
+            "teacher": "Mr. Nakul",
+            "room": "C5 room",
+            "time": "10:00 AM",
+            "type": "Theory",
+            "period": 2
+          },
+          {
+            "subject": "History",
+            "teacher": "Mr. Sumedh",
+            "room": "C5 room",
+            "time": "11:00 AM",
+            "type": "Theory",
+            "period": 3
+          },
+          {
+            "subject": "Database",
+            "teacher": "Mr. Nakul",
+            "room": "C5 room",
+            "time": "1:00 PM",
+            "type": "Theory",
+            "period": 5
+          },
+          {
+            "subject": "OOAD",
+            "teacher": "Mr. Nakul",
+            "room": "C5 room",
+            "time": "2:00 PM",
+            "type": "Theory",
+            "period": 6
+          }
+        ],
+        "Thursday": [
+          {
+            "subject": "Database",
+            "teacher": "Mr. Nakul",
+            "room": "C5 room",
+            "time": "9:00 AM",
+            "type": "Theory",
+            "period": 1
+          },
+          {
+            "subject": "OOAD",
+            "teacher": "Mr. Nakul",
+            "room": "C5 room",
+            "time": "10:00 AM",
+            "type": "Theory",
+            "period": 2
+          },
+          {
+            "subject": "OIR",
+            "teacher": "Dr.Ranjit Keole",
+            "room": "C5 room",
+            "time": "2:00 PM",
+            "type": "Theory",
+            "period": 6
+          }
+        ],
+        "Wednesday": [
+          {
+            "subject": "History",
+            "teacher": "Mr. Sumedh",
+            "room": "C5 room",
+            "time": "9:00 AM",
+            "type": "Theory",
+            "period": 1
+          },
+          {
+            "subject": "History",
+            "teacher": "Mr. Sumedh",
+            "room": "C5 room",
+            "time": "10:00 AM",
+            "type": "Theory",
+            "period": 2
+          },
+          {
+            "subject": "Cloud Computing",
+            "teacher": "Mr. Nakul",
+            "room": "C5 room",
+            "time": "3:00 PM",
+            "type": "Theory",
+            "period": 7
+          }
+        ],
+        "Tuesday": [
+          {
+            "subject": "Cloud Computing",
+            "teacher": "Mr. Nakul",
+            "room": "C5 room",
+            "time": "9:00 AM",
+            "type": "Theory",
+            "period": 1
+          },
+          {
+            "subject": "Geograohy",
+            "teacher": "Mr. Nakul",
+            "room": "C5 room",
+            "time": "11:00 AM",
+            "type": "Theory",
+            "period": 3
+          },
+          {
+            "subject": "Geograohy",
+            "teacher": "Mr. Nakul",
+            "room": "C5 room",
+            "time": "1:00 PM",
+            "type": "Theory",
+            "period": 5
+          },
+          {
+            "subject": "OIR",
+            "teacher": "Dr.Ranjit Keole",
+            "room": "C5 room",
+            "time": "2:00 PM",
+            "type": "Theory",
+            "period": 6
+          },
+          {
+            "subject": "OIR",
+            "teacher": "Dr.Ranjit Keole",
+            "room": "C5 room",
+            "time": "3:00 PM",
+            "type": "Theory",
+            "period": 7
+          }
+        ]
+      }
+    }
+  }
+]

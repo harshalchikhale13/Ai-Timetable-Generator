@@ -1,66 +1,31 @@
+/* ===================================================
+   DASHBOARD — Full-width, large fonts
+   =================================================== */
+
 .dashboard {
     min-height: 100vh;
+    width: 100%;
     background: var(--neutral-50);
 }
 
-/* Header */
+/* ── Old header (now handled by TopBar, keep for compat) ── */
 .dashboard-header {
-    background: white;
-    border-bottom: 1px solid var(--neutral-200);
-    padding: 1rem 0;
-    position: sticky;
-    top: 0;
-    z-index: 100;
+    display: none;
 }
 
-.header-content {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-}
-
-.header-actions {
-    display: flex;
-    align-items: center;
-    gap: 1.5rem;
-}
-
-.user-info {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-}
-
-.user-avatar {
-    width: 40px;
-    height: 40px;
-    background: linear-gradient(135deg, var(--primary-600), var(--secondary-600));
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: white;
-    font-weight: 700;
-    font-size: 1.125rem;
-}
-
-.user-name {
-    font-weight: 600;
-    color: var(--neutral-800);
-}
-
-/* Main Content */
+/* ── Main Content ── */
 .dashboard-main {
-    padding: 3rem 0;
+    padding: 3.5rem 5vw 5rem;
+    width: 100%;
 }
 
-/* Page Header */
+/* ── Page Header ── */
 .page-header {
     display: flex;
     align-items: flex-start;
     justify-content: space-between;
-    gap: 1.5rem;
-    margin-bottom: 2rem;
+    gap: 2rem;
+    margin-bottom: 2.5rem;
     flex-wrap: wrap;
 }
 
@@ -70,42 +35,49 @@
 }
 
 .page-header h1 {
-    font-size: 2rem;
-    margin-bottom: 0.25rem;
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.025em;
+    color: var(--neutral-900);
 }
 
 .page-subtitle {
     color: var(--neutral-600);
     margin: 0;
+    font-size: 1.125rem;
+    line-height: 1.6;
 }
 
 .header-buttons {
     display: flex;
     gap: 1rem;
     flex-wrap: wrap;
+    align-items: center;
 }
 
 .header-buttons .btn {
     white-space: nowrap;
 }
 
-/* Toolbar */
+/* ── Toolbar ── */
 .toolbar {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
-    margin-bottom: 2rem;
-    padding: 1rem;
+    margin-bottom: 2.5rem;
+    padding: 1.25rem 1.5rem;
     background: white;
-    border-radius: var(--radius-lg);
-    border: 1px solid var(--neutral-200);
+    border-radius: var(--radius-xl);
+    border: 1.5px solid var(--neutral-200);
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
 }
 
 .search-box {
     position: relative;
     flex: 1;
-    max-width: 400px;
+    max-width: 480px;
 }
 
 .search-icon {
@@ -119,33 +91,35 @@
 
 .search-input {
     width: 100%;
-    padding: 0.75rem 1rem 0.75rem 3rem;
+    padding: 0.875rem 1rem 0.875rem 3rem;
     border: 2px solid var(--neutral-200);
-    border-radius: var(--radius-md);
+    border-radius: var(--radius-lg);
     font-family: var(--font-sans);
     font-size: 1rem;
     transition: all var(--transition-base);
     outline: none;
+    background: var(--neutral-50);
 }
 
 .search-input:focus {
     border-color: var(--primary-500);
-    box-shadow: 0 0 0 3px var(--primary-100);
+    background: white;
+    box-shadow: 0 0 0 4px var(--primary-100);
 }
 
 .view-toggle {
     display: flex;
-    gap: 0.5rem;
+    gap: 0.375rem;
     background: var(--neutral-100);
-    padding: 0.25rem;
-    border-radius: var(--radius-md);
+    padding: 0.3125rem;
+    border-radius: var(--radius-lg);
 }
 
 .view-btn {
-    padding: 0.5rem 0.75rem;
+    padding: 0.625rem 0.875rem;
     background: transparent;
     border: none;
-    border-radius: var(--radius-sm);
+    border-radius: var(--radius-md);
     color: var(--neutral-600);
     cursor: pointer;
     transition: all var(--transition-base);
@@ -164,63 +138,66 @@
     box-shadow: var(--shadow-sm);
 }
 
-/* Empty State */
+/* ── Empty State ── */
 .empty-state {
     text-align: center;
-    padding: 5rem 2rem;
+    padding: 6rem 2rem;
 }
 
 .empty-icon {
-    width: 120px;
-    height: 120px;
+    width: 140px;
+    height: 140px;
     background: linear-gradient(135deg, var(--primary-100), var(--secondary-100));
     border-radius: var(--radius-2xl);
     display: flex;
     align-items: center;
     justify-content: center;
-    margin: 0 auto 2rem;
+    margin: 0 auto 2.5rem;
     color: var(--primary-600);
 }
 
 .empty-state h2 {
-    font-size: 1.75rem;
-    margin-bottom: 0.5rem;
+    font-size: 2rem;
+    margin-bottom: 0.75rem;
+    color: var(--neutral-900);
 }
 
 .empty-state p {
     color: var(--neutral-600);
-    margin-bottom: 2rem;
+    margin-bottom: 2.5rem;
+    font-size: 1.125rem;
+    line-height: 1.6;
 }
 
-/* Designs Grid */
+/* ── Cards Grid ── */
 .designs-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 2rem;
 }
 
 .designs-list {
     display: flex;
     flex-direction: column;
-    gap: 1rem;
+    gap: 1.25rem;
 }
 
 .design-card {
     background: white;
-    border-radius: var(--radius-xl);
-    border: 1px solid var(--neutral-200);
+    border-radius: var(--radius-2xl);
+    border: 1.5px solid var(--neutral-200);
     overflow: hidden;
-    transition: all var(--transition-base);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .design-card:hover {
-    box-shadow: var(--shadow-lg);
-    transform: translateY(-4px);
+    box-shadow: 0 20px 48px rgba(0, 0, 0, 0.1);
+    transform: translateY(-6px);
     border-color: var(--primary-300);
 }
 
 .design-preview {
-    aspect-ratio: 16 / 10;
+    aspect-ratio: 16 / 9;
     cursor: pointer;
     overflow: hidden;
     position: relative;
@@ -238,18 +215,19 @@
 }
 
 .preview-title {
-    font-size: 1.5rem;
+    font-size: 1.625rem;
     font-weight: 700;
     text-align: center;
     margin-bottom: 1rem;
+    color: var(--neutral-900);
 }
 
 .preview-type {
     display: inline-block;
-    padding: 0.5rem 1rem;
-    background: rgba(255, 255, 255, 0.9);
+    padding: 0.5rem 1.125rem;
+    background: rgba(255, 255, 255, 0.95);
     border-radius: var(--radius-full);
-    font-size: 0.875rem;
+    font-size: 0.9375rem;
     font-weight: 600;
     color: var(--primary-600);
 }
@@ -262,17 +240,16 @@
     display: inline-flex;
     align-items: center;
     gap: 0.375rem;
-    padding: 0.375rem 0.75rem;
-    background: rgba(255, 255, 255, 0.9);
+    padding: 0.4375rem 0.875rem;
+    background: rgba(255, 255, 255, 0.95);
     border-radius: var(--radius-full);
-    font-size: 0.75rem;
+    font-size: 0.875rem;
     font-weight: 600;
     color: var(--primary-700);
 }
 
-
 .design-info {
-    padding: 1.25rem;
+    padding: 1.5rem;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -283,14 +260,14 @@
 }
 
 .design-name {
-    font-size: 1rem;
-    font-weight: 600;
-    margin-bottom: 0.25rem;
+    font-size: 1.125rem;
+    font-weight: 700;
+    margin-bottom: 0.375rem;
     color: var(--neutral-900);
 }
 
 .design-date {
-    font-size: 0.875rem;
+    font-size: 0.9375rem;
     color: var(--neutral-500);
     margin: 0;
 }
@@ -300,14 +277,14 @@
 }
 
 .action-menu-btn {
-    width: 36px;
-    height: 36px;
+    width: 40px;
+    height: 40px;
     display: flex;
     align-items: center;
     justify-content: center;
     background: transparent;
-    border: none;
-    border-radius: var(--radius-md);
+    border: 1.5px solid var(--neutral-200);
+    border-radius: var(--radius-lg);
     color: var(--neutral-600);
     cursor: pointer;
     transition: all var(--transition-base);
@@ -316,6 +293,7 @@
 .action-menu-btn:hover {
     background: var(--neutral-100);
     color: var(--neutral-900);
+    border-color: var(--neutral-300);
 }
 
 .action-menu {
@@ -323,12 +301,12 @@
     top: calc(100% + 0.5rem);
     right: 0;
     background: white;
-    border: 1px solid var(--neutral-200);
-    border-radius: var(--radius-lg);
-    box-shadow: var(--shadow-xl);
-    min-width: 160px;
+    border: 1.5px solid var(--neutral-200);
+    border-radius: var(--radius-xl);
+    box-shadow: 0 20px 48px rgba(0, 0, 0, 0.12);
+    min-width: 180px;
     z-index: 10;
-    animation: scaleIn var(--transition-base) ease-out;
+    overflow: hidden;
 }
 
 .action-menu button {
@@ -336,12 +314,12 @@
     display: flex;
     align-items: center;
     gap: 0.75rem;
-    padding: 0.75rem 1rem;
+    padding: 0.875rem 1.25rem;
     background: transparent;
     border: none;
     text-align: left;
     font-family: var(--font-sans);
-    font-size: 0.875rem;
+    font-size: 0.9375rem;
     font-weight: 500;
     color: var(--neutral-700);
     cursor: pointer;
@@ -361,14 +339,14 @@
     background: #fef2f2;
 }
 
-/* List View */
+/* ── List View ── */
 .designs-list .design-card {
     display: flex;
     flex-direction: row;
 }
 
 .designs-list .design-preview {
-    width: 200px;
+    width: 220px;
     aspect-ratio: auto;
     flex-shrink: 0;
 }
@@ -377,35 +355,50 @@
     flex: 1;
 }
 
-/* Responsive */
-@media (max-width: 1024px) {
+/* ── User info (kept for compat) ── */
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.user-avatar {
+    width: 44px;
+    height: 44px;
+    background: linear-gradient(135deg, var(--primary-600), var(--secondary-600));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 700;
+    font-size: 1.125rem;
+}
+
+.user-name {
+    font-weight: 600;
+    color: var(--neutral-800);
+    font-size: 1rem;
+}
+
+/* ── Responsive ── */
+@media (max-width: 1200px) {
     .designs-grid {
-        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
     }
 }
 
 @media (max-width: 768px) {
+    .dashboard-main {
+        padding: 2rem 4vw;
+    }
+
     .page-header {
         flex-direction: column;
-        align-items: flex-start;
-        gap: 1rem;
-    }
-
-    .page-header>div[style*="display: flex"] {
-        width: 100%;
-        flex-direction: column;
-    }
-
-    .page-header button {
-        width: 100%;
+        gap: 1.25rem;
     }
 
     .header-buttons {
-        width: 100%;
-        flex-direction: column;
-    }
-
-    .header-buttons .btn {
         width: 100%;
     }
 
@@ -428,10 +421,6 @@
 
     .designs-list .design-preview {
         width: 100%;
-        aspect-ratio: 16 / 10;
-    }
-
-    .user-name {
-        display: none;
+        aspect-ratio: 16 / 9;
     }
 }

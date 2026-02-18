@@ -1,35 +1,107 @@
 import { useState } from 'react';
-import { Sparkles, Wand2, Lightbulb, ArrowRight, Loader } from 'lucide-react';
+import { Sparkles, Wand2, Lightbulb, ArrowRight, Loader, Target, Shield, Zap, Users, CheckCircle, X } from 'lucide-react';
 import { enhancePrompt } from '../services/aiService';
 import './AIPromptEnhancer.css';
 
+const SUGGESTION_CATEGORIES = [
+    {
+        id: 'optimization',
+        label: 'Optimization',
+        icon: <Zap size={14} />,
+        color: 'blue',
+        suggestions: [
+            'Schedule difficult subjects in morning slots',
+            'Avoid consecutive heavy subjects',
+            'Balance theory and lab subjects throughout the week',
+            'Optimize classroom utilization across sections',
+            'Maintain consistent daily lecture load'
+        ]
+    },
+    {
+        id: 'conflict',
+        label: 'Conflict Prevention',
+        icon: <Shield size={14} />,
+        color: 'red',
+        suggestions: [
+            'Avoid teacher double booking across sections',
+            'Prevent room conflicts for simultaneous classes',
+            'Ensure no back-to-back lab sessions for same teacher',
+            'Avoid scheduling same subject on consecutive days'
+        ]
+    },
+    {
+        id: 'productivity',
+        label: 'Productivity',
+        icon: <Target size={14} />,
+        color: 'green',
+        suggestions: [
+            'Reduce idle gaps between lectures',
+            'Group related subjects on same day',
+            'Schedule labs in afternoon slots',
+            'Add short breaks between intensive sessions',
+            'Keep Friday schedule lighter for student wellbeing'
+        ]
+    },
+    {
+        id: 'faculty',
+        label: 'Faculty Efficiency',
+        icon: <Users size={14} />,
+        color: 'purple',
+        suggestions: [
+            'Assign experienced faculty to core subjects',
+            'Limit each teacher to max 4 lectures per day',
+            'Cluster teacher sessions to minimize travel',
+            'Assign lab supervisors based on specialization'
+        ]
+    }
+];
+
 function AIPromptEnhancer({ config, institutionData, onEnhance, onSkip }) {
-    const [description, setDescription] = useState('');
+    const [requirements, setRequirements] = useState({
+        preferredTeachers: [],
+        preferredTimeSlots: [],
+        avoidSlots: [],
+        labRequiredSubjects: [],
+        prioritySubjects: [],
+        customNotes: ''
+    });
+    const [selectedSuggestions, setSelectedSuggestions] = useState([]);
+    const [activeCategory, setActiveCategory] = useState('optimization');
     const [isEnhancing, setIsEnhancing] = useState(false);
     const [enhancedData, setEnhancedData] = useState(null);
-    const [showSuggestions, setShowSuggestions] = useState(true);
 
-    const suggestions = [
-        'Include lab sessions for practical subjects',
-        'Add project work slots for final year',
-        'Consider industry expert sessions',
-        'Balance theory and practical classes',
-        'Include seminar and workshop slots'
-    ];
+    const handleSuggestionToggle = (suggestion) => {
+        if (selectedSuggestions.includes(suggestion)) {
+            setSelectedSuggestions(selectedSuggestions.filter(s => s !== suggestion));
+        } else {
+            setSelectedSuggestions([...selectedSuggestions, suggestion]);
+            // Auto-append to notes
+            const separator = requirements.customNotes ? '. ' : '';
+            setRequirements(prev => ({
+                ...prev,
+                customNotes: prev.customNotes + separator + suggestion
+            }));
+        }
+    };
+
+    const removeSuggestion = (suggestion) => {
+        setSelectedSuggestions(selectedSuggestions.filter(s => s !== suggestion));
+        setRequirements(prev => ({
+            ...prev,
+            customNotes: prev.customNotes.replace(suggestion, '').replace(/\.\s*\./g, '.').replace(/^\.\s*/, '').trim()
+        }));
+    };
 
     const handleEnhance = async () => {
         setIsEnhancing(true);
-
         const input = {
             ...config,
-            description
+            description: requirements.customNotes,
+            requirements
         };
-
         try {
-            // Pass institutionData to AI service
             const enhanced = await enhancePrompt(input, institutionData);
             setEnhancedData(enhanced);
-            setShowSuggestions(false);
         } catch (error) {
             console.error('AI Enhancement failed:', error);
         } finally {
@@ -43,185 +115,226 @@ function AIPromptEnhancer({ config, institutionData, onEnhance, onSkip }) {
         }
     };
 
-    return (
-        <div className="ai-prompt-enhancer">
-            <div className="enhancer-header">
-                <div className="header-icon">
-                    <Sparkles size={32} />
-                </div>
-                <h2>AI-Powered Timetable Enhancement</h2>
-                <p className="header-subtitle">
-                    Describe your requirements and let AI optimize your timetable configuration
-                </p>
-            </div>
+    const activeCategory_ = SUGGESTION_CATEGORIES.find(c => c.id === activeCategory);
 
-            {!enhancedData ? (
-                <div className="enhancer-input-section">
-                    <div className="current-config">
-                        <h3>Current Configuration</h3>
-                        <div className="config-summary">
-                            <div className="config-item">
-                                <span className="config-label">Department:</span>
-                                <span className="config-value">{config.department}</span>
-                            </div>
-                            <div className="config-item">
-                                <span className="config-label">Semester:</span>
-                                <span className="config-value">Semester {config.semester}</span>
-                            </div>
-                            <div className="config-item">
-                                <span className="config-label">Sections:</span>
-                                <span className="config-value">{config.sections.join(', ')}</span>
+    return (
+        <div className="ai-enhancer-page">
+            <div className="ai-enhancer-wrapper">
+                {/* Header */}
+                <div className="enhancer-header">
+                    <div className="enhancer-header-icon">
+                        <Sparkles size={28} />
+                    </div>
+                    <h1>AI-Powered Timetable Enhancement</h1>
+                    <p className="enhancer-header-sub">
+                        Describe your requirements and let AI optimize your timetable configuration
+                    </p>
+                </div>
+
+                {!enhancedData ? (
+                    <div className="enhancer-body">
+                        {/* Current Config Card */}
+                        <div className="config-card">
+                            <div className="config-card-title">Current Configuration</div>
+                            <div className="config-summary">
+                                <div className="config-item">
+                                    <span className="config-label">Department</span>
+                                    <span className="config-value">{config.department}</span>
+                                </div>
+                                <div className="config-item">
+                                    <span className="config-label">Semester</span>
+                                    <span className="config-value">Semester {config.semester}</span>
+                                </div>
+                                <div className="config-item">
+                                    <span className="config-label">Sections</span>
+                                    <span className="config-value">{config.sections?.join(', ')}</span>
+                                </div>
                             </div>
                         </div>
-                    </div>
 
-                    <div className="prompt-input-area">
-                        <label className="input-label">
-                            <Wand2 size={18} />
-                            Describe Your Requirements (Optional)
-                        </label>
-                        <textarea
-                            className="ai-textarea"
-                            placeholder="Example: We need more lab sessions for programming subjects, prefer morning slots for theory classes, and want to include industry expert sessions on Fridays..."
-                            value={description}
-                            onChange={(e) => setDescription(e.target.value)}
-                            rows={6}
-                        />
-                    </div>
-
-                    {showSuggestions && (
-                        <div className="suggestions-box">
-                            <div className="suggestions-header">
+                        {/* AI Suggestions */}
+                        <div className="suggestions-panel">
+                            <div className="suggestions-panel-header">
                                 <Lightbulb size={18} />
                                 <span>AI Suggestions</span>
+                                <span className="suggestions-hint">Click to add to requirements</span>
                             </div>
-                            <div className="suggestions-list">
-                                {suggestions.map((suggestion, index) => (
+
+                            {/* Category Tabs */}
+                            <div className="suggestion-categories">
+                                {SUGGESTION_CATEGORIES.map(cat => (
                                     <button
-                                        key={index}
-                                        className="suggestion-chip"
-                                        onClick={() => setDescription(description + (description ? '. ' : '') + suggestion)}
+                                        key={cat.id}
+                                        className={`category-tab category-tab--${cat.color} ${activeCategory === cat.id ? 'active' : ''}`}
+                                        onClick={() => setActiveCategory(cat.id)}
                                     >
+                                        {cat.icon}
+                                        {cat.label}
+                                    </button>
+                                ))}
+                            </div>
+
+                            {/* Suggestion Chips */}
+                            <div className="suggestion-chips">
+                                {activeCategory_?.suggestions.map((suggestion) => (
+                                    <button
+                                        key={suggestion}
+                                        className={`suggestion-chip ${selectedSuggestions.includes(suggestion) ? 'selected' : ''}`}
+                                        onClick={() => handleSuggestionToggle(suggestion)}
+                                    >
+                                        {selectedSuggestions.includes(suggestion) && <CheckCircle size={13} />}
                                         {suggestion}
                                     </button>
                                 ))}
                             </div>
-                        </div>
-                    )}
 
-                    <div className="enhancer-actions">
-                        <button onClick={onSkip} className="btn btn-ghost">
-                            Skip AI Enhancement
-                        </button>
-                        <button
-                            onClick={handleEnhance}
-                            className="btn btn-primary"
-                            disabled={isEnhancing}
-                        >
-                            {isEnhancing ? (
-                                <>
-                                    <Loader size={20} className="spinning" />
-                                    Enhancing with AI...
-                                </>
-                            ) : (
-                                <>
-                                    <Sparkles size={20} />
-                                    Enhance with AI
-                                </>
+                            {/* Selected Suggestions */}
+                            {selectedSuggestions.length > 0 && (
+                                <div className="selected-suggestions">
+                                    <div className="selected-label">Selected ({selectedSuggestions.length}):</div>
+                                    <div className="selected-chips">
+                                        {selectedSuggestions.map(s => (
+                                            <div key={s} className="selected-chip">
+                                                <span>{s}</span>
+                                                <button onClick={() => removeSuggestion(s)} className="selected-chip-remove">
+                                                    <X size={12} />
+                                                </button>
+                                            </div>
+                                        ))}
+                                    </div>
+                                </div>
                             )}
-                        </button>
+                        </div>
+
+                        {/* Requirements Textarea */}
+                        <div className="requirements-section">
+                            <label className="req-label">
+                                <Wand2 size={16} />
+                                Describe Your Requirements
+                                <span className="req-optional">Optional</span>
+                            </label>
+                            <textarea
+                                className="req-textarea"
+                                placeholder="Example: We need more lab sessions for programming subjects, prefer morning slots for theory classes, and want to include industry expert sessions on Fridays..."
+                                value={requirements.customNotes}
+                                onChange={(e) => setRequirements(prev => ({ ...prev, customNotes: e.target.value }))}
+                            />
+                        </div>
+
+                        {/* Actions */}
+                        <div className="enhancer-actions">
+                            <button onClick={onSkip} className="btn btn-ghost">
+                                Skip AI Enhancement
+                            </button>
+                            <button
+                                onClick={handleEnhance}
+                                className="btn btn-primary"
+                                disabled={isEnhancing}
+                            >
+                                {isEnhancing ? (
+                                    <>
+                                        <Loader size={18} className="spinning" />
+                                        Enhancing with AI...
+                                    </>
+                                ) : (
+                                    <>
+                                        <Sparkles size={18} />
+                                        Enhance with AI
+                                    </>
+                                )}
+                            </button>
+                        </div>
                     </div>
-                </div>
-            ) : (
-                <div className="enhanced-results">
-                    <div className="results-header">
-                        <div className="success-badge">
-                            <Sparkles size={20} />
+                ) : (
+                    <div className="enhanced-results animate-fade-in">
+                        <div className="results-success-banner">
+                            <CheckCircle size={22} />
                             <span>AI Enhancement Complete!</span>
                         </div>
-                    </div>
 
-                    <div className="results-grid">
-                        {/* Suggested Subjects */}
-                        <div className="result-card">
-                            <h3>📚 Suggested Subjects</h3>
-                            <div className="subject-list">
-                                {enhancedData.enhanced.suggestedSubjects.slice(0, 6).map((subject, index) => (
-                                    <div key={index} className="subject-item">
-                                        <span className="subject-number">{index + 1}</span>
-                                        <span className="subject-name">{subject}</span>
-                                    </div>
-                                ))}
-                            </div>
-                        </div>
-
-                        {/* Suggested Teachers */}
-                        <div className="result-card">
-                            <h3>👨‍🏫 Suggested Faculty</h3>
-                            <div className="teacher-list">
-                                {enhancedData.enhanced.suggestedTeachers.slice(0, 4).map((teacher, index) => (
-                                    <div key={index} className="teacher-item">
-                                        <div className="teacher-name">{teacher.name}</div>
-                                        <div className="teacher-details">
-                                            {teacher.specialization} • {teacher.experience}
+                        <div className="results-grid">
+                            {/* Suggested Subjects */}
+                            <div className="result-card">
+                                <h3>📚 Suggested Subjects</h3>
+                                <div className="result-list">
+                                    {enhancedData.enhanced.suggestedSubjects.slice(0, 6).map((subject, index) => (
+                                        <div key={index} className="result-list-item">
+                                            <span className="result-number">{index + 1}</span>
+                                            <span>{subject}</span>
                                         </div>
-                                    </div>
-                                ))}
-                            </div>
-                        </div>
-
-                        {/* Optimized Schedule */}
-                        <div className="result-card">
-                            <h3>⏰ Optimized Schedule</h3>
-                            <div className="schedule-recommendations">
-                                <div className="recommendation-item">
-                                    <span className="rec-label">Start Time:</span>
-                                    <span className="rec-value">{enhancedData.enhanced.optimizedSchedule.recommendedStartTime}</span>
-                                </div>
-                                <div className="recommendation-item">
-                                    <span className="rec-label">End Time:</span>
-                                    <span className="rec-value">{enhancedData.enhanced.optimizedSchedule.recommendedEndTime}</span>
-                                </div>
-                                <div className="recommendation-item">
-                                    <span className="rec-label">Slot Duration:</span>
-                                    <span className="rec-value">{enhancedData.enhanced.optimizedSchedule.recommendedSlotDuration} mins</span>
-                                </div>
-                                <div className="recommendation-item">
-                                    <span className="rec-label">Lab Sessions:</span>
-                                    <span className="rec-value">{enhancedData.enhanced.optimizedSchedule.labSessionRecommendation}</span>
+                                    ))}
                                 </div>
                             </div>
-                        </div>
 
-                        {/* AI Recommendations */}
-                        <div className="result-card">
-                            <h3>💡 AI Recommendations</h3>
-                            <div className="recommendations-list">
-                                {enhancedData.enhanced.aiRecommendations.map((rec, index) => (
-                                    <div key={index} className={`recommendation-badge ${rec.type}`}>
-                                        <div className="rec-header">
-                                            <span className="rec-title">{rec.title}</span>
-                                            <span className={`rec-priority ${rec.priority}`}>{rec.priority}</span>
+                            {/* Suggested Teachers */}
+                            <div className="result-card">
+                                <h3>👨‍🏫 Suggested Faculty</h3>
+                                <div className="result-list">
+                                    {enhancedData.enhanced.suggestedTeachers.slice(0, 4).map((teacher, index) => (
+                                        <div key={index} className="result-list-item result-teacher">
+                                            <div className="teacher-avatar">{teacher.name?.charAt(0)}</div>
+                                            <div>
+                                                <div className="teacher-name">{teacher.name}</div>
+                                                <div className="teacher-detail">{teacher.specialization} • {teacher.experience}</div>
+                                            </div>
                                         </div>
-                                        <p className="rec-message">{rec.message}</p>
+                                    ))}
+                                </div>
+                            </div>
+
+                            {/* Optimized Schedule */}
+                            <div className="result-card">
+                                <h3>⏰ Optimized Schedule</h3>
+                                <div className="result-schedule">
+                                    <div className="schedule-row">
+                                        <span>Start Time</span>
+                                        <span>{enhancedData.enhanced.optimizedSchedule.recommendedStartTime}</span>
                                     </div>
-                                ))}
+                                    <div className="schedule-row">
+                                        <span>End Time</span>
+                                        <span>{enhancedData.enhanced.optimizedSchedule.recommendedEndTime}</span>
+                                    </div>
+                                    <div className="schedule-row">
+                                        <span>Slot Duration</span>
+                                        <span>{enhancedData.enhanced.optimizedSchedule.recommendedSlotDuration} mins</span>
+                                    </div>
+                                    <div className="schedule-row">
+                                        <span>Lab Sessions</span>
+                                        <span>{enhancedData.enhanced.optimizedSchedule.labSessionRecommendation}</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            {/* AI Recommendations */}
+                            <div className="result-card">
+                                <h3>💡 AI Recommendations</h3>
+                                <div className="result-recs">
+                                    {enhancedData.enhanced.aiRecommendations.map((rec, index) => (
+                                        <div key={index} className={`rec-item rec-item--${rec.type}`}>
+                                            <div className="rec-item-header">
+                                                <span className="rec-title">{rec.title}</span>
+                                                <span className={`rec-priority rec-priority--${rec.priority}`}>{rec.priority}</span>
+                                            </div>
+                                            <p className="rec-message">{rec.message}</p>
+                                        </div>
+                                    ))}
+                                </div>
                             </div>
                         </div>
-                    </div>
 
-                    <div className="results-actions">
-                        <button onClick={() => setEnhancedData(null)} className="btn btn-outline">
-                            <ArrowRight size={18} style={{ transform: 'rotate(180deg)' }} />
-                            Try Again
-                        </button>
-                        <button onClick={handleApplyEnhancements} className="btn btn-primary">
-                            <Sparkles size={20} />
-                            Apply AI Enhancements
-                        </button>
+                        <div className="results-actions">
+                            <button onClick={() => setEnhancedData(null)} className="btn btn-outline">
+                                <ArrowRight size={16} style={{ transform: 'rotate(180deg)' }} />
+                                Try Again
+                            </button>
+                            <button onClick={handleApplyEnhancements} className="btn btn-primary">
+                                <Sparkles size={18} />
+                                Apply AI Enhancements
+                            </button>
+                        </div>
                     </div>
-                </div>
-            )}
+                )}
+            </div>
         </div>
     );
 }
