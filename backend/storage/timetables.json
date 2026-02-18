@@ -7016,5 +7016,3767 @@
         ]
       }
     }
+  },
+  {
+    "id": "1771444509716",
+    "name": "Computer Science — Semester 4",
+    "department": "Computer Science",
+    "semester": "4",
+    "sections": [
+      "A",
+      "B"
+    ],
+    "createdAt": "2026-02-18T19:55:09.716Z",
+    "schedule": {
+      "A": {
+        "Monday": [
+          {
+            "time": "09:00",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "10:00",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Compiler Design",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:15",
+            "subject": "Cloud Computing",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Cyber Security",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Machine Learning",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "16:00",
+            "subject": "Distributed Systems",
+            "room": "Room 101",
+            "type": "lecture"
+          }
+        ],
+        "Tuesday": [
+          {
+            "time": "09:00",
+            "subject": "Compiler Design",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "12:15",
+            "subject": "Machine Learning",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Cyber Security",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Cloud Computing",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "16:00",
+            "subject": "Distributed Systems",
+            "room": "Room 101",
+            "type": "lecture"
+          }
+        ],
+        "Wednesday": [
+          {
+            "time": "09:00",
+            "subject": "Compiler Design",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Machine Learning",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Cloud Computing",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:15",
+            "subject": "Cyber Security",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Artificial Intelligence",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Distributed Systems",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "16:00",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          }
+        ],
+        "Thursday": [
+          {
+            "time": "09:00",
+            "subject": "Artificial Intelligence",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "12:15",
+            "subject": "Compiler Design",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Cloud Computing",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Cyber Security",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "16:00",
+            "subject": "Machine Learning",
+            "room": "Room 101",
+            "type": "lecture"
+          }
+        ],
+        "Friday": [
+          {
+            "time": "09:00",
+            "subject": "Artificial Intelligence",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "12:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ]
+      },
+      "B": {
+        "Monday": [
+          {
+            "time": "09:00",
+            "subject": "Cyber Security",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Compiler Design",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "12:15",
+            "subject": "Distributed Systems",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "15:00",
+            "subject": "Artificial Intelligence",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "16:00",
+            "subject": "Cloud Computing",
+            "room": "Room 101",
+            "type": "lecture"
+          }
+        ],
+        "Tuesday": [
+          {
+            "time": "09:00",
+            "subject": "Compiler Design",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Machine Learning",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "12:15",
+            "subject": "Cloud Computing",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Artificial Intelligence",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Cyber Security",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "16:00",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          }
+        ],
+        "Wednesday": [
+          {
+            "time": "09:00",
+            "subject": "Machine Learning",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Cyber Security",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Artificial Intelligence",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:15",
+            "subject": "Distributed Systems",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Cloud Computing",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Compiler Design",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "16:00",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          }
+        ],
+        "Thursday": [
+          {
+            "time": "09:00",
+            "subject": "Distributed Systems",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Machine Learning",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "12:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Friday": [
+          {
+            "time": "09:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "10:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "12:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "1771444553676",
+    "name": "Electrical — Semester 4",
+    "department": "Electrical",
+    "semester": "4",
+    "sections": [
+      "A",
+      "B"
+    ],
+    "createdAt": "2026-02-18T19:55:53.676Z",
+    "schedule": {
+      "A": {
+        "Monday": [
+          {
+            "time": "09:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Engineering Graphics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:15",
+            "subject": "Basic Electronics Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "tea Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:15",
+            "subject": "Electrical Machines Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "15:15",
+            "subject": "Communication Skills",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "16:15",
+            "subject": "Power Systems Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          }
+        ],
+        "Tuesday": [
+          {
+            "time": "09:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Engineering Graphics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:15",
+            "subject": "Basic Electronics Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "tea Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:15",
+            "subject": "Environmental Studies",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:15",
+            "subject": "Communication Skills",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "16:15",
+            "subject": "Electrical Machines Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          }
+        ],
+        "Wednesday": [
+          {
+            "time": "09:00",
+            "subject": "Environmental Studies",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Basic Electronics Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:15",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "tea Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:15",
+            "subject": "Power Systems Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "15:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Thursday": [
+          {
+            "time": "09:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "10:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "12:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "tea Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Friday": [
+          {
+            "time": "09:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "10:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "12:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "tea Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ]
+      },
+      "B": {
+        "Monday": [
+          {
+            "time": "09:00",
+            "subject": "Power Systems Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "10:00",
+            "subject": "Engineering Graphics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:15",
+            "subject": "Electrical Machines Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "tea Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:15",
+            "subject": "Basic Electronics Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:15",
+            "subject": "Communication Skills",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "16:15",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          }
+        ],
+        "Tuesday": [
+          {
+            "time": "09:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Environmental Studies",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Basic Electronics Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:15",
+            "subject": "Electrical Machines Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "tea Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:15",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:15",
+            "subject": "Engineering Graphics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "16:15",
+            "subject": "Power Systems Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          }
+        ],
+        "Wednesday": [
+          {
+            "time": "09:00",
+            "subject": "Environmental Studies",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Basic Electronics Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:15",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "tea Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:15",
+            "subject": "Communication Skills",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Thursday": [
+          {
+            "time": "09:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "10:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "12:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "tea Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Friday": [
+          {
+            "time": "09:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "10:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "12:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "tea Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "1771444648720",
+    "name": "Civil — Semester 4",
+    "department": "Civil",
+    "semester": "4",
+    "sections": [
+      "A",
+      "B"
+    ],
+    "createdAt": "2026-02-18T19:57:28.720Z",
+    "schedule": {
+      "A": {
+        "Monday": [
+          {
+            "time": "03:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "04:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "09:00",
+            "subject": "Engineering Graphics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "09:30",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "09:45",
+            "subject": "Basic Electronics Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:45",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:15",
+            "subject": "Environmental Studies",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Surveying Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Tuesday": [
+          {
+            "time": "03:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "04:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "09:00",
+            "subject": "Engineering Graphics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "09:30",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "09:45",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:45",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Environmental Studies",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:15",
+            "subject": "Basic Electronics Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Surveying Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Wednesday": [
+          {
+            "time": "03:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "04:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "09:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "09:30",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "09:45",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:45",
+            "subject": "Basic Electronics Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Thursday": [
+          {
+            "time": "03:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "04:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "09:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "09:30",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "09:45",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "10:45",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "12:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Friday": [
+          {
+            "time": "03:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "04:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "09:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "09:30",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "09:45",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "10:45",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "12:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ]
+      },
+      "B": {
+        "Monday": [
+          {
+            "time": "03:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "04:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "09:00",
+            "subject": "Basic Electronics Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "09:30",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "09:45",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:45",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Environmental Studies",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:15",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Surveying Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "15:00",
+            "subject": "Engineering Graphics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Tuesday": [
+          {
+            "time": "03:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "04:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "09:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "09:30",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "09:45",
+            "subject": "Environmental Studies",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:45",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:15",
+            "subject": "Basic Electronics Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Engineering Graphics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Surveying Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Wednesday": [
+          {
+            "time": "03:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "04:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "09:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "09:30",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "09:45",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:45",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Basic Electronics Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Thursday": [
+          {
+            "time": "03:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "04:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "09:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "09:30",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "09:45",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "10:45",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "12:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Friday": [
+          {
+            "time": "03:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "04:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "09:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "09:30",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "09:45",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "10:45",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "12:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "1771444876816",
+    "name": "Civil — Semester 5",
+    "department": "Civil",
+    "semester": "5",
+    "sections": [
+      "A",
+      "B"
+    ],
+    "createdAt": "2026-02-18T20:01:16.816Z",
+    "schedule": {
+      "A": {
+        "Monday": [
+          {
+            "time": "09:00",
+            "subject": "Structural Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Environmental Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Transportation Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:15",
+            "subject": "Communication Skills",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:15",
+            "subject": "Geotechnical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:15",
+            "subject": "Surveying Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "16:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "16:15",
+            "subject": "Surveying",
+            "room": "Room 101",
+            "type": "lecture"
+          }
+        ],
+        "Tuesday": [
+          {
+            "time": "09:00",
+            "subject": "Structural Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Communication Skills",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Surveying Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "12:15",
+            "subject": "Environmental Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:15",
+            "subject": "Geotechnical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:15",
+            "subject": "Transportation Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "16:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "16:15",
+            "subject": "Surveying",
+            "room": "Room 101",
+            "type": "lecture"
+          }
+        ],
+        "Wednesday": [
+          {
+            "time": "09:00",
+            "subject": "Transportation Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Geotechnical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Structural Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:15",
+            "subject": "Environmental Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:15",
+            "subject": "Surveying",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:15",
+            "subject": "Communication Skills",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "16:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "16:15",
+            "subject": "Surveying Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          }
+        ],
+        "Thursday": [
+          {
+            "time": "09:00",
+            "subject": "Structural Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "12:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "16:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Friday": [
+          {
+            "time": "09:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "10:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "12:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "16:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ]
+      },
+      "B": {
+        "Monday": [
+          {
+            "time": "09:00",
+            "subject": "Structural Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Environmental Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Surveying",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:15",
+            "subject": "Transportation Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:15",
+            "subject": "Geotechnical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:15",
+            "subject": "Surveying Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "16:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "16:15",
+            "subject": "Communication Skills",
+            "room": "Room 101",
+            "type": "lecture"
+          }
+        ],
+        "Tuesday": [
+          {
+            "time": "09:00",
+            "subject": "Structural Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Transportation Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Environmental Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:15",
+            "subject": "Geotechnical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:15",
+            "subject": "Surveying Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "15:15",
+            "subject": "Surveying",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "16:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "16:15",
+            "subject": "Communication Skills",
+            "room": "Room 101",
+            "type": "lecture"
+          }
+        ],
+        "Wednesday": [
+          {
+            "time": "09:00",
+            "subject": "Transportation Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Environmental Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Structural Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:15",
+            "subject": "Geotechnical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:15",
+            "subject": "Surveying",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:15",
+            "subject": "Surveying Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "16:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "16:15",
+            "subject": "Communication Skills",
+            "room": "Room 101",
+            "type": "lecture"
+          }
+        ],
+        "Thursday": [
+          {
+            "time": "09:00",
+            "subject": "Structural Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "12:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "16:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Friday": [
+          {
+            "time": "09:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "10:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "12:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "16:15",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "1771445061810",
+    "name": "Electrical — Semester 5",
+    "department": "Electrical",
+    "semester": "5",
+    "sections": [
+      "A",
+      "B"
+    ],
+    "createdAt": "2026-02-18T20:04:21.810Z",
+    "schedule": {
+      "A": {
+        "Monday": [
+          {
+            "time": "09:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Electrical Machines Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "11:00",
+            "subject": "Power Systems",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Control Systems",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Electrical Machines",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Power Electronics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "16:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          }
+        ],
+        "Tuesday": [
+          {
+            "time": "09:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Control Systems",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Electrical Machines",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Electrical Machines Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Power Systems",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Power Electronics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "16:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          }
+        ],
+        "Wednesday": [
+          {
+            "time": "09:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Electrical Machines",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Power Systems",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Power Systems Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "15:00",
+            "subject": "Control Systems",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "16:00",
+            "subject": "Power Electronics",
+            "room": "Room 101",
+            "type": "lecture"
+          }
+        ],
+        "Thursday": [
+          {
+            "time": "09:00",
+            "subject": "Electrical Machines",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Power Systems Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "12:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Power Systems",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Friday": [
+          {
+            "time": "09:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "10:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "11:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "12:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ]
+      },
+      "B": {
+        "Monday": [
+          {
+            "time": "09:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Electrical Machines",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Power Electronics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Control Systems",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Electrical Machines Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "16:00",
+            "subject": "Power Systems Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          }
+        ],
+        "Tuesday": [
+          {
+            "time": "09:00",
+            "subject": "Electrical Machines",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Power Electronics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Control Systems",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Electrical Machines Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "16:00",
+            "subject": "Power Systems",
+            "room": "Room 101",
+            "type": "lecture"
+          }
+        ],
+        "Wednesday": [
+          {
+            "time": "09:00",
+            "subject": "Power Electronics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Electrical Machines",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Power Systems",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Power Systems Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "16:00",
+            "subject": "Control Systems",
+            "room": "Room 101",
+            "type": "lecture"
+          }
+        ],
+        "Thursday": [
+          {
+            "time": "09:00",
+            "subject": "Power Systems",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Electrical Machines",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Power Electronics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Control Systems",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "16:00",
+            "subject": "Electrical Machines Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          }
+        ],
+        "Friday": [
+          {
+            "time": "09:00",
+            "subject": "Power Systems",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "11:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "12:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "1771445322827",
+    "name": "Civil — Semester 5",
+    "department": "Civil",
+    "semester": "5",
+    "sections": [
+      "A",
+      "B"
+    ],
+    "createdAt": "2026-02-18T20:08:42.827Z",
+    "schedule": {
+      "A": {
+        "Monday": [
+          {
+            "time": "09:00",
+            "subject": "Communication Skills",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Transportation Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Geotechnical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Structural Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Environmental Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Surveying",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "16:00",
+            "subject": "Surveying Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          }
+        ],
+        "Tuesday": [
+          {
+            "time": "09:00",
+            "subject": "Environmental Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Transportation Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Structural Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Surveying",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Geotechnical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Surveying Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "16:00",
+            "subject": "Communication Skills",
+            "room": "Room 101",
+            "type": "lecture"
+          }
+        ],
+        "Wednesday": [
+          {
+            "time": "09:00",
+            "subject": "Structural Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Environmental Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Transportation Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Surveying",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Geotechnical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Communication Skills",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "16:00",
+            "subject": "Surveying Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          }
+        ],
+        "Thursday": [
+          {
+            "time": "09:00",
+            "subject": "Structural Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "11:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "12:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Friday": [
+          {
+            "time": "09:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "10:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "11:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "12:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ]
+      },
+      "B": {
+        "Monday": [
+          {
+            "time": "09:00",
+            "subject": "Structural Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Environmental Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Transportation Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Communication Skills",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Geotechnical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Surveying Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "16:00",
+            "subject": "Surveying",
+            "room": "Room 101",
+            "type": "lecture"
+          }
+        ],
+        "Tuesday": [
+          {
+            "time": "09:00",
+            "subject": "Transportation Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Environmental Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Geotechnical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Structural Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Surveying Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "15:00",
+            "subject": "Surveying",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "16:00",
+            "subject": "Communication Skills",
+            "room": "Room 101",
+            "type": "lecture"
+          }
+        ],
+        "Wednesday": [
+          {
+            "time": "09:00",
+            "subject": "Structural Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Environmental Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Geotechnical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Transportation Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Surveying",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Communication Skills",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "16:00",
+            "subject": "Surveying Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          }
+        ],
+        "Thursday": [
+          {
+            "time": "09:00",
+            "subject": "Structural Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "11:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "12:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Friday": [
+          {
+            "time": "09:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "10:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "11:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "12:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ]
+      }
+    }
   }
 ]

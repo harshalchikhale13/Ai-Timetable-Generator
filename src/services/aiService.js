@@ -71,7 +71,6 @@ const analyzeAndEnhance = (input, institutionData) => {
         enhanced: {
             ...input,
             suggestedSubjects: getSuggestedSubjects(department, semester, institutionData),
-            suggestedTeachers: getSuggestedTeachers(department, institutionData),
             suggestedRooms: getSuggestedRooms(department, institutionData),
             optimizedSchedule: getOptimizedSchedule(semester),
             aiRecommendations: getAIRecommendations(input, institutionData)
@@ -100,28 +99,7 @@ const getSuggestedSubjects = (department, semester, institutionData) => {
     return departmentSubjects.map(s => s.name);
 };
 
-/**
- * Get AI-suggested teachers based on department
- * USES ONLY STORED DATA FROM institutionData
- */
-const getSuggestedTeachers = (department, institutionData) => {
-    // Filter teachers by department from stored data
-    const departmentTeachers = institutionData.teachers.filter(
-        t => t.department === department
-    );
 
-    // If no teachers found, return empty array
-    if (departmentTeachers.length === 0) {
-        return [];
-    }
-
-    // Return teacher info
-    return departmentTeachers.map(t => ({
-        name: t.name,
-        specialization: t.specialization || 'General',
-        experience: t.experience || 'N/A'
-    }));
-};
 
 /**
  * Get AI-suggested rooms based on department
@@ -170,28 +148,7 @@ const getAIRecommendations = (input, institutionData) => {
     const departmentSubjects = institutionData.subjects.filter(
         s => s.department === input.department
     );
-    const departmentTeachers = institutionData.teachers.filter(
-        t => t.department === input.department
-    );
 
-    // Warn if no data
-    if (departmentSubjects.length === 0) {
-        recommendations.push({
-            type: 'warning',
-            title: 'No Subjects Found',
-            message: `Please add subjects for ${input.department} in Institution Settings before generating timetable.`,
-            priority: 'high'
-        });
-    }
-
-    if (departmentTeachers.length === 0) {
-        recommendations.push({
-            type: 'warning',
-            title: 'No Teachers Found',
-            message: `Please add teachers for ${input.department} in Institution Settings before generating timetable.`,
-            priority: 'high'
-        });
-    }
 
     if (institutionData.rooms.length === 0) {
         recommendations.push({
@@ -248,24 +205,30 @@ const getAIRecommendations = (input, institutionData) => {
 export const detectConflicts = (timetable) => {
     const conflicts = [];
 
-    // Check for teacher conflicts
-    const teacherSchedule = {};
+    // Check for room conflicts
+    const roomSchedule = {};
 
     Object.keys(timetable.schedule).forEach(section => {
-        Object.keys(timetable.schedule[section]).forEach(day => {
-            timetable.schedule[section][day].forEach(slot => {
-                if (slot.type === 'lecture') {
-                    const key = `${day}-${slot.time}-${slot.teacher}`;
+        const sectionSchedule = timetable.schedule[section];
+        if (!sectionSchedule) return;
 
-                    if (teacherSchedule[key]) {
+        Object.keys(sectionSchedule).forEach(day => {
+            const daySlots = sectionSchedule[day];
+            if (!daySlots) return;
+
+            daySlots.forEach(slot => {
+                if (slot.type === 'lecture' || slot.type === 'lab' || slot.type === 'practical') {
+                    // Check room conflict
+                    const roomKey = `${day}-${slot.time}-${slot.room}`;
+                    if (roomSchedule[roomKey]) {
                         conflicts.push({
-                            type: 'teacher',
+                            type: 'room',
                             severity: 'high',
-                            message: `${slot.teacher} has overlapping classes on ${day} at ${slot.time}`,
-                            sections: [teacherSchedule[key].section, section]
+                            message: `Room ${slot.room} is double-booked on ${day} at ${slot.time}`,
+                            sections: [roomSchedule[roomKey].section, section]
                         });
                     } else {
-                        teacherSchedule[key] = { section, slot };
+                        roomSchedule[roomKey] = { section, slot };
                     }
                 }
             });

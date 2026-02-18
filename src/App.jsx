@@ -54,7 +54,7 @@ function App() {
 
   // Save institution data to localStorage
   useEffect(() => {
-    if (institutionData.name) {
+    if (Object.keys(institutionData).length > 0) {
       localStorage.setItem('institution_data', JSON.stringify(institutionData));
     }
   }, [institutionData]);

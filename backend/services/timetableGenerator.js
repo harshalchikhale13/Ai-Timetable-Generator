@@ -334,11 +334,13 @@ function generateTimetable(config) {
         workingDays.forEach(day => { subjectPerDay[day] = new Set(); });
 
         schedule[section] = {};
+        workingDays.forEach(day => schedule[section][day] = []);
 
-        workingDays.forEach(day => {
-            const daySlots = [];
+        // Fill horizontally (time-first) to distribute load evenly
+        timeSlots.forEach(slot => {
+            workingDays.forEach(day => {
+                const daySlots = schedule[section][day];
 
-            timeSlots.forEach(slot => {
                 // Break slot — insert as-is
                 if (slot.isBreak) {
                     daySlots.push({
@@ -411,8 +413,6 @@ function generateTimetable(config) {
                     daySlots.push({ time: slot.time, subject: 'Free Period', room: '—', type: 'free' });
                 }
             });
-
-            schedule[section][day] = daySlots;
         });
     });
 

@@ -23,9 +23,9 @@ const SUGGESTION_CATEGORIES = [
         icon: <Shield size={14} />,
         color: 'red',
         suggestions: [
-            'Avoid teacher double booking across sections',
-            'Prevent room conflicts for simultaneous classes',
-            'Ensure no back-to-back lab sessions for same teacher',
+            'Avoid room conflicts for simultaneous classes',
+
+            'Ensure no back-to-back lab sessions for same section',
             'Avoid scheduling same subject on consecutive days'
         ]
     },
@@ -42,18 +42,7 @@ const SUGGESTION_CATEGORIES = [
             'Keep Friday schedule lighter for student wellbeing'
         ]
     },
-    {
-        id: 'faculty',
-        label: 'Faculty Efficiency',
-        icon: <Users size={14} />,
-        color: 'purple',
-        suggestions: [
-            'Assign experienced faculty to core subjects',
-            'Limit each teacher to max 4 lectures per day',
-            'Cluster teacher sessions to minimize travel',
-            'Assign lab supervisors based on specialization'
-        ]
-    }
+
 ];
 
 function AIPromptEnhancer({ config, institutionData, onEnhance, onSkip }) {
@@ -266,21 +255,7 @@ function AIPromptEnhancer({ config, institutionData, onEnhance, onSkip }) {
                                 </div>
                             </div>
 
-                            {/* Suggested Teachers */}
-                            <div className="result-card">
-                                <h3>👨‍🏫 Suggested Faculty</h3>
-                                <div className="result-list">
-                                    {enhancedData.enhanced.suggestedTeachers.slice(0, 4).map((teacher, index) => (
-                                        <div key={index} className="result-list-item result-teacher">
-                                            <div className="teacher-avatar">{teacher.name?.charAt(0)}</div>
-                                            <div>
-                                                <div className="teacher-name">{teacher.name}</div>
-                                                <div className="teacher-detail">{teacher.specialization} • {teacher.experience}</div>
-                                            </div>
-                                        </div>
-                                    ))}
-                                </div>
-                            </div>
+
 
                             {/* Optimized Schedule */}
                             <div className="result-card">

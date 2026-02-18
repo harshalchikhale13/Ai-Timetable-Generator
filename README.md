@@ -9,8 +9,8 @@ A modern, intelligent web application for generating conflict-free academic time
 - **Multi-Department Support**: Create timetables for multiple departments simultaneously
 - **Flexible Scheduling**: Customize time slots, breaks, and working days
 - **Section Management**: Handle multiple sections per semester
-- **Teacher Assignment**: Intelligent teacher allocation across classes
-- **Room Allocation**: Automatic room assignment for each class
+- **Subject & Room Allocation**: Intelligent allocation of subjects and rooms
+- **Master Data with User Overrides**: Uses permanent institution data but prioritizes user customizations
 - **Conflict Detection**: Built-in algorithm to prevent scheduling conflicts
 
 ### User Experience
@@ -130,9 +130,9 @@ The timetable generator uses an intelligent algorithm that:
 
 1. **Analyzes Input**: Processes department, semester, sections, and time constraints
 2. **Generates Time Slots**: Creates slots based on start/end times and breaks
-3. **Assigns Subjects**: Intelligently distributes subjects across time slots
-4. **Allocates Teachers**: Assigns teachers while avoiding conflicts
-5. **Assigns Rooms**: Allocates appropriate rooms (labs, classrooms, etc.)
+3. **Retrieves Data**: Fetches permanent master data (subjects/rooms) or uses user-defined settings
+4. **Assigns Subjects**: Intelligently distributes subjects across time slots
+5. **Allocates Rooms**: Assigns appropriate rooms (labs, classrooms, etc.)
 6. **Validates**: Ensures no scheduling conflicts exist
 
 ### Sample Generation
@@ -166,8 +166,8 @@ The timetable generator uses an intelligent algorithm that:
 ### Subject Pool
 Each department has a predefined subject pool with:
 - Subject name
-- Assigned teacher
-- Designated room (Lab/Classroom)
+- Type (Lecture/Lab/Practical)
+- Designated room type
 
 ### Time Management
 - Customizable start and end times
@@ -199,7 +199,6 @@ All data is stored in browser localStorage:
 ## 🚀 Future Enhancements
 
 - [ ] Real backend API integration
-- [ ] Teacher availability management
 - [ ] Room capacity constraints
 - [ ] Subject credit hours
 - [ ] Elective subject handling

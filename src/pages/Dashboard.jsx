@@ -60,7 +60,7 @@ function Dashboard({ user, timetables, onNewTimetable, onViewTimetable, onDelete
                         <div className="header-buttons">
                             <button onClick={onSettings} className="btn btn-outline">
                                 <Settings size={20} />
-                                Manage Teachers & Subjects
+                                Manage Subjects & Rooms
                             </button>
                             <button onClick={onNewTimetable} className="btn btn-primary">
                                 <Plus size={20} />
