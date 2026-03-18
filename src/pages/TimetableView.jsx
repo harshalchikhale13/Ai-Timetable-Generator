@@ -96,6 +96,22 @@ function TimetableView({ timetable, onSave, onBack, onEdit }) {
                     </p>
                 </div>
                 <div className="tv-action-right">
+                    <div className="action-section-selector" style={{display: 'flex', alignItems: 'center', gap: '0.75rem', marginRight: '0.5rem', borderRight: '1.5px solid var(--neutral-200)', paddingRight: '1.25rem'}}>
+                        <span style={{fontSize: '0.9rem', fontWeight: 600, color: 'var(--neutral-600)'}}>Section:</span>
+                        <div className="section-tabs" style={{gap: '0.375rem'}}>
+                            {localTimetable.sections.map(section => (
+                                <button
+                                    key={section}
+                                    style={{padding: '0.3rem 0.75rem', fontSize: '0.85rem'}}
+                                    className={`section-tab ${selectedSection === section ? 'active' : ''}`}
+                                    onClick={() => { setSelectedSection(section); cancelEdit(); }}
+                                >
+                                    {section}
+                                </button>
+                            ))}
+                        </div>
+                    </div>
+
                     <button onClick={handleSave} className="btn btn-outline btn-sm">
                         <Save size={15} />
                         Save Changes
@@ -136,28 +152,8 @@ function TimetableView({ timetable, onSave, onBack, onEdit }) {
             <main className="timetable-main">
                 <div className="tv-main-inner">
 
-                    {/* Section Selector */}
-                    <div className="section-selector">
-                        <h3>Select Section:</h3>
-                        <div className="section-tabs">
-                            {localTimetable.sections.map(section => (
-                                <button
-                                    key={section}
-                                    className={`section-tab ${selectedSection === section ? 'active' : ''}`}
-                                    onClick={() => { setSelectedSection(section); cancelEdit(); }}
-                                >
-                                    Section {section}
-                                </button>
-                            ))}
-                        </div>
-                    </div>
-
                     {/* Timetable Grid */}
                     <div className="timetable-container" ref={tableRef}>
-                        <div className="timetable-title">
-                            <h2>{localTimetable.department} — Semester {localTimetable.semester}</h2>
-                            <h3>Section {selectedSection}</h3>
-                        </div>
 
                         <div className="timetable-grid">
                             <table className="timetable-table">

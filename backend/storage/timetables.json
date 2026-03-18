@@ -10778,5 +10778,3178 @@
         ]
       }
     }
+  },
+  {
+    "id": "1773832945064",
+    "name": "Computer Science — Semester 1",
+    "department": "Computer Science",
+    "semester": "1",
+    "sections": [
+      "A",
+      "B"
+    ],
+    "createdAt": "2026-03-18T11:22:25.064Z",
+    "schedule": {
+      "A": {
+        "Monday": [
+          {
+            "time": "09:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Tuesday": [
+          {
+            "time": "09:00",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "10:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Wednesday": [
+          {
+            "time": "09:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "11:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Thursday": [
+          {
+            "time": "09:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Friday": [
+          {
+            "time": "09:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ]
+      },
+      "B": {
+        "Monday": [
+          {
+            "time": "09:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Tuesday": [
+          {
+            "time": "09:00",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "10:00",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "11:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Wednesday": [
+          {
+            "time": "09:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Thursday": [
+          {
+            "time": "09:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Friday": [
+          {
+            "time": "09:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "12:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "1773833667438",
+    "name": "Computer Science — Semester 1",
+    "department": "Computer Science",
+    "semester": "1",
+    "sections": [
+      "A",
+      "B"
+    ],
+    "createdAt": "2026-03-18T11:34:27.438Z",
+    "schedule": {
+      "A": {
+        "Monday": [
+          {
+            "time": "09:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Tuesday": [
+          {
+            "time": "09:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "12:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Wednesday": [
+          {
+            "time": "09:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Thursday": [
+          {
+            "time": "09:00",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "10:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Friday": [
+          {
+            "time": "09:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ]
+      },
+      "B": {
+        "Monday": [
+          {
+            "time": "09:00",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "10:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Tuesday": [
+          {
+            "time": "09:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "11:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Wednesday": [
+          {
+            "time": "09:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Thursday": [
+          {
+            "time": "09:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "11:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Friday": [
+          {
+            "time": "09:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "1773833915261",
+    "name": "Computer Science — Semester 1",
+    "department": "Computer Science",
+    "semester": "1",
+    "sections": [
+      "A",
+      "B"
+    ],
+    "createdAt": "2026-03-18T11:38:35.261Z",
+    "schedule": {
+      "A": {
+        "Monday": [
+          {
+            "time": "09:00",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "10:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "12:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Tuesday": [
+          {
+            "time": "09:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "11:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Wednesday": [
+          {
+            "time": "09:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Thursday": [
+          {
+            "time": "09:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Friday": [
+          {
+            "time": "09:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ]
+      },
+      "B": {
+        "Monday": [
+          {
+            "time": "09:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "11:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Tuesday": [
+          {
+            "time": "09:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "12:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Wednesday": [
+          {
+            "time": "09:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Thursday": [
+          {
+            "time": "09:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Friday": [
+          {
+            "time": "09:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "11:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "1773834183856",
+    "name": "Computer Science — Semester 5",
+    "department": "Computer Science",
+    "semester": "5",
+    "sections": [
+      "A"
+    ],
+    "createdAt": "2026-03-18T11:43:03.856Z",
+    "schedule": {
+      "A": {
+        "Monday": [
+          {
+            "time": "09:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "OS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "12:15",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "13:10",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "14:10",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:10",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:10",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Tuesday": [
+          {
+            "time": "09:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:15",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "13:10",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "14:10",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:10",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:10",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Wednesday": [
+          {
+            "time": "09:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "OS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "12:15",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "13:10",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "14:10",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:10",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:10",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Thursday": [
+          {
+            "time": "09:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "12:15",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "13:10",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "14:10",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:10",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:10",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Friday": [
+          {
+            "time": "09:00",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "10:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Short Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "11:15",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:15",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "13:10",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "14:10",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:10",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:10",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "1773834208041",
+    "name": "Computer Science — Semester 1",
+    "department": "Computer Science",
+    "semester": "1",
+    "sections": [
+      "A",
+      "B"
+    ],
+    "createdAt": "2026-03-18T11:43:28.041Z",
+    "schedule": {
+      "A": {
+        "Monday": [
+          {
+            "time": "09:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "11:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Tuesday": [
+          {
+            "time": "09:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "12:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Wednesday": [
+          {
+            "time": "09:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "12:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Thursday": [
+          {
+            "time": "09:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Friday": [
+          {
+            "time": "09:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ]
+      },
+      "B": {
+        "Monday": [
+          {
+            "time": "09:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Tuesday": [
+          {
+            "time": "09:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "12:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Wednesday": [
+          {
+            "time": "09:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Thursday": [
+          {
+            "time": "09:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Friday": [
+          {
+            "time": "09:00",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "10:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "1773834564321",
+    "name": "Computer Science — Semester 1",
+    "department": "Computer Science",
+    "semester": "1",
+    "sections": [
+      "A",
+      "B"
+    ],
+    "createdAt": "2026-03-18T11:49:24.321Z",
+    "schedule": {
+      "A": {
+        "Monday": [
+          {
+            "time": "09:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Tuesday": [
+          {
+            "time": "09:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Wednesday": [
+          {
+            "time": "09:00",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "10:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Thursday": [
+          {
+            "time": "09:00",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "10:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Friday": [
+          {
+            "time": "09:00",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "10:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ]
+      },
+      "B": {
+        "Monday": [
+          {
+            "time": "09:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "12:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Tuesday": [
+          {
+            "time": "09:00",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "10:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Wednesday": [
+          {
+            "time": "09:00",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "10:00",
+            "subject": "Engineering Chemistry",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Thursday": [
+          {
+            "time": "09:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Friday": [
+          {
+            "time": "09:00",
+            "subject": "Engineering Physics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Mathematics I",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Engineering Mechanics",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Basic Electrical Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Mathematics II",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "1773834620739",
+    "name": "Computer Science — Semester 7",
+    "department": "Computer Science",
+    "semester": "7",
+    "sections": [
+      "A"
+    ],
+    "createdAt": "2026-03-18T11:50:20.739Z",
+    "schedule": {
+      "A": {
+        "Monday": [
+          {
+            "time": "09:00",
+            "subject": "Database Management Systems",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Operating Systems",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "12:00",
+            "subject": "Computer Networks",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Software Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Tuesday": [
+          {
+            "time": "09:00",
+            "subject": "Theory of Computation",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Computer Networks",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "12:00",
+            "subject": "Database Management Systems",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Operating Systems",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Wednesday": [
+          {
+            "time": "09:00",
+            "subject": "Object Oriented Programming",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Computer Networks",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Theory of Computation",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "DBMS Lab",
+            "room": "Computer Lab 1",
+            "type": "lab"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Thursday": [
+          {
+            "time": "09:00",
+            "subject": "Object Oriented Programming",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Operating Systems",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Theory of Computation",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "12:00",
+            "subject": "Software Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ],
+        "Friday": [
+          {
+            "time": "09:00",
+            "subject": "Software Engineering",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "10:00",
+            "subject": "Database Management Systems",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "11:00",
+            "subject": "Networks Practical",
+            "room": "Hardware Practical Lab",
+            "type": "practical"
+          },
+          {
+            "time": "12:00",
+            "subject": "Object Oriented Programming",
+            "room": "Room 101",
+            "type": "lecture"
+          },
+          {
+            "time": "13:00",
+            "subject": "Lunch Break",
+            "room": "—",
+            "type": "break"
+          },
+          {
+            "time": "14:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "15:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          },
+          {
+            "time": "16:00",
+            "subject": "Free Period",
+            "room": "—",
+            "type": "free"
+          }
+        ]
+      }
+    }
   }
 ]
