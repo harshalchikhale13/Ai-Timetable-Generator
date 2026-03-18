@@ -15,7 +15,7 @@
 
 /* ── Main Content ── */
 .dashboard-main {
-    padding: 3.5rem 5vw 5rem;
+    padding: 2rem 5vw 3rem;
     width: 100%;
 }
 
@@ -35,18 +35,18 @@
 }
 
 .page-header h1 {
-    font-size: clamp(2rem, 3.5vw, 3rem);
-    font-weight: 800;
-    margin-bottom: 0.5rem;
-    letter-spacing: -0.025em;
+    font-size: clamp(1.375rem, 2.5vw, 1.75rem);
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+    letter-spacing: -0.02em;
     color: var(--neutral-900);
 }
 
 .page-subtitle {
     color: var(--neutral-600);
     margin: 0;
-    font-size: 1.125rem;
-    line-height: 1.6;
+    font-size: 0.9375rem;
+    line-height: 1.5;
 }
 
 .header-buttons {
@@ -157,16 +157,16 @@
 }
 
 .empty-state h2 {
-    font-size: 2rem;
-    margin-bottom: 0.75rem;
+    font-size: 1.375rem;
+    margin-bottom: 0.5rem;
     color: var(--neutral-900);
 }
 
 .empty-state p {
     color: var(--neutral-600);
-    margin-bottom: 2.5rem;
-    font-size: 1.125rem;
-    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    font-size: 0.9375rem;
+    line-height: 1.5;
 }
 
 /* ── Cards Grid ── */

@@ -2,7 +2,7 @@
 
 A modern, intelligent web application for generating conflict-free academic timetables for colleges and educational institutions.
 
-## 🌟 
+## 🌟 Features
 ### Core Functionality
 - **AI-Powered Generation**: Automatically generate optimized, conflict-free timetables
 - **Multi-Department Support**: Create timetables for multiple departments simultaneously
